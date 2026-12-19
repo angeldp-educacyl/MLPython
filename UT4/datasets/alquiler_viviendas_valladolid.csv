@@ -1,0 +1,3021 @@
+ID_Anuncio,Barrio,Metros_Cuadrados,Habitaciones,Banos,Planta,Tiene_Ascensor,Antiguedad_Anios,Estado_Conservacion,Plazas_Garaje,Tiene_Terraza,Amueblado,Precio_Alquiler_Mensual
+VA-0001,Villa del Prado,77.0,2,1,3,1,14.0,A reformar,1,0,1,773.0
+VA-0002,Pajarillos,105.0,4,2,6,1,63.0,Buen estado,0,1,1,919.0
+VA-0003,Delicias,99.0,3,2,3,1,39.0,Buen estado,0,0,0,660.0
+VA-0004,Covaresa,117.0,3,1,7,1,23.0,Buen estado,1,0,0,975.0
+VA-0005,Centro,128.0,4,3,1,1,38.0,Reformado/Nuevo,0,1,0,1174.0
+VA-0006,Centro,118.0,4,3,3,1,55.0,Buen estado,0,1,0,984.0
+VA-0007,Centro,55.0,2,1,2,0,71.0,Buen estado,1,0,1,926.0
+VA-0008,Rondilla,75.0,2,1,4,1,44.0,A reformar,0,0,0,420.0
+VA-0009,Covaresa,146.0,5,2,5,1,23.0,Reformado/Nuevo,1,0,1,1220.0
+VA-0010,Delicias,67.0,2,1,5,1,43.0,Buen estado,0,0,1,629.0
+VA-0011,Centro,,3,2,4,0,77.0,Buen estado,0,0,1,833.0
+VA-0012,Pajarillos,83.0,3,2,4,0,62.0,A reformar,0,0,1,420.0
+VA-0013,Rondilla,79.0,4,3,7,1,41.0,Buen estado,0,1,1,842.0
+VA-0014,Parquesol,83.0,3,1,2,1,17.0,A reformar,1,0,0,649.0
+VA-0015,Parquesol,35.0,1,1,5,1,25.0,A reformar,1,0,1,612.0
+VA-0016,Parquesol,129.0,4,2,6,1,14.0,Buen estado,1,1,0,1138.0
+VA-0017,Parquesol,114.0,4,3,3,1,6.0,Reformado/Nuevo,1,0,1,1281.0
+VA-0018,Huerta del Rey,85.0,4,3,4,1,29.0,Buen estado,0,0,1,821.0
+VA-0019,Huerta del Rey,93.0,4,2,2,1,50.0,A reformar,1,0,1,651.0
+VA-0020,Parquesol,134.0,4,2,1,0,24.0,Reformado/Nuevo,2,0,0,1087.0
+VA-0021,Covaresa,131.0,5,2,3,0,25.0,Buen estado,2,1,1,796.0
+VA-0022,Centro,54.0,2,1,1,1,74.0,Reformado/Nuevo,1,1,0,1291.0
+VA-0023,Parquesol,92.0,4,3,3,1,27.0,Reformado/Nuevo,1,0,0,955.0
+VA-0024,Villa del Prado,98.0,3,1,6,1,3.0,Reformado/Nuevo,1,1,0,1317.0
+VA-0025,Huerta del Rey,77.0,1,1,1,1,25.0,Buen estado,0,0,1,761.0
+VA-0026,Delicias,102.0,3,2,0,1,40.0,Buen estado,0,1,1,769.0
+VA-0027,Parquesol,75.0,1,1,4,1,17.0,Buen estado,2,1,0,816.0
+VA-0028,Huerta del Rey,60.0,3,1,2,1,51.0,Reformado/Nuevo,1,0,1,755.0
+VA-0029,Covaresa,120.0,4,2,2,1,6.0,Reformado/Nuevo,1,0,1,1174.0
+VA-0030,Centro,132.0,4,3,2,1,9.0,Buen estado,0,0,1,1140.0
+VA-0031,Covaresa,129.0,5,3,1,1,8.0,Reformado/Nuevo,2,0,0,1220.0
+VA-0032,Centro,90.0,3,2,0,1,33.0,Reformado/Nuevo,0,0,1,1007.0
+VA-0033,Centro,151.0,5,3,6,0,,A reformar,0,0,1,684.0
+VA-0034,Pajarillos,61.0,3,1,1,1,40.0,A reformar,0,0,1,420.0
+VA-0035,Pajarillos,100.0,3,1,3,0,37.0,Buen estado,0,0,0,420.0
+VA-0036,Rondilla,61.0,2,1,8,0,49.0,A reformar,0,0,1,420.0
+VA-0037,Parquesol,84.0,3,2,5,1,12.0,Reformado/Nuevo,1,0,1,1088.0
+VA-0038,Centro,110.0,4,2,1,1,30.0,Reformado/Nuevo,0,0,1,1155.0
+VA-0039,Delicias,87.0,3,1,3,0,55.0,A reformar,1,0,1,420.0
+VA-0040,Huerta del Rey,62.0,3,1,4,1,18.0,Buen estado,2,0,1,789.0
+VA-0041,Centro,,3,2,4,0,57.0,,1,0,1,1195.0
+VA-0042,Huerta del Rey,42.0,1,1,5,1,18.0,Buen estado,2,1,1,848.0
+VA-0043,Centro,117.0,4,3,3,1,,Buen estado,0,0,1,1052.0
+VA-0044,Pajarillos,72.0,2,1,1,1,40.0,Reformado/Nuevo,0,0,1,614.0
+VA-0045,Parquesol,81.0,3,1,3,1,4.0,Reformado/Nuevo,1,0,0,963.0
+VA-0046,Delicias,110.0,3,2,4,1,70.0,Reformado/Nuevo,0,0,1,981.0
+VA-0047,Parquesol,64.0,2,1,4,1,12.0,Buen estado,1,0,1,840.0
+VA-0048,Huerta del Rey,58.0,3,1,0,0,40.0,Buen estado,1,0,1,676.0
+VA-0049,Covaresa,100.0,3,1,0,1,26.0,Reformado/Nuevo,1,1,1,1026.0
+VA-0050,Parquesol,128.0,4,2,7,0,23.0,Reformado/Nuevo,2,0,0,783.0
+VA-0051,Pajarillos,52.0,2,1,1,0,42.0,A reformar,0,0,0,420.0
+VA-0052,Delicias,55.0,1,1,2,0,40.0,Buen estado,0,0,1,438.0
+VA-0053,Pajarillos,54.0,1,1,5,1,54.0,Buen estado,0,0,0,511.0
+VA-0054,Rondilla,67.0,2,1,2,1,66.0,Reformado/Nuevo,0,0,0,664.0
+VA-0055,Covaresa,72.0,3,1,1,1,33.0,Buen estado,0,1,1,773.0
+VA-0056,Pajarillos,73.0,3,1,3,1,33.0,Buen estado,1,0,1,594.0
+VA-0057,Centro,110.0,3,2,3,0,43.0,Reformado/Nuevo,0,0,1,861.0
+VA-0058,Parquesol,60.0,2,1,3,1,31.0,Buen estado,2,1,0,686.0
+VA-0059,Centro,55.0,2,1,6,1,27.0,Buen estado,1,1,1,1062.0
+VA-0060,Villa del Prado,84.0,3,1,2,1,14.0,Buen estado,1,0,1,891.0
+VA-0061,Villa del Prado,66.0,3,1,4,1,9.0,Reformado/Nuevo,2,1,0,930.0
+VA-0062,Parquesol,92.0,3,2,1,1,4.0,Reformado/Nuevo,1,1,1,1139.0
+VA-0063,Rondilla,62.0,2,1,2,1,54.0,A reformar,0,0,0,420.0
+VA-0064,Villa del Prado,54.0,2,1,4,1,6.0,Buen estado,1,0,1,844.0
+VA-0065,Parquesol,104.0,3,2,1,1,18.0,Buen estado,1,0,1,954.0
+VA-0066,Covaresa,71.0,3,1,3,1,34.0,Buen estado,1,0,1,702.0
+VA-0067,Centro,85.0,3,2,1,0,67.0,Buen estado,0,0,1,1015.0
+VA-0068,Rondilla,54.0,1,1,1,1,58.0,Reformado/Nuevo,0,0,1,569.0
+VA-0069,Centro,152.0,5,2,3,1,84.0,Reformado/Nuevo,0,0,0,1503.0
+VA-0070,Pajarillos,50.0,1,1,4,0,47.0,Reformado/Nuevo,0,0,1,420.0
+VA-0071,Delicias,80.0,3,2,1,1,32.0,Buen estado,0,0,1,680.0
+VA-0072,Parquesol,111.0,3,1,6,1,27.0,Buen estado,1,1,1,1109.0
+VA-0073,Centro,131.0,4,2,1,0,82.0,A reformar,0,0,0,1014.0
+VA-0074,Rondilla,83.0,3,1,1,0,47.0,A reformar,0,0,0,420.0
+VA-0075,Delicias,42.0,1,1,1,1,60.0,A reformar,0,0,1,420.0
+VA-0076,Delicias,100.0,4,3,1,1,28.0,A reformar,0,0,1,680.0
+VA-0077,Delicias,81.0,2,1,1,0,54.0,A reformar,0,0,0,420.0
+VA-0078,Centro,105.0,4,2,5,1,73.0,Buen estado,0,1,1,1244.0
+VA-0079,Villa del Prado,119.0,4,2,3,1,15.0,Reformado/Nuevo,2,0,1,1192.0
+VA-0080,Centro,97.0,4,2,2,1,10.0,Reformado/Nuevo,1,0,1,1303.0
+VA-0081,Rondilla,92.0,3,2,7,1,61.0,Buen estado,1,1,0,855.0
+VA-0082,Covaresa,142.0,5,3,2,1,4.0,Reformado/Nuevo,2,1,0,1309.0
+VA-0083,Villa del Prado,98.0,3,1,1,1,6.0,Buen estado,1,1,1,1029.0
+VA-0084,Centro,73.0,2,1,2,1,61.0,A reformar,0,0,1,738.0
+VA-0085,Parquesol,117.0,5,2,1,1,6.0,Reformado/Nuevo,1,0,0,1149.0
+VA-0086,Villa del Prado,106.0,4,3,3,1,10.0,Reformado/Nuevo,1,0,1,1173.0
+VA-0087,Delicias,83.0,2,2,2,0,60.0,A reformar,0,0,1,519.0
+VA-0088,Covaresa,86.0,2,2,3,1,23.0,Reformado/Nuevo,1,0,1,929.0
+VA-0089,Rondilla,79.0,3,2,4,0,58.0,Reformado/Nuevo,0,0,1,511.0
+VA-0090,Huerta del Rey,59.0,2,1,5,1,18.0,Buen estado,0,0,0,713.0
+VA-0091,Centro,101.0,3,1,4,0,38.0,Buen estado,0,0,1,619.0
+VA-0092,Delicias,103.0,4,2,1,1,64.0,Buen estado,1,1,1,843.0
+VA-0093,Delicias,68.0,3,1,1,0,69.0,A reformar,0,0,1,549.0
+VA-0094,Covaresa,137.0,5,2,3,1,21.0,Buen estado,2,0,0,970.0
+VA-0095,Delicias,66.0,2,1,1,0,37.0,Buen estado,0,0,0,491.0
+VA-0096,Huerta del Rey,49.0,1,1,1,1,38.0,Buen estado,1,0,1,632.0
+VA-0097,Huerta del Rey,98.0,3,1,3,1,42.0,Reformado/Nuevo,0,0,0,830.0
+VA-0098,Huerta del Rey,59.0,3,1,2,1,42.0,Reformado/Nuevo,0,1,1,687.0
+VA-0099,Centro,174.0,5,2,5,1,71.0,A reformar,0,0,0,1008.0
+VA-0100,Centro,111.0,4,2,2,0,83.0,Reformado/Nuevo,0,1,1,1497.0
+VA-0101,Centro,98.0,3,2,8,1,17.0,Reformado/Nuevo,0,1,1,1280.0
+VA-0102,Covaresa,95.0,3,1,5,0,25.0,Buen estado,1,1,1,652.0
+VA-0103,Parquesol,93.0,2,2,0,0,28.0,Reformado/Nuevo,1,0,1,943.0
+VA-0104,Huerta del Rey,116.0,4,3,3,1,32.0,A reformar,0,1,0,731.0
+VA-0105,Pajarillos,89.0,3,2,3,0,56.0,Reformado/Nuevo,0,1,0,491.0
+VA-0106,Parquesol,91.0,4,3,4,1,12.0,Buen estado,1,1,1,1040.0
+VA-0107,Villa del Prado,82.0,3,2,3,1,14.0,Buen estado,1,1,1,959.0
+VA-0108,Delicias,70.0,2,1,3,0,47.0,A reformar,0,1,0,420.0
+VA-0109,Parquesol,110.0,4,3,2,1,18.0,Buen estado,2,0,1,1048.0
+VA-0110,Centro,79.0,2,2,2,1,74.0,Buen estado,0,0,1,960.0
+VA-0111,Parquesol,81.0,2,2,7,1,30.0,A reformar,1,1,0,848.0
+VA-0112,Centro,44.0,1,1,2,0,64.0,Reformado/Nuevo,0,0,1,967.0
+VA-0113,Pajarillos,72.0,3,1,0,1,41.0,Buen estado,0,0,1,518.0
+VA-0114,Rondilla,70.0,3,1,1,0,50.0,A reformar,2,1,1,486.0
+VA-0115,Covaresa,96.0,3,1,5,1,6.0,Reformado/Nuevo,1,1,1,1266.0
+VA-0116,Rondilla,70.0,3,1,3,0,50.0,A reformar,0,0,0,420.0
+VA-0117,Rondilla,88.0,3,2,5,0,69.0,Reformado/Nuevo,1,0,1,557.0
+VA-0118,Parquesol,105.0,4,2,5,1,7.0,Reformado/Nuevo,1,1,1,1400.0
+VA-0119,Rondilla,80.0,3,1,5,0,62.0,Reformado/Nuevo,0,1,1,505.0
+VA-0120,Covaresa,101.0,2,1,3,1,17.0,A reformar,1,0,1,785.0
+VA-0121,Rondilla,77.0,3,1,1,1,57.0,A reformar,0,0,1,436.0
+VA-0122,Rondilla,42.0,1,1,1,1,39.0,Buen estado,0,0,0,420.0
+VA-0123,Parquesol,95.0,4,3,3,1,9.0,Reformado/Nuevo,0,0,1,1125.0
+VA-0124,Centro,101.0,3,2,2,0,60.0,Reformado/Nuevo,0,0,0,1191.0
+VA-0125,Parquesol,129.0,4,2,3,1,25.0,Buen estado,1,1,1,1038.0
+VA-0126,Huerta del Rey,67.0,2,1,3,1,48.0,Buen estado,0,0,1,622.0
+VA-0127,Rondilla,61.0,2,1,4,1,64.0,A reformar,0,0,0,420.0
+VA-0128,Rondilla,94.0,3,2,0,0,58.0,A reformar,0,1,1,608.0
+VA-0129,Centro,72.0,3,1,0,1,58.0,A reformar,0,0,1,678.0
+VA-0130,Huerta del Rey,103.0,3,1,4,1,24.0,Buen estado,0,0,1,843.0
+VA-0131,Villa del Prado,84.0,2,1,1,1,11.0,Reformado/Nuevo,1,1,1,1047.0
+VA-0132,Parquesol,116.0,4,3,4,1,21.0,Buen estado,1,0,0,977.0
+VA-0133,Centro,113.0,3,1,3,1,17.0,Buen estado,1,0,1,1163.0
+VA-0134,Villa del Prado,108.0,4,3,8,1,16.0,Buen estado,1,0,0,1046.0
+VA-0135,Pajarillos,41.0,1,1,5,1,42.0,Reformado/Nuevo,1,0,1,642.0
+VA-0136,Villa del Prado,62.0,2,1,2,1,18.0,Buen estado,1,1,1,830.0
+VA-0137,Huerta del Rey,71.0,3,1,4,0,50.0,A reformar,1,0,0,420.0
+VA-0138,Delicias,85.0,3,2,1,1,42.0,Buen estado,1,0,0,641.0
+VA-0139,Villa del Prado,111.0,4,2,2,1,8.0,Buen estado,2,1,0,1105.0
+VA-0140,Pajarillos,53.0,3,1,4,0,50.0,Reformado/Nuevo,0,0,1,420.0
+VA-0141,Pajarillos,72.0,1,1,4,0,69.0,A reformar,0,1,1,420.0
+VA-0142,Parquesol,57.0,2,1,3,1,31.0,Buen estado,1,1,1,795.0
+VA-0143,Huerta del Rey,37.0,1,1,1,0,19.0,Buen estado,1,0,1,620.0
+VA-0144,Parquesol,92.0,3,1,5,1,16.0,A reformar,1,1,1,890.0
+VA-0145,Parquesol,113.0,4,2,2,0,21.0,Buen estado,2,0,0,897.0
+VA-0146,Centro,104.0,3,1,5,1,10.0,Reformado/Nuevo,0,0,0,1199.0
+VA-0147,Covaresa,103.0,4,2,4,1,25.0,Reformado/Nuevo,1,1,1,1085.0
+VA-0148,Huerta del Rey,60.0,2,1,2,0,46.0,Buen estado,1,0,1,605.0
+VA-0149,Centro,76.0,3,1,0,0,81.0,A reformar,1,0,0,968.0
+VA-0150,Parquesol,87.0,2,2,1,1,23.0,Reformado/Nuevo,1,0,1,949.0
+VA-0151,Pajarillos,66.0,2,1,6,1,35.0,Buen estado,0,0,1,623.0
+VA-0152,Parquesol,113.0,4,3,5,0,25.0,Buen estado,2,1,1,816.0
+VA-0153,Centro,65.0,3,1,3,0,60.0,Reformado/Nuevo,0,1,1,911.0
+VA-0154,Huerta del Rey,61.0,2,1,3,1,19.0,Reformado/Nuevo,0,1,1,767.0
+VA-0155,Pajarillos,39.0,1,1,4,1,35.0,Buen estado,0,0,1,438.0
+VA-0156,Parquesol,146.0,5,2,3,1,4.0,Reformado/Nuevo,2,1,1,1358.0
+VA-0157,Delicias,52.0,2,1,4,0,60.0,Reformado/Nuevo,1,0,1,420.0
+VA-0158,Delicias,76.0,3,1,2,0,60.0,Reformado/Nuevo,0,0,1,596.0
+VA-0159,Parquesol,93.0,3,2,5,1,20.0,Reformado/Nuevo,1,1,1,1131.0
+VA-0160,Delicias,92.0,3,2,4,0,35.0,Buen estado,0,1,0,457.0
+VA-0161,Villa del Prado,54.0,2,1,2,1,3.0,Reformado/Nuevo,1,1,1,980.0
+VA-0162,Covaresa,98.0,3,2,5,0,5.0,Reformado/Nuevo,2,0,1,934.0
+VA-0163,Covaresa,57.0,2,1,3,1,9.0,Reformado/Nuevo,1,0,0,790.0
+VA-0164,Covaresa,36.0,1,1,1,0,32.0,A reformar,1,1,1,514.0
+VA-0165,Centro,88.0,3,1,0,1,62.0,A reformar,0,0,1,743.0
+VA-0166,Rondilla,72.0,2,1,4,1,38.0,A reformar,0,0,0,420.0
+VA-0167,Villa del Prado,89.0,3,1,6,1,11.0,Reformado/Nuevo,1,1,1,1176.0
+VA-0168,Parquesol,93.0,3,1,5,1,23.0,Buen estado,1,0,0,921.0
+VA-0169,Centro,72.0,3,1,4,1,62.0,A reformar,0,0,0,668.0
+VA-0170,Covaresa,90.0,3,2,1,1,11.0,Reformado/Nuevo,1,1,1,1043.0
+VA-0171,Delicias,103.0,3,2,1,1,38.0,Reformado/Nuevo,0,0,1,882.0
+VA-0172,Centro,119.0,4,3,2,0,28.0,Buen estado,2,0,1,1227.0
+VA-0173,Huerta del Rey,72.0,2,1,5,0,30.0,Reformado/Nuevo,0,0,1,480.0
+VA-0174,Parquesol,90.0,3,2,7,1,17.0,Reformado/Nuevo,1,1,0,1133.0
+VA-0175,Delicias,63.0,1,1,2,1,52.0,Buen estado,1,0,1,581.0
+VA-0176,Centro,104.0,3,2,5,1,76.0,Buen estado,0,0,1,1173.0
+VA-0177,Delicias,73.0,3,1,3,1,50.0,A reformar,0,1,1,453.0
+VA-0178,Villa del Prado,99.0,3,2,0,1,9.0,Reformado/Nuevo,1,1,1,1156.0
+VA-0179,Pajarillos,46.0,2,1,3,0,66.0,Buen estado,0,1,1,420.0
+VA-0180,Centro,85.0,3,1,5,1,74.0,Reformado/Nuevo,0,1,1,1472.0
+VA-0181,Villa del Prado,161.0,5,3,2,1,13.0,Buen estado,2,1,0,1092.0
+VA-0182,Centro,107.0,3,1,6,1,59.0,Buen estado,0,1,1,1120.0
+VA-0183,Pajarillos,57.0,2,1,1,1,58.0,A reformar,0,0,1,420.0
+VA-0184,Rondilla,49.0,2,1,0,1,37.0,Buen estado,0,0,1,478.0
+VA-0185,Parquesol,101.0,3,1,1,1,16.0,Buen estado,1,0,1,889.0
+VA-0186,Delicias,100.0,3,1,5,1,67.0,Buen estado,0,0,1,819.0
+VA-0187,Rondilla,84.0,4,2,2,1,37.0,,0,0,1,678.0
+VA-0188,Covaresa,112.0,4,2,5,1,20.0,A reformar,2,1,1,1041.0
+VA-0189,Huerta del Rey,88.0,2,2,3,1,31.0,Buen estado,1,1,1,871.0
+VA-0190,Parquesol,100.0,3,2,3,0,5.0,Reformado/Nuevo,1,1,1,1006.0
+VA-0191,Centro,100.0,3,2,5,1,79.0,Buen estado,0,0,0,1106.0
+VA-0192,Rondilla,84.0,3,2,3,0,53.0,A reformar,1,1,1,420.0
+VA-0193,Pajarillos,62.0,1,1,5,0,56.0,Buen estado,0,0,0,420.0
+VA-0194,Covaresa,102.0,4,2,1,1,25.0,Reformado/Nuevo,2,0,1,1092.0
+VA-0195,Villa del Prado,69.0,3,1,4,1,6.0,Reformado/Nuevo,0,1,0,926.0
+VA-0196,Villa del Prado,125.0,4,2,4,1,1.0,Reformado/Nuevo,1,0,1,1317.0
+VA-0197,Delicias,52.0,2,1,6,1,60.0,Buen estado,0,0,1,622.0
+VA-0198,Rondilla,87.0,3,2,1,0,52.0,Reformado/Nuevo,0,0,0,667.0
+VA-0199,Rondilla,102.0,4,3,4,1,65.0,Reformado/Nuevo,0,0,0,942.0
+VA-0200,Delicias,72.0,3,1,3,0,64.0,Buen estado,0,1,0,420.0
+VA-0201,Delicias,57.0,2,1,2,1,65.0,A reformar,1,1,1,541.0
+VA-0202,Centro,51.0,1,1,1,1,16.0,A reformar,0,1,1,743.0
+VA-0203,Centro,75.0,3,1,1,0,9.0,Reformado/Nuevo,0,1,1,1055.0
+VA-0204,Rondilla,61.0,2,1,5,0,67.0,A reformar,1,0,1,420.0
+VA-0205,Covaresa,70.0,3,1,4,1,18.0,Reformado/Nuevo,1,0,0,795.0
+VA-0206,Centro,112.0,4,2,2,1,18.0,Buen estado,0,0,1,1020.0
+VA-0207,Centro,106.0,3,1,5,1,82.0,Reformado/Nuevo,0,0,0,1501.0
+VA-0208,Delicias,72.0,2,1,1,1,67.0,Buen estado,0,0,1,663.0
+VA-0209,Centro,71.0,2,1,4,0,25.0,A reformar,0,1,1,532.0
+VA-0210,Centro,48.0,1,1,6,1,57.0,A reformar,1,1,1,875.0
+VA-0211,Covaresa,67.0,2,1,5,1,16.0,Buen estado,1,1,1,947.0
+VA-0212,Delicias,74.0,3,1,2,0,63.0,A reformar,1,0,1,508.0
+VA-0213,Delicias,83.0,3,2,4,1,47.0,A reformar,0,0,1,514.0
+VA-0214,Parquesol,67.0,2,1,3,1,35.0,Reformado/Nuevo,1,0,1,817.0
+VA-0215,Delicias,86.0,3,2,5,1,53.0,A reformar,0,1,1,672.0
+VA-0216,Parquesol,45.0,2,1,3,1,14.0,Reformado/Nuevo,2,0,0,740.0
+VA-0217,Villa del Prado,113.0,4,2,5,1,5.0,Buen estado,1,1,1,1239.0
+VA-0218,Delicias,70.0,2,1,0,1,43.0,Reformado/Nuevo,0,0,1,607.0
+VA-0219,Delicias,91.0,3,2,3,0,44.0,Reformado/Nuevo,0,0,1,527.0
+VA-0220,Rondilla,48.0,2,1,3,1,31.0,Buen estado,0,0,0,458.0
+VA-0221,Delicias,35.0,2,1,4,1,44.0,Reformado/Nuevo,0,0,1,510.0
+VA-0222,Covaresa,82.0,3,2,4,1,18.0,Reformado/Nuevo,1,1,0,952.0
+VA-0223,Centro,138.0,4,3,6,1,30.0,Buen estado,0,1,1,1241.0
+VA-0224,Villa del Prado,85.0,2,2,5,1,1.0,Buen estado,2,0,1,1205.0
+VA-0225,Parquesol,111.0,4,2,1,1,11.0,Reformado/Nuevo,1,1,1,1188.0
+VA-0226,Parquesol,73.0,2,1,5,1,25.0,Buen estado,1,0,1,914.0
+VA-0227,Pajarillos,62.0,2,1,1,1,49.0,A reformar,0,0,1,420.0
+VA-0228,Villa del Prado,53.0,2,1,4,1,1.0,Reformado/Nuevo,1,1,1,1012.0
+VA-0229,Rondilla,68.0,2,1,6,1,63.0,Buen estado,1,0,1,718.0
+VA-0230,Covaresa,84.0,3,1,1,1,28.0,Reformado/Nuevo,1,1,1,920.0
+VA-0231,Rondilla,65.0,2,1,5,1,52.0,Buen estado,0,1,1,682.0
+VA-0232,Huerta del Rey,73.0,2,1,5,1,17.0,Reformado/Nuevo,1,0,0,891.0
+VA-0233,Covaresa,126.0,4,3,3,0,28.0,Reformado/Nuevo,2,1,1,990.0
+VA-0234,Huerta del Rey,54.0,2,1,2,1,37.0,Buen estado,1,0,1,650.0
+VA-0235,Parquesol,88.0,3,1,2,1,28.0,Buen estado,0,1,1,853.0
+VA-0236,Delicias,101.0,3,2,7,0,61.0,A reformar,0,0,1,420.0
+VA-0237,Parquesol,82.0,3,2,1,1,29.0,Buen estado,1,1,0,820.0
+VA-0238,Centro,122.0,4,2,3,0,7.0,Buen estado,1,0,1,1044.0
+VA-0239,Delicias,71.0,3,1,1,1,55.0,Reformado/Nuevo,0,0,1,661.0
+VA-0240,Centro,62.0,3,1,1,0,77.0,Reformado/Nuevo,0,0,1,1224.0
+VA-0241,Pajarillos,78.0,3,2,5,1,67.0,Buen estado,1,0,1,814.0
+VA-0242,Pajarillos,80.0,3,2,2,1,,Reformado/Nuevo,0,0,0,671.0
+VA-0243,Pajarillos,102.0,4,2,8,0,68.0,A reformar,0,0,1,420.0
+VA-0244,Villa del Prado,101.0,4,2,3,0,15.0,Buen estado,0,0,0,712.0
+VA-0245,Centro,36.0,1,1,3,1,30.0,Buen estado,2,0,0,852.0
+VA-0246,Pajarillos,56.0,2,1,0,0,53.0,Buen estado,0,0,0,420.0
+VA-0247,Huerta del Rey,66.0,2,1,7,1,38.0,Buen estado,1,1,1,882.0
+VA-0248,Pajarillos,45.0,1,1,1,1,35.0,Buen estado,1,1,1,485.0
+VA-0249,Pajarillos,68.0,3,1,3,1,49.0,Reformado/Nuevo,1,0,1,605.0
+VA-0250,Rondilla,67.0,2,1,2,1,60.0,Reformado/Nuevo,0,1,0,643.0
+VA-0251,Parquesol,76.0,2,1,2,1,12.0,Buen estado,2,1,1,913.0
+VA-0252,Villa del Prado,104.0,3,1,4,1,5.0,Reformado/Nuevo,1,1,0,1182.0
+VA-0253,Rondilla,74.0,3,1,4,1,42.0,A reformar,0,0,0,420.0
+VA-0254,Parquesol,129.0,5,3,1,1,11.0,Reformado/Nuevo,1,1,0,1207.0
+VA-0255,Centro,113.0,4,2,3,1,20.0,Reformado/Nuevo,0,0,1,1190.0
+VA-0256,Covaresa,60.0,2,1,5,1,20.0,Reformado/Nuevo,1,0,1,895.0
+VA-0257,Pajarillos,73.0,3,1,3,1,36.0,Buen estado,0,1,1,572.0
+VA-0258,Delicias,86.0,3,2,1,0,31.0,Reformado/Nuevo,0,0,1,775.0
+VA-0259,Covaresa,78.0,3,2,2,1,26.0,Reformado/Nuevo,1,1,0,867.0
+VA-0260,Centro,82.0,2,2,1,1,37.0,Buen estado,1,1,0,978.0
+VA-0261,Covaresa,42.0,2,1,1,1,29.0,Buen estado,1,0,1,620.0
+VA-0262,Pajarillos,59.0,2,1,2,1,40.0,A reformar,1,0,1,428.0
+VA-0263,Centro,78.0,2,1,3,1,13.0,Buen estado,1,1,1,1098.0
+VA-0264,Huerta del Rey,109.0,3,1,0,1,39.0,Reformado/Nuevo,0,0,1,944.0
+VA-0265,Rondilla,56.0,2,1,4,1,42.0,Reformado/Nuevo,1,1,1,658.0
+VA-0266,Delicias,67.0,2,1,8,0,40.0,Buen estado,1,0,1,420.0
+VA-0267,Delicias,65.0,2,1,7,1,36.0,Buen estado,0,1,0,683.0
+VA-0268,Delicias,68.0,3,1,5,0,59.0,A reformar,1,0,0,420.0
+VA-0269,Villa del Prado,58.0,2,1,2,1,5.0,Reformado/Nuevo,0,0,1,910.0
+VA-0270,Parquesol,122.0,4,3,0,1,22.0,Buen estado,1,0,1,985.0
+VA-0271,Rondilla,41.0,1,1,5,1,40.0,A reformar,0,0,1,420.0
+VA-0272,Rondilla,91.0,3,2,0,1,57.0,A reformar,1,0,0,546.0
+VA-0273,Rondilla,83.0,3,2,1,0,64.0,Reformado/Nuevo,0,0,1,782.0
+VA-0274,Pajarillos,50.0,2,1,3,0,62.0,Buen estado,0,0,1,420.0
+VA-0275,Huerta del Rey,35.0,1,1,1,1,43.0,Reformado/Nuevo,1,0,1,669.0
+VA-0276,Huerta del Rey,54.0,2,1,5,1,22.0,Reformado/Nuevo,1,0,1,865.0
+VA-0277,Rondilla,68.0,2,1,5,1,32.0,Buen estado,0,0,0,608.0
+VA-0278,Delicias,118.0,4,2,5,1,59.0,Reformado/Nuevo,0,0,0,956.0
+VA-0279,Delicias,82.0,3,2,5,1,44.0,A reformar,1,0,1,655.0
+VA-0280,Rondilla,39.0,2,1,1,0,47.0,A reformar,0,0,0,420.0
+VA-0281,Rondilla,60.0,3,1,4,1,29.0,Buen estado,0,1,1,565.0
+VA-0282,Villa del Prado,74.0,2,1,2,1,6.0,Reformado/Nuevo,0,0,1,977.0
+VA-0283,Villa del Prado,108.0,3,2,4,1,2.0,Reformado/Nuevo,1,1,0,1238.0
+VA-0284,Centro,63.0,1,1,1,1,,Reformado/Nuevo,0,1,1,992.0
+VA-0285,Covaresa,126.0,5,2,4,1,5.0,Reformado/Nuevo,1,1,1,1310.0
+VA-0286,Centro,94.0,3,2,8,1,15.0,Buen estado,0,1,0,1053.0
+VA-0287,Huerta del Rey,52.0,2,1,0,1,48.0,Buen estado,0,0,1,519.0
+VA-0288,Covaresa,75.0,2,1,1,1,14.0,Buen estado,1,1,1,867.0
+VA-0289,Parquesol,115.0,4,2,1,1,32.0,Buen estado,1,1,1,969.0
+VA-0290,Covaresa,51.0,3,1,3,0,35.0,Reformado/Nuevo,1,0,1,518.0
+VA-0291,Centro,38.0,1,1,2,1,80.0,Buen estado,0,0,1,791.0
+VA-0292,Centro,109.0,3,2,5,1,72.0,Buen estado,2,0,1,1394.0
+VA-0293,Rondilla,85.0,3,2,3,1,72.0,A reformar,0,0,1,671.0
+VA-0294,Villa del Prado,100.0,2,1,3,1,7.0,Reformado/Nuevo,1,1,0,1205.0
+VA-0295,Centro,56.0,2,1,4,1,36.0,Reformado/Nuevo,1,0,0,933.0
+VA-0296,Huerta del Rey,61.0,2,1,2,1,52.0,Buen estado,0,0,1,566.0
+VA-0297,Delicias,63.0,2,1,2,0,39.0,Buen estado,0,0,0,420.0
+VA-0298,Parquesol,75.0,2,1,5,1,5.0,Reformado/Nuevo,2,0,1,1140.0
+VA-0299,Covaresa,112.0,4,2,5,1,17.0,Buen estado,2,1,0,1104.0
+VA-0300,Centro,78.0,3,2,0,0,59.0,Reformado/Nuevo,0,0,0,1129.0
+VA-0301,Centro,58.0,1,1,1,1,79.0,Buen estado,0,0,1,922.0
+VA-0302,Covaresa,106.0,4,2,1,0,24.0,A reformar,1,1,1,864.0
+VA-0303,Covaresa,73.0,4,3,2,1,11.0,Reformado/Nuevo,1,0,0,933.0
+VA-0304,Covaresa,77.0,2,1,2,1,4.0,Reformado/Nuevo,2,0,1,1056.0
+VA-0305,Delicias,65.0,2,1,4,0,62.0,Reformado/Nuevo,0,0,1,422.0
+VA-0306,Pajarillos,88.0,4,2,5,1,55.0,Reformado/Nuevo,0,1,1,836.0
+VA-0307,Huerta del Rey,65.0,3,1,1,1,43.0,Buen estado,0,1,1,661.0
+VA-0308,Villa del Prado,107.0,3,2,3,1,2.0,Reformado/Nuevo,2,1,1,1341.0
+VA-0309,Rondilla,86.0,3,1,2,1,65.0,Buen estado,0,1,1,699.0
+VA-0310,Parquesol,58.0,2,1,3,1,23.0,A reformar,1,1,1,678.0
+VA-0311,Huerta del Rey,60.0,2,1,4,1,36.0,Buen estado,1,1,1,756.0
+VA-0312,Centro,82.0,3,1,6,0,39.0,Buen estado,1,1,1,716.0
+VA-0313,Centro,126.0,4,2,1,1,45.0,Buen estado,0,0,0,908.0
+VA-0314,Pajarillos,86.0,3,2,1,0,47.0,Buen estado,1,0,0,572.0
+VA-0315,Rondilla,86.0,3,1,4,1,59.0,Buen estado,0,0,1,636.0
+VA-0316,Delicias,80.0,2,2,2,1,45.0,Buen estado,1,1,0,580.0
+VA-0317,Villa del Prado,108.0,4,2,1,1,5.0,Buen estado,1,1,0,1057.0
+VA-0318,Centro,82.0,4,2,1,0,42.0,Buen estado,1,0,0,940.0
+VA-0319,Centro,80.0,3,2,3,1,65.0,Buen estado,0,1,0,919.0
+VA-0320,Parquesol,124.0,4,3,2,1,35.0,Buen estado,0,0,0,897.0
+VA-0321,Covaresa,56.0,2,1,8,1,34.0,Reformado/Nuevo,1,1,1,936.0
+VA-0322,Delicias,50.0,2,1,2,0,57.0,A reformar,0,0,1,420.0
+VA-0323,Delicias,95.0,4,3,1,1,63.0,Buen estado,0,0,1,801.0
+VA-0324,Parquesol,97.0,3,1,4,1,26.0,Buen estado,1,0,1,897.0
+VA-0325,Pajarillos,65.0,2,1,2,0,54.0,A reformar,0,0,0,420.0
+VA-0326,Delicias,35.0,1,1,3,1,30.0,Buen estado,0,0,1,481.0
+VA-0327,Covaresa,109.0,4,2,3,1,18.0,Buen estado,1,0,0,931.0
+VA-0328,Covaresa,117.0,4,2,3,0,25.0,Buen estado,1,0,0,750.0
+VA-0329,Villa del Prado,93.0,3,2,5,1,14.0,Reformado/Nuevo,0,0,1,1062.0
+VA-0330,Parquesol,110.0,3,2,1,0,16.0,Buen estado,1,0,1,983.0
+VA-0331,Villa del Prado,85.0,3,2,6,1,19.0,Reformado/Nuevo,1,0,1,1063.0
+VA-0332,Delicias,91.0,3,2,5,0,35.0,Reformado/Nuevo,0,0,1,462.0
+VA-0333,Centro,99.0,4,3,2,0,31.0,Reformado/Nuevo,1,0,0,1178.0
+VA-0334,Centro,82.0,3,1,1,1,74.0,Reformado/Nuevo,0,0,0,1203.0
+VA-0335,Centro,93.0,3,1,2,0,74.0,Reformado/Nuevo,2,0,1,1459.0
+VA-0336,Centro,80.0,3,2,2,1,21.0,Buen estado,0,0,1,940.0
+VA-0337,Rondilla,57.0,2,1,3,0,65.0,Reformado/Nuevo,1,0,1,474.0
+VA-0338,Delicias,73.0,2,1,0,0,35.0,Buen estado,0,0,1,596.0
+VA-0339,Huerta del Rey,73.0,2,1,6,1,16.0,Reformado/Nuevo,0,1,0,902.0
+VA-0340,Centro,94.0,4,2,1,1,28.0,Reformado/Nuevo,0,1,1,1035.0
+VA-0341,Huerta del Rey,79.0,3,1,2,0,46.0,Buen estado,0,0,1,601.0
+VA-0342,Huerta del Rey,35.0,1,1,1,1,45.0,Buen estado,0,1,1,529.0
+VA-0343,Centro,75.0,3,1,2,0,84.0,Reformado/Nuevo,0,0,1,1256.0
+VA-0344,Huerta del Rey,46.0,1,1,5,1,30.0,A reformar,1,0,1,627.0
+VA-0345,Villa del Prado,112.0,4,2,4,1,4.0,Reformado/Nuevo,1,1,1,1338.0
+VA-0346,Covaresa,44.0,1,1,1,1,22.0,Buen estado,1,0,1,651.0
+VA-0347,Covaresa,107.0,4,3,6,1,13.0,Reformado/Nuevo,1,0,0,1194.0
+VA-0348,Centro,60.0,2,1,5,1,27.0,Buen estado,1,1,1,1078.0
+VA-0349,Villa del Prado,136.0,4,2,5,1,8.0,Reformado/Nuevo,1,1,1,1416.0
+VA-0350,Covaresa,111.0,4,2,5,1,6.0,Buen estado,2,0,0,1117.0
+VA-0351,Huerta del Rey,78.0,2,1,4,1,16.0,Buen estado,1,0,0,793.0
+VA-0352,Rondilla,112.0,4,2,3,1,47.0,Reformado/Nuevo,0,0,1,891.0
+VA-0353,Delicias,48.0,1,1,2,1,32.0,Buen estado,0,0,0,454.0
+VA-0354,Centro,124.0,4,2,1,0,40.0,Buen estado,0,1,0,970.0
+VA-0355,Centro,83.0,2,1,3,1,10.0,Reformado/Nuevo,0,0,1,1025.0
+VA-0356,Delicias,67.0,4,3,6,1,67.0,Reformado/Nuevo,0,1,0,882.0
+VA-0357,Centro,80.0,2,2,3,0,61.0,A reformar,0,1,1,594.0
+VA-0358,Covaresa,,3,1,6,1,29.0,Reformado/Nuevo,1,0,0,900.0
+VA-0359,Pajarillos,73.0,3,1,2,0,72.0,Buen estado,0,0,1,648.0
+VA-0360,Covaresa,97.0,4,3,4,1,5.0,Reformado/Nuevo,1,1,0,1172.0
+VA-0361,Villa del Prado,106.0,4,2,4,1,18.0,Buen estado,1,0,1,988.0
+VA-0362,Delicias,103.0,3,2,4,1,55.0,Reformado/Nuevo,1,0,1,910.0
+VA-0363,Huerta del Rey,63.0,3,1,4,1,51.0,Buen estado,1,0,1,655.0
+VA-0364,Covaresa,103.0,4,3,1,1,18.0,Reformado/Nuevo,1,1,1,1165.0
+VA-0365,Pajarillos,65.0,2,1,1,0,65.0,Reformado/Nuevo,0,1,1,674.0
+VA-0366,Villa del Prado,108.0,4,2,8,1,2.0,Reformado/Nuevo,1,0,1,1403.0
+VA-0367,Pajarillos,80.0,3,1,0,1,43.0,A reformar,0,0,1,471.0
+VA-0368,Pajarillos,51.0,1,1,3,0,31.0,Reformado/Nuevo,0,0,1,420.0
+VA-0369,Parquesol,124.0,5,2,3,1,34.0,Reformado/Nuevo,1,1,1,1100.0
+VA-0370,Centro,130.0,5,3,2,1,39.0,Buen estado,0,1,1,1064.0
+VA-0371,Centro,67.0,2,1,5,1,58.0,Buen estado,2,0,1,1086.0
+VA-0372,Centro,108.0,4,2,4,1,61.0,Buen estado,0,1,1,1004.0
+VA-0373,Centro,107.0,4,3,6,1,63.0,A reformar,0,0,1,995.0
+VA-0374,Delicias,38.0,1,1,2,1,34.0,A reformar,0,0,1,420.0
+VA-0375,Centro,100.0,3,2,3,1,34.0,Buen estado,1,0,1,1097.0
+VA-0376,Parquesol,83.0,3,1,6,1,18.0,Buen estado,1,1,1,1007.0
+VA-0377,Rondilla,72.0,2,1,8,1,40.0,A reformar,0,0,1,493.0
+VA-0378,Centro,54.0,1,1,7,1,79.0,Reformado/Nuevo,2,1,1,1576.0
+VA-0379,Rondilla,83.0,3,2,4,1,38.0,Buen estado,0,1,1,697.0
+VA-0380,Parquesol,58.0,2,1,1,1,8.0,Reformado/Nuevo,1,0,1,897.0
+VA-0381,Centro,95.0,3,1,0,1,17.0,Reformado/Nuevo,2,0,1,1362.0
+VA-0382,Delicias,65.0,2,1,5,1,31.0,A reformar,0,0,0,476.0
+VA-0383,Covaresa,95.0,3,2,5,1,11.0,Reformado/Nuevo,1,1,0,1148.0
+VA-0384,Rondilla,86.0,4,2,4,1,64.0,Buen estado,0,0,0,650.0
+VA-0385,Delicias,60.0,2,1,2,1,34.0,Buen estado,0,1,1,598.0
+VA-0386,Rondilla,87.0,3,1,4,0,43.0,Buen estado,0,0,1,420.0
+VA-0387,Parquesol,107.0,4,2,2,1,31.0,Buen estado,0,0,0,848.0
+VA-0388,Centro,59.0,2,1,3,1,60.0,Reformado/Nuevo,0,0,1,1065.0
+VA-0389,Delicias,83.0,2,1,2,1,41.0,Reformado/Nuevo,0,1,1,692.0
+VA-0390,Rondilla,59.0,2,1,6,0,53.0,Reformado/Nuevo,0,0,1,420.0
+VA-0391,Pajarillos,83.0,2,2,1,1,63.0,Buen estado,0,0,1,678.0
+VA-0392,Villa del Prado,119.0,4,3,3,1,4.0,Reformado/Nuevo,2,1,1,1380.0
+VA-0393,Villa del Prado,102.0,4,2,2,1,12.0,Reformado/Nuevo,0,0,0,1079.0
+VA-0394,Delicias,82.0,3,2,4,0,50.0,A reformar,0,1,0,420.0
+VA-0395,Villa del Prado,156.0,5,2,3,1,4.0,Buen estado,2,1,1,1198.0
+VA-0396,Pajarillos,93.0,3,2,6,1,55.0,Buen estado,0,0,0,661.0
+VA-0397,Rondilla,89.0,3,1,1,1,40.0,A reformar,0,0,1,475.0
+VA-0398,Huerta del Rey,81.0,2,1,1,1,33.0,A reformar,1,1,1,679.0
+VA-0399,Delicias,52.0,2,1,5,1,32.0,Buen estado,1,0,0,558.0
+VA-0400,Delicias,116.0,4,2,2,1,48.0,Buen estado,0,0,1,751.0
+VA-0401,Centro,94.0,3,2,1,0,64.0,A reformar,0,0,1,834.0
+VA-0402,Pajarillos,89.0,3,1,3,0,46.0,Buen estado,0,0,1,420.0
+VA-0403,Huerta del Rey,80.0,2,2,4,1,32.0,Reformado/Nuevo,1,1,1,935.0
+VA-0404,Rondilla,51.0,1,1,0,0,60.0,Buen estado,0,0,1,493.0
+VA-0405,Villa del Prado,108.0,4,2,2,1,12.0,Buen estado,1,1,0,989.0
+VA-0406,Rondilla,71.0,3,1,5,0,57.0,A reformar,1,0,0,420.0
+VA-0407,Villa del Prado,62.0,2,1,3,1,16.0,Buen estado,1,0,1,779.0
+VA-0408,Centro,97.0,4,2,0,1,81.0,A reformar,0,0,1,974.0
+VA-0409,Pajarillos,67.0,2,1,2,1,65.0,A reformar,0,0,0,420.0
+VA-0410,Centro,124.0,4,3,4,0,85.0,Reformado/Nuevo,2,1,0,1538.0
+VA-0411,Parquesol,116.0,3,2,1,1,10.0,Reformado/Nuevo,2,0,1,1222.0
+VA-0412,Pajarillos,53.0,2,1,5,1,50.0,Reformado/Nuevo,0,1,1,665.0
+VA-0413,Pajarillos,78.0,2,2,4,0,61.0,Buen estado,0,0,1,420.0
+VA-0414,Covaresa,125.0,4,2,3,1,19.0,Buen estado,1,1,1,1006.0
+VA-0415,Covaresa,149.0,4,3,6,1,19.0,Buen estado,1,0,0,1061.0
+VA-0416,Huerta del Rey,87.0,3,1,2,0,46.0,A reformar,0,0,1,533.0
+VA-0417,Parquesol,99.0,3,2,1,1,15.0,Reformado/Nuevo,1,0,0,1079.0
+VA-0418,Villa del Prado,86.0,3,1,4,1,17.0,Buen estado,1,0,1,859.0
+VA-0419,Delicias,84.0,3,1,3,0,46.0,Reformado/Nuevo,1,1,1,532.0
+VA-0420,Delicias,78.0,3,2,2,0,42.0,Buen estado,0,0,1,523.0
+VA-0421,Rondilla,90.0,3,2,2,1,48.0,Buen estado,0,0,1,627.0
+VA-0422,Delicias,64.0,2,1,2,0,62.0,Buen estado,0,0,1,516.0
+VA-0423,Centro,98.0,3,2,2,1,10.0,Reformado/Nuevo,0,1,1,1201.0
+VA-0424,Huerta del Rey,92.0,3,2,4,1,21.0,Buen estado,1,0,0,798.0
+VA-0425,Centro,84.0,2,2,4,1,72.0,Buen estado,0,0,1,996.0
+VA-0426,Covaresa,117.0,4,2,3,1,24.0,Buen estado,2,1,1,1051.0
+VA-0427,Huerta del Rey,69.0,2,1,2,1,24.0,Buen estado,2,0,1,815.0
+VA-0428,Rondilla,76.0,2,1,2,0,52.0,Buen estado,0,0,1,483.0
+VA-0429,Villa del Prado,98.0,3,2,2,1,8.0,Buen estado,1,1,1,1044.0
+VA-0430,Centro,83.0,2,1,1,1,7.0,Buen estado,0,0,1,988.0
+VA-0431,Centro,44.0,2,1,2,0,61.0,Buen estado,1,0,1,850.0
+VA-0432,Delicias,77.0,2,1,2,1,36.0,Buen estado,0,1,0,577.0
+VA-0433,Covaresa,97.0,4,2,3,1,30.0,Buen estado,0,1,1,849.0
+VA-0434,Centro,87.0,3,1,5,1,42.0,Reformado/Nuevo,1,0,1,1133.0
+VA-0435,Centro,97.0,3,1,2,0,72.0,Reformado/Nuevo,1,0,1,1438.0
+VA-0436,Delicias,76.0,2,1,7,1,,Reformado/Nuevo,1,0,1,859.0
+VA-0437,Centro,99.0,3,2,5,1,5.0,Reformado/Nuevo,0,1,1,1420.0
+VA-0438,Rondilla,75.0,3,1,8,0,65.0,Buen estado,0,1,1,420.0
+VA-0439,Delicias,78.0,3,1,6,1,63.0,Buen estado,1,0,1,762.0
+VA-0440,Centro,102.0,4,2,4,0,60.0,Reformado/Nuevo,0,0,1,1065.0
+VA-0441,Centro,128.0,4,2,3,0,62.0,A reformar,1,0,0,750.0
+VA-0442,Pajarillos,99.0,3,2,1,1,40.0,A reformar,0,1,1,593.0
+VA-0443,Villa del Prado,110.0,3,2,4,1,,Buen estado,1,0,1,1142.0
+VA-0444,Villa del Prado,60.0,2,1,4,1,18.0,Buen estado,0,1,1,814.0
+VA-0445,Rondilla,77.0,3,1,3,0,63.0,Reformado/Nuevo,0,1,1,540.0
+VA-0446,Pajarillos,45.0,2,1,4,1,56.0,Reformado/Nuevo,0,0,1,564.0
+VA-0447,Pajarillos,53.0,2,1,3,0,61.0,Reformado/Nuevo,0,0,0,420.0
+VA-0448,Delicias,80.0,2,2,3,1,35.0,Reformado/Nuevo,1,1,0,767.0
+VA-0449,Villa del Prado,65.0,1,1,2,1,10.0,Buen estado,1,0,1,857.0
+VA-0450,Centro,54.0,2,1,4,0,66.0,A reformar,0,0,1,440.0
+VA-0451,Delicias,102.0,3,2,6,1,69.0,A reformar,0,1,1,818.0
+VA-0452,Covaresa,128.0,4,3,5,0,5.0,Reformado/Nuevo,1,1,1,1073.0
+VA-0453,Huerta del Rey,95.0,3,2,5,0,26.0,Buen estado,0,0,1,534.0
+VA-0454,Pajarillos,74.0,2,1,0,1,37.0,Buen estado,0,0,0,463.0
+VA-0455,Centro,82.0,3,1,6,1,62.0,A reformar,0,1,0,888.0
+VA-0456,Huerta del Rey,71.0,2,1,2,1,32.0,Buen estado,0,0,0,611.0
+VA-0457,Centro,125.0,3,3,6,1,78.0,Reformado/Nuevo,0,0,1,1648.0
+VA-0458,Huerta del Rey,100.0,3,2,1,1,31.0,Reformado/Nuevo,1,0,1,1027.0
+VA-0459,Centro,143.0,4,3,3,1,45.0,Buen estado,0,1,0,1018.0
+VA-0460,Centro,142.0,5,2,4,0,67.0,Buen estado,0,0,0,763.0
+VA-0461,Centro,82.0,2,2,4,0,56.0,A reformar,2,0,1,742.0
+VA-0462,Delicias,36.0,1,1,2,0,50.0,Buen estado,0,0,0,420.0
+VA-0463,Delicias,83.0,2,1,4,0,55.0,Buen estado,0,0,0,420.0
+VA-0464,Covaresa,98.0,3,2,3,1,32.0,Reformado/Nuevo,0,0,1,968.0
+VA-0465,Pajarillos,72.0,3,1,2,0,50.0,Buen estado,0,0,1,420.0
+VA-0466,Villa del Prado,75.0,3,1,4,1,11.0,Reformado/Nuevo,1,0,1,935.0
+VA-0467,Parquesol,98.0,3,1,1,1,6.0,Reformado/Nuevo,0,0,0,1079.0
+VA-0468,Rondilla,76.0,3,1,4,0,30.0,Buen estado,0,0,0,420.0
+VA-0469,Parquesol,69.0,2,1,0,1,21.0,A reformar,2,1,1,708.0
+VA-0470,Pajarillos,61.0,2,1,3,1,47.0,Buen estado,0,0,1,450.0
+VA-0471,Centro,89.0,3,2,2,0,80.0,Buen estado,0,1,1,1023.0
+VA-0472,Pajarillos,75.0,2,1,2,0,48.0,A reformar,0,1,1,420.0
+VA-0473,Centro,76.0,3,1,3,1,3.0,Buen estado,0,1,1,1083.0
+VA-0474,Rondilla,55.0,1,1,4,1,33.0,Reformado/Nuevo,0,1,1,657.0
+VA-0475,Huerta del Rey,,3,1,7,0,38.0,Buen estado,2,1,0,429.0
+VA-0476,Pajarillos,92.0,2,2,5,1,40.0,Reformado/Nuevo,0,0,1,812.0
+VA-0477,Centro,58.0,2,1,4,1,18.0,Buen estado,2,0,1,1029.0
+VA-0478,Covaresa,122.0,5,2,3,1,16.0,Reformado/Nuevo,1,0,1,1114.0
+VA-0479,Pajarillos,69.0,2,1,2,0,61.0,Buen estado,0,0,1,531.0
+VA-0480,Huerta del Rey,108.0,3,1,0,1,20.0,Buen estado,0,0,0,829.0
+VA-0481,Covaresa,109.0,4,3,2,1,28.0,Buen estado,1,1,1,1010.0
+VA-0482,Delicias,66.0,2,1,5,1,38.0,Buen estado,0,0,1,638.0
+VA-0483,Huerta del Rey,81.0,4,2,2,1,40.0,Buen estado,1,1,1,822.0
+VA-0484,Covaresa,66.0,2,1,3,1,22.0,Reformado/Nuevo,1,0,1,824.0
+VA-0485,Covaresa,108.0,3,2,2,1,33.0,Buen estado,1,0,0,880.0
+VA-0486,Pajarillos,81.0,2,2,2,1,45.0,Buen estado,0,1,1,595.0
+VA-0487,Centro,86.0,2,2,0,1,2.0,Reformado/Nuevo,0,0,1,1118.0
+VA-0488,Parquesol,71.0,2,1,4,0,,A reformar,1,0,0,420.0
+VA-0489,Pajarillos,75.0,2,1,3,1,62.0,Reformado/Nuevo,0,1,1,679.0
+VA-0490,Rondilla,81.0,2,2,4,1,38.0,Buen estado,0,0,1,678.0
+VA-0491,Huerta del Rey,58.0,2,1,3,1,28.0,Buen estado,1,0,1,728.0
+VA-0492,Covaresa,88.0,4,2,5,1,5.0,Reformado/Nuevo,0,1,0,1123.0
+VA-0493,Parquesol,93.0,3,2,5,1,34.0,,2,1,0,1003.0
+VA-0494,Parquesol,100.0,3,1,5,1,25.0,Buen estado,1,0,1,997.0
+VA-0495,Huerta del Rey,77.0,3,1,3,0,50.0,Reformado/Nuevo,0,0,1,526.0
+VA-0496,Villa del Prado,101.0,4,2,2,0,6.0,Reformado/Nuevo,0,1,1,1188.0
+VA-0497,Covaresa,133.0,4,2,7,1,23.0,Buen estado,2,0,1,1077.0
+VA-0498,Centro,88.0,3,2,0,1,15.0,Buen estado,1,0,0,1047.0
+VA-0499,Pajarillos,70.0,3,1,1,1,70.0,A reformar,0,0,1,498.0
+VA-0500,Pajarillos,86.0,3,2,2,0,67.0,A reformar,1,0,1,541.0
+VA-0501,Delicias,93.0,3,1,4,1,61.0,Buen estado,1,0,1,732.0
+VA-0502,Covaresa,61.0,1,1,0,1,13.0,Buen estado,1,0,1,778.0
+VA-0503,Parquesol,103.0,3,2,4,0,13.0,Buen estado,1,0,1,716.0
+VA-0504,Rondilla,78.0,2,2,3,0,70.0,Reformado/Nuevo,0,0,1,632.0
+VA-0505,Delicias,,1,1,3,0,28.0,A reformar,0,0,1,420.0
+VA-0506,Centro,94.0,3,2,3,0,32.0,Buen estado,0,1,1,744.0
+VA-0507,Pajarillos,65.0,2,1,3,0,72.0,Reformado/Nuevo,0,0,1,494.0
+VA-0508,Rondilla,80.0,3,1,1,0,42.0,Buen estado,0,0,1,589.0
+VA-0509,Pajarillos,71.0,2,1,1,1,43.0,Buen estado,0,0,1,546.0
+VA-0510,Delicias,73.0,3,1,2,0,31.0,Buen estado,0,0,1,533.0
+VA-0511,Covaresa,97.0,3,2,4,1,18.0,Buen estado,1,0,1,885.0
+VA-0512,Villa del Prado,119.0,5,2,3,1,6.0,Reformado/Nuevo,1,1,0,1229.0
+VA-0513,Pajarillos,51.0,2,1,3,1,43.0,Buen estado,0,1,1,488.0
+VA-0514,Rondilla,52.0,1,1,3,1,65.0,Reformado/Nuevo,0,0,0,603.0
+VA-0515,Centro,93.0,2,2,3,0,83.0,Buen estado,0,0,0,809.0
+VA-0516,Centro,,3,1,2,1,83.0,Buen estado,1,1,1,1188.0
+VA-0517,Villa del Prado,110.0,3,1,1,1,4.0,Reformado/Nuevo,1,1,0,1221.0
+VA-0518,Rondilla,85.0,2,2,6,1,54.0,Buen estado,0,0,0,665.0
+VA-0519,Pajarillos,91.0,2,2,3,1,35.0,Reformado/Nuevo,0,0,0,727.0
+VA-0520,Centro,73.0,3,1,4,1,84.0,Reformado/Nuevo,0,0,1,1299.0
+VA-0521,Covaresa,61.0,3,1,3,1,12.0,Buen estado,0,0,1,729.0
+VA-0522,Villa del Prado,102.0,3,1,5,1,10.0,Reformado/Nuevo,0,0,1,1185.0
+VA-0523,Pajarillos,35.0,1,1,3,1,57.0,A reformar,0,0,1,420.0
+VA-0524,Rondilla,67.0,2,1,0,0,61.0,Buen estado,0,1,0,540.0
+VA-0525,Rondilla,93.0,3,1,6,1,61.0,Reformado/Nuevo,0,1,1,885.0
+VA-0526,Huerta del Rey,52.0,2,1,2,0,36.0,Reformado/Nuevo,0,0,1,616.0
+VA-0527,Villa del Prado,113.0,3,2,1,1,18.0,Reformado/Nuevo,1,1,0,1146.0
+VA-0528,Parquesol,107.0,4,2,1,1,29.0,Buen estado,1,1,0,913.0
+VA-0529,Centro,95.0,3,2,4,0,78.0,Reformado/Nuevo,1,0,1,1346.0
+VA-0530,Rondilla,85.0,3,2,4,0,37.0,Buen estado,0,0,0,420.0
+VA-0531,Rondilla,60.0,2,1,4,0,57.0,Buen estado,1,0,1,420.0
+VA-0532,Pajarillos,75.0,3,1,6,1,46.0,A reformar,1,1,1,632.0
+VA-0533,Pajarillos,65.0,2,1,2,0,46.0,A reformar,0,0,0,420.0
+VA-0534,Covaresa,117.0,4,2,3,1,31.0,A reformar,2,1,0,784.0
+VA-0535,Delicias,76.0,1,1,4,0,67.0,Buen estado,0,0,0,420.0
+VA-0536,Pajarillos,73.0,3,1,8,0,68.0,A reformar,1,0,1,420.0
+VA-0537,Rondilla,100.0,4,2,2,0,42.0,A reformar,0,0,1,517.0
+VA-0538,Parquesol,81.0,2,2,7,1,25.0,Buen estado,2,1,1,1042.0
+VA-0539,Huerta del Rey,60.0,1,1,1,0,25.0,A reformar,0,0,1,577.0
+VA-0540,Centro,58.0,2,1,5,1,61.0,Buen estado,0,1,1,912.0
+VA-0541,Pajarillos,71.0,3,1,4,1,47.0,Buen estado,1,0,1,555.0
+VA-0542,Covaresa,107.0,3,1,5,1,30.0,Buen estado,1,0,1,955.0
+VA-0543,Parquesol,75.0,2,1,0,1,8.0,Reformado/Nuevo,1,0,0,932.0
+VA-0544,Delicias,79.0,3,2,0,1,60.0,A reformar,1,0,1,551.0
+VA-0545,Covaresa,87.0,2,2,0,1,20.0,Buen estado,1,0,0,834.0
+VA-0546,Villa del Prado,64.0,2,1,3,1,6.0,Reformado/Nuevo,1,1,1,1003.0
+VA-0547,Centro,117.0,5,3,4,1,14.0,Buen estado,0,1,1,1157.0
+VA-0548,Delicias,66.0,2,1,6,0,47.0,A reformar,0,0,1,420.0
+VA-0549,Huerta del Rey,36.0,1,1,3,1,21.0,Reformado/Nuevo,0,1,0,637.0
+VA-0550,Delicias,56.0,2,1,0,1,33.0,Reformado/Nuevo,0,1,0,571.0
+VA-0551,Huerta del Rey,45.0,1,1,1,0,35.0,Buen estado,0,0,1,571.0
+VA-0552,Rondilla,79.0,3,2,0,0,68.0,Reformado/Nuevo,0,0,1,796.0
+VA-0553,Covaresa,119.0,4,2,5,1,15.0,Buen estado,1,1,0,1093.0
+VA-0554,Covaresa,89.0,2,2,5,1,27.0,Reformado/Nuevo,2,0,1,1000.0
+VA-0555,Rondilla,70.0,2,1,8,0,57.0,Reformado/Nuevo,0,1,1,420.0
+VA-0556,Villa del Prado,143.0,4,2,2,1,19.0,Buen estado,1,0,1,998.0
+VA-0557,Centro,81.0,3,2,0,1,26.0,Buen estado,0,0,1,890.0
+VA-0558,Centro,84.0,3,1,1,1,82.0,Buen estado,0,0,1,998.0
+VA-0559,Delicias,79.0,3,2,3,1,28.0,Reformado/Nuevo,0,0,1,742.0
+VA-0560,Covaresa,124.0,4,2,7,1,30.0,Buen estado,1,0,1,1029.0
+VA-0561,Delicias,46.0,2,1,1,0,63.0,Reformado/Nuevo,0,0,1,619.0
+VA-0562,Parquesol,127.0,4,2,1,1,7.0,Reformado/Nuevo,2,1,1,1295.0
+VA-0563,Centro,60.0,2,1,4,0,72.0,Reformado/Nuevo,1,0,0,973.0
+VA-0564,Centro,35.0,1,1,4,0,84.0,Buen estado,0,0,1,605.0
+VA-0565,Villa del Prado,80.0,3,2,2,1,12.0,Buen estado,1,1,1,946.0
+VA-0566,Covaresa,119.0,4,3,5,1,27.0,Buen estado,2,0,1,1111.0
+VA-0567,Villa del Prado,35.0,1,1,1,1,2.0,Buen estado,1,1,1,876.0
+VA-0568,Huerta del Rey,81.0,2,2,6,1,39.0,A reformar,1,1,1,820.0
+VA-0569,Pajarillos,60.0,2,1,1,1,51.0,Buen estado,0,0,1,497.0
+VA-0570,Villa del Prado,85.0,3,1,1,1,3.0,Reformado/Nuevo,1,0,0,1048.0
+VA-0571,Huerta del Rey,57.0,3,1,2,1,21.0,Buen estado,0,1,0,605.0
+VA-0572,Delicias,72.0,3,1,1,0,53.0,Reformado/Nuevo,0,0,0,544.0
+VA-0573,Villa del Prado,83.0,3,2,3,1,7.0,Reformado/Nuevo,1,0,1,1039.0
+VA-0574,Covaresa,70.0,3,1,4,1,33.0,Buen estado,1,0,1,778.0
+VA-0575,Rondilla,48.0,1,1,3,0,64.0,A reformar,0,0,1,420.0
+VA-0576,Pajarillos,81.0,3,2,4,0,71.0,A reformar,0,0,1,420.0
+VA-0577,Centro,55.0,2,1,2,0,63.0,Buen estado,1,0,1,839.0
+VA-0578,Pajarillos,86.0,3,1,0,0,43.0,Buen estado,1,0,0,535.0
+VA-0579,Huerta del Rey,87.0,3,2,8,1,17.0,Buen estado,1,0,1,980.0
+VA-0580,Parquesol,99.0,4,2,5,1,6.0,Reformado/Nuevo,1,0,1,1278.0
+VA-0581,Huerta del Rey,95.0,4,2,0,1,41.0,A reformar,1,0,1,711.0
+VA-0582,Pajarillos,52.0,2,1,3,0,48.0,Buen estado,0,0,1,420.0
+VA-0583,Huerta del Rey,47.0,2,1,4,1,23.0,Reformado/Nuevo,1,0,1,744.0
+VA-0584,Villa del Prado,99.0,3,1,1,1,13.0,Buen estado,1,1,1,991.0
+VA-0585,Covaresa,85.0,3,2,3,1,12.0,Reformado/Nuevo,1,0,1,995.0
+VA-0586,Parquesol,65.0,3,1,3,1,22.0,Reformado/Nuevo,0,1,0,787.0
+VA-0587,Centro,69.0,2,1,1,0,37.0,Buen estado,0,0,1,796.0
+VA-0588,Centro,120.0,5,2,1,1,69.0,Buen estado,1,1,1,1266.0
+VA-0589,Centro,120.0,4,3,5,1,79.0,Buen estado,0,0,1,1262.0
+VA-0590,Centro,94.0,3,2,2,1,58.0,Buen estado,0,0,0,827.0
+VA-0591,Centro,61.0,2,1,2,1,80.0,Reformado/Nuevo,0,0,1,1241.0
+VA-0592,Delicias,74.0,3,1,4,0,64.0,Buen estado,0,1,0,420.0
+VA-0593,Parquesol,125.0,4,2,4,1,30.0,Buen estado,1,0,1,941.0
+VA-0594,Villa del Prado,95.0,4,3,2,1,8.0,Buen estado,1,1,0,1030.0
+VA-0595,Rondilla,89.0,3,1,6,1,48.0,Reformado/Nuevo,0,1,1,827.0
+VA-0596,Huerta del Rey,80.0,2,2,4,1,26.0,Reformado/Nuevo,0,0,1,812.0
+VA-0597,Delicias,61.0,2,1,2,0,69.0,A reformar,0,0,0,420.0
+VA-0598,Centro,91.0,3,2,3,0,42.0,A reformar,1,1,0,671.0
+VA-0599,Parquesol,62.0,2,1,4,1,20.0,Buen estado,1,0,0,702.0
+VA-0600,Centro,68.0,2,1,1,0,56.0,Reformado/Nuevo,1,0,1,1214.0
+VA-0601,Centro,36.0,1,1,3,1,30.0,Buen estado,0,1,1,731.0
+VA-0602,Parquesol,81.0,3,1,4,1,21.0,Buen estado,1,0,1,825.0
+VA-0603,Centro,85.0,3,2,3,0,76.0,A reformar,0,0,1,714.0
+VA-0604,Centro,104.0,3,2,4,1,28.0,Reformado/Nuevo,1,0,1,1284.0
+VA-0605,Centro,88.0,3,1,3,1,75.0,Reformado/Nuevo,1,0,1,1444.0
+VA-0606,Huerta del Rey,71.0,2,1,1,1,35.0,Buen estado,1,0,1,777.0
+VA-0607,Parquesol,91.0,3,1,2,1,16.0,Reformado/Nuevo,0,0,0,923.0
+VA-0608,Villa del Prado,119.0,4,3,3,1,17.0,Buen estado,2,1,1,1084.0
+VA-0609,Huerta del Rey,113.0,5,3,5,1,45.0,A reformar,1,0,1,874.0
+VA-0610,Delicias,58.0,2,1,4,0,55.0,Buen estado,0,0,1,420.0
+VA-0611,Centro,63.0,2,1,3,0,66.0,Buen estado,0,0,1,698.0
+VA-0612,Rondilla,65.0,3,1,8,1,44.0,A reformar,0,1,1,577.0
+VA-0613,Covaresa,91.0,3,2,1,1,17.0,Reformado/Nuevo,1,0,1,1003.0
+VA-0614,Centro,84.0,3,2,1,1,75.0,Reformado/Nuevo,0,0,0,1258.0
+VA-0615,Rondilla,84.0,3,2,2,0,45.0,Buen estado,1,1,1,578.0
+VA-0616,Pajarillos,89.0,3,2,1,0,36.0,Reformado/Nuevo,1,0,1,735.0
+VA-0617,Centro,78.0,3,1,4,0,60.0,Reformado/Nuevo,1,0,1,1034.0
+VA-0618,Parquesol,108.0,3,2,0,1,17.0,Buen estado,1,0,1,966.0
+VA-0619,Rondilla,77.0,3,1,1,1,35.0,A reformar,0,0,1,490.0
+VA-0620,Delicias,60.0,1,1,2,1,67.0,A reformar,0,1,1,537.0
+VA-0621,Parquesol,55.0,2,1,4,1,21.0,Buen estado,1,0,1,680.0
+VA-0622,Parquesol,120.0,4,2,6,1,11.0,Reformado/Nuevo,0,0,0,1171.0
+VA-0623,Villa del Prado,82.0,3,1,5,1,11.0,Reformado/Nuevo,1,1,0,1066.0
+VA-0624,Huerta del Rey,49.0,2,1,1,1,42.0,Buen estado,0,0,1,589.0
+VA-0625,Covaresa,159.0,5,3,3,1,34.0,Reformado/Nuevo,0,0,0,1075.0
+VA-0626,Villa del Prado,103.0,4,2,0,1,5.0,Reformado/Nuevo,0,1,1,1225.0
+VA-0627,Huerta del Rey,42.0,1,1,2,0,48.0,Buen estado,2,0,1,558.0
+VA-0628,Delicias,59.0,2,1,5,1,69.0,Buen estado,0,0,1,674.0
+VA-0629,Centro,63.0,3,1,3,1,29.0,Reformado/Nuevo,0,1,1,927.0
+VA-0630,Parquesol,64.0,3,1,1,1,16.0,Buen estado,2,0,1,813.0
+VA-0631,Delicias,49.0,1,1,3,0,61.0,A reformar,0,0,1,420.0
+VA-0632,Rondilla,85.0,2,2,1,1,51.0,Buen estado,0,1,0,628.0
+VA-0633,Huerta del Rey,37.0,1,1,2,1,40.0,Reformado/Nuevo,1,0,0,601.0
+VA-0634,Covaresa,115.0,4,2,3,1,17.0,A reformar,1,1,1,867.0
+VA-0635,Centro,103.0,4,2,2,0,77.0,Buen estado,0,0,1,1005.0
+VA-0636,Huerta del Rey,62.0,2,1,7,1,46.0,Reformado/Nuevo,1,0,1,837.0
+VA-0637,Covaresa,82.0,3,2,3,1,,Buen estado,1,1,0,843.0
+VA-0638,Parquesol,99.0,4,2,5,1,30.0,Buen estado,1,0,0,939.0
+VA-0639,Parquesol,98.0,3,2,5,1,17.0,Buen estado,1,0,0,953.0
+VA-0640,Villa del Prado,119.0,5,2,4,1,8.0,Reformado/Nuevo,1,1,1,1226.0
+VA-0641,Centro,136.0,5,2,3,1,12.0,Buen estado,0,0,1,1059.0
+VA-0642,Villa del Prado,108.0,3,2,0,0,10.0,Reformado/Nuevo,0,0,1,1135.0
+VA-0643,Parquesol,87.0,3,2,4,1,20.0,Buen estado,1,0,0,839.0
+VA-0644,Villa del Prado,114.0,4,3,2,1,7.0,Reformado/Nuevo,1,1,0,1252.0
+VA-0645,Centro,58.0,2,1,1,1,72.0,Reformado/Nuevo,0,1,1,1185.0
+VA-0646,Rondilla,51.0,2,1,3,0,40.0,Reformado/Nuevo,0,1,1,431.0
+VA-0647,Covaresa,86.0,3,2,4,1,4.0,Reformado/Nuevo,0,1,0,1050.0
+VA-0648,Delicias,90.0,2,2,7,1,71.0,Reformado/Nuevo,0,0,1,965.0
+VA-0649,Delicias,68.0,2,1,2,0,70.0,Buen estado,0,0,0,549.0
+VA-0650,Huerta del Rey,77.0,2,1,3,0,30.0,Reformado/Nuevo,1,1,1,687.0
+VA-0651,Centro,73.0,3,1,5,1,16.0,Buen estado,1,0,1,1122.0
+VA-0652,Covaresa,97.0,3,2,2,1,29.0,Buen estado,1,1,1,913.0
+VA-0653,Covaresa,99.0,3,2,1,1,33.0,Reformado/Nuevo,2,1,1,1100.0
+VA-0654,Delicias,64.0,2,1,2,1,46.0,Buen estado,0,0,1,506.0
+VA-0655,Huerta del Rey,84.0,3,1,6,1,44.0,A reformar,2,0,0,715.0
+VA-0656,Centro,106.0,4,2,1,0,63.0,Reformado/Nuevo,1,1,0,1506.0
+VA-0657,Parquesol,82.0,2,2,2,1,23.0,A reformar,1,0,1,710.0
+VA-0658,Villa del Prado,81.0,2,1,3,1,14.0,Buen estado,2,1,1,954.0
+VA-0659,Delicias,76.0,3,1,5,1,58.0,Buen estado,0,0,1,673.0
+VA-0660,Covaresa,113.0,5,2,7,1,8.0,Reformado/Nuevo,2,0,1,1278.0
+VA-0661,Villa del Prado,131.0,5,2,3,1,19.0,Buen estado,1,1,0,1004.0
+VA-0662,Pajarillos,61.0,2,1,7,1,36.0,Buen estado,0,1,1,647.0
+VA-0663,Covaresa,90.0,3,2,1,1,23.0,Buen estado,1,0,1,865.0
+VA-0664,Parquesol,131.0,5,2,1,1,,Buen estado,1,0,0,982.0
+VA-0665,Centro,42.0,1,1,7,1,64.0,Buen estado,0,0,1,836.0
+VA-0666,Centro,97.0,3,2,3,1,60.0,Reformado/Nuevo,2,0,0,1485.0
+VA-0667,Parquesol,67.0,1,1,1,1,27.0,Reformado/Nuevo,1,0,1,852.0
+VA-0668,Centro,58.0,2,1,3,1,82.0,Reformado/Nuevo,1,0,0,1301.0
+VA-0669,Parquesol,74.0,2,1,5,1,7.0,Buen estado,1,0,0,909.0
+VA-0670,Parquesol,69.0,2,1,5,1,5.0,Reformado/Nuevo,1,0,0,971.0
+VA-0671,Centro,90.0,2,2,6,1,75.0,Buen estado,0,1,0,1135.0
+VA-0672,Rondilla,84.0,3,2,3,1,38.0,Buen estado,0,1,1,711.0
+VA-0673,Centro,98.0,2,2,6,1,38.0,Buen estado,0,1,1,1055.0
+VA-0674,Huerta del Rey,71.0,3,1,3,1,20.0,Buen estado,1,0,1,786.0
+VA-0675,Villa del Prado,119.0,4,3,4,1,5.0,Buen estado,2,0,0,1133.0
+VA-0676,Pajarillos,79.0,3,1,5,0,66.0,A reformar,0,0,1,420.0
+VA-0677,Centro,114.0,4,3,3,1,83.0,A reformar,0,1,0,1062.0
+VA-0678,Villa del Prado,119.0,4,2,0,1,2.0,Reformado/Nuevo,1,0,1,1311.0
+VA-0679,Pajarillos,84.0,3,2,2,1,53.0,Reformado/Nuevo,0,1,0,669.0
+VA-0680,Rondilla,91.0,3,2,4,0,45.0,Reformado/Nuevo,0,0,1,463.0
+VA-0681,Rondilla,82.0,1,2,1,1,29.0,Buen estado,0,0,1,659.0
+VA-0682,Parquesol,97.0,3,2,1,1,22.0,Buen estado,1,0,1,907.0
+VA-0683,Centro,140.0,5,3,2,0,55.0,Reformado/Nuevo,1,0,1,1470.0
+VA-0684,Delicias,80.0,3,1,0,0,30.0,Reformado/Nuevo,0,0,1,730.0
+VA-0685,Pajarillos,57.0,3,1,4,1,54.0,Buen estado,1,1,1,580.0
+VA-0686,Covaresa,111.0,3,2,2,1,16.0,Reformado/Nuevo,2,0,1,1173.0
+VA-0687,Covaresa,122.0,4,3,1,1,34.0,Buen estado,1,1,0,975.0
+VA-0688,Parquesol,113.0,3,1,4,1,21.0,Reformado/Nuevo,2,0,1,1071.0
+VA-0689,Delicias,105.0,4,3,5,0,40.0,Buen estado,0,0,1,512.0
+VA-0690,Parquesol,83.0,3,2,0,1,26.0,Buen estado,0,1,0,814.0
+VA-0691,Villa del Prado,119.0,4,2,1,1,6.0,Reformado/Nuevo,1,0,0,1213.0
+VA-0692,Huerta del Rey,68.0,2,1,7,1,48.0,Reformado/Nuevo,1,1,1,941.0
+VA-0693,Huerta del Rey,83.0,3,1,2,1,29.0,Reformado/Nuevo,1,1,0,858.0
+VA-0694,Parquesol,96.0,3,1,7,1,21.0,Buen estado,1,0,0,899.0
+VA-0695,Centro,89.0,4,2,2,1,20.0,Buen estado,0,0,0,935.0
+VA-0696,Covaresa,127.0,4,2,1,1,29.0,Buen estado,1,0,0,882.0
+VA-0697,Parquesol,84.0,3,2,1,1,11.0,Reformado/Nuevo,1,1,1,1018.0
+VA-0698,Covaresa,62.0,2,1,1,1,11.0,Reformado/Nuevo,1,0,1,861.0
+VA-0699,Centro,64.0,2,1,6,1,80.0,A reformar,0,0,1,890.0
+VA-0700,Huerta del Rey,35.0,1,1,8,1,32.0,Buen estado,0,1,0,630.0
+VA-0701,Covaresa,129.0,4,2,7,1,14.0,Buen estado,2,0,1,1106.0
+VA-0702,Centro,103.0,4,2,5,1,81.0,A reformar,1,0,1,1246.0
+VA-0703,Villa del Prado,128.0,4,3,5,1,15.0,Reformado/Nuevo,2,0,1,1334.0
+VA-0704,Centro,77.0,2,1,4,1,57.0,Buen estado,0,1,1,845.0
+VA-0705,Centro,70.0,3,1,5,1,65.0,A reformar,0,0,1,801.0
+VA-0706,Pajarillos,84.0,2,2,1,1,35.0,Buen estado,1,0,1,672.0
+VA-0707,Villa del Prado,93.0,2,2,2,0,12.0,Reformado/Nuevo,1,1,0,954.0
+VA-0708,Rondilla,48.0,1,1,4,1,63.0,A reformar,0,1,1,426.0
+VA-0709,Parquesol,113.0,3,2,6,1,28.0,Reformado/Nuevo,2,1,0,1222.0
+VA-0710,Delicias,82.0,3,1,4,0,35.0,Buen estado,0,0,1,420.0
+VA-0711,Delicias,,3,2,5,1,35.0,Reformado/Nuevo,0,1,1,898.0
+VA-0712,Covaresa,95.0,3,2,3,1,12.0,Buen estado,0,0,1,874.0
+VA-0713,Huerta del Rey,65.0,3,1,4,0,28.0,Buen estado,1,0,1,505.0
+VA-0714,Villa del Prado,93.0,3,1,8,1,9.0,Reformado/Nuevo,2,1,1,1228.0
+VA-0715,Villa del Prado,93.0,3,1,1,0,14.0,A reformar,2,0,0,770.0
+VA-0716,Pajarillos,86.0,4,2,6,1,30.0,Buen estado,1,0,0,765.0
+VA-0717,Rondilla,55.0,2,1,3,1,30.0,Buen estado,0,0,0,520.0
+VA-0718,Pajarillos,87.0,3,2,4,0,45.0,Reformado/Nuevo,0,0,1,448.0
+VA-0719,Centro,95.0,3,2,6,1,10.0,Reformado/Nuevo,1,0,1,1372.0
+VA-0720,Delicias,71.0,3,1,2,1,39.0,Buen estado,0,0,1,585.0
+VA-0721,Pajarillos,60.0,1,1,2,0,67.0,Buen estado,0,0,1,494.0
+VA-0722,Parquesol,79.0,2,1,3,0,32.0,Buen estado,1,0,1,567.0
+VA-0723,Centro,95.0,3,1,0,0,64.0,Reformado/Nuevo,0,0,1,1253.0
+VA-0724,Delicias,66.0,2,1,3,0,39.0,Buen estado,1,0,0,420.0
+VA-0725,Covaresa,64.0,2,1,2,1,25.0,Buen estado,1,0,1,718.0
+VA-0726,Rondilla,68.0,2,1,6,1,64.0,Buen estado,0,1,0,726.0
+VA-0727,Centro,35.0,1,1,1,0,75.0,Buen estado,0,0,1,766.0
+VA-0728,Rondilla,82.0,3,2,3,1,35.0,Buen estado,1,1,1,734.0
+VA-0729,Parquesol,147.0,5,3,7,1,27.0,Buen estado,2,0,0,1104.0
+VA-0730,Centro,107.0,3,2,6,1,66.0,A reformar,0,1,1,1083.0
+VA-0731,Centro,75.0,2,1,4,1,57.0,A reformar,1,0,1,833.0
+VA-0732,Rondilla,75.0,2,1,3,0,71.0,Buen estado,0,0,1,491.0
+VA-0733,Delicias,100.0,3,1,2,0,71.0,Buen estado,0,0,1,722.0
+VA-0734,Huerta del Rey,89.0,3,1,2,1,44.0,A reformar,1,1,1,692.0
+VA-0735,Villa del Prado,84.0,3,2,1,1,14.0,Reformado/Nuevo,1,0,1,1031.0
+VA-0736,Rondilla,63.0,3,1,5,1,53.0,Buen estado,0,0,1,634.0
+VA-0737,Villa del Prado,129.0,4,2,2,1,17.0,Buen estado,1,0,0,941.0
+VA-0738,Rondilla,42.0,1,1,4,0,41.0,A reformar,0,0,1,420.0
+VA-0739,Huerta del Rey,67.0,3,1,2,1,32.0,Reformado/Nuevo,0,0,1,771.0
+VA-0740,Villa del Prado,41.0,1,1,3,1,13.0,Reformado/Nuevo,0,1,1,824.0
+VA-0741,Huerta del Rey,85.0,3,1,3,1,30.0,Reformado/Nuevo,1,1,0,859.0
+VA-0742,Parquesol,86.0,2,2,5,1,17.0,Buen estado,0,1,1,1006.0
+VA-0743,Delicias,77.0,2,1,1,1,43.0,Reformado/Nuevo,0,0,1,687.0
+VA-0744,Huerta del Rey,68.0,3,1,2,1,36.0,Buen estado,1,0,1,679.0
+VA-0745,Parquesol,123.0,4,2,1,0,30.0,A reformar,2,1,0,865.0
+VA-0746,Rondilla,55.0,2,1,0,1,37.0,,0,0,1,513.0
+VA-0747,Villa del Prado,92.0,2,2,4,1,19.0,Reformado/Nuevo,2,0,1,1023.0
+VA-0748,Covaresa,122.0,4,2,1,0,25.0,Buen estado,0,0,1,930.0
+VA-0749,Pajarillos,75.0,3,1,0,0,64.0,Buen estado,0,1,1,652.0
+VA-0750,Covaresa,98.0,4,2,6,1,21.0,Reformado/Nuevo,0,1,1,1186.0
+VA-0751,Centro,75.0,3,1,3,1,2.0,Reformado/Nuevo,1,0,0,1191.0
+VA-0752,Pajarillos,86.0,2,1,1,1,30.0,Buen estado,0,0,1,632.0
+VA-0753,Covaresa,145.0,5,2,0,1,32.0,Buen estado,2,1,1,1012.0
+VA-0754,Villa del Prado,61.0,2,1,1,1,20.0,,1,0,1,744.0
+VA-0755,Centro,51.0,1,1,3,1,10.0,Reformado/Nuevo,0,1,0,834.0
+VA-0756,Rondilla,66.0,2,1,4,0,39.0,Buen estado,0,0,1,420.0
+VA-0757,Covaresa,107.0,4,2,4,1,31.0,Buen estado,2,0,1,947.0
+VA-0758,Covaresa,126.0,5,2,1,1,7.0,Reformado/Nuevo,1,0,0,1172.0
+VA-0759,Rondilla,66.0,2,1,4,1,34.0,Buen estado,1,1,1,669.0
+VA-0760,Delicias,47.0,2,1,2,1,71.0,Reformado/Nuevo,0,1,1,682.0
+VA-0761,Centro,115.0,4,2,3,0,75.0,Reformado/Nuevo,1,0,1,1430.0
+VA-0762,Parquesol,114.0,4,2,5,1,25.0,Reformado/Nuevo,2,0,0,1140.0
+VA-0763,Parquesol,49.0,1,1,2,1,22.0,Reformado/Nuevo,0,1,0,729.0
+VA-0764,Delicias,112.0,4,2,1,1,55.0,Reformado/Nuevo,0,0,0,859.0
+VA-0765,Centro,80.0,3,2,6,0,75.0,Buen estado,0,1,1,767.0
+VA-0766,Covaresa,80.0,3,2,1,1,13.0,Buen estado,1,1,1,915.0
+VA-0767,Delicias,59.0,2,1,2,1,62.0,Buen estado,0,0,1,579.0
+VA-0768,Rondilla,69.0,2,1,4,0,38.0,Buen estado,0,0,1,420.0
+VA-0769,Villa del Prado,99.0,4,2,4,1,14.0,Buen estado,2,0,1,1018.0
+VA-0770,Rondilla,69.0,2,1,5,1,38.0,A reformar,0,0,0,465.0
+VA-0771,Centro,71.0,2,1,1,0,74.0,Reformado/Nuevo,0,0,1,1227.0
+VA-0772,Rondilla,63.0,2,1,2,1,31.0,Buen estado,0,1,1,594.0
+VA-0773,Centro,106.0,4,3,1,1,28.0,Reformado/Nuevo,1,0,1,1306.0
+VA-0774,Villa del Prado,,3,1,3,1,2.0,Reformado/Nuevo,0,1,1,1098.0
+VA-0775,Rondilla,68.0,2,1,2,0,60.0,Buen estado,2,0,1,619.0
+VA-0776,Centro,80.0,3,2,4,1,22.0,Buen estado,0,0,1,894.0
+VA-0777,Parquesol,109.0,4,2,0,1,14.0,Buen estado,1,0,1,957.0
+VA-0778,Delicias,74.0,3,1,0,1,48.0,Buen estado,0,0,0,501.0
+VA-0779,Delicias,87.0,3,2,3,1,29.0,Reformado/Nuevo,1,0,0,751.0
+VA-0780,Delicias,57.0,2,1,7,1,32.0,Buen estado,0,1,1,710.0
+VA-0781,Delicias,57.0,2,1,6,1,39.0,Reformado/Nuevo,0,0,1,687.0
+VA-0782,Covaresa,100.0,4,2,8,1,5.0,Reformado/Nuevo,1,1,1,1351.0
+VA-0783,Parquesol,107.0,4,2,2,1,24.0,Reformado/Nuevo,1,1,1,1125.0
+VA-0784,Villa del Prado,94.0,3,1,0,1,9.0,Buen estado,0,1,0,881.0
+VA-0785,Parquesol,53.0,2,1,2,1,21.0,Buen estado,1,1,1,747.0
+VA-0786,Pajarillos,83.0,3,1,4,1,36.0,Buen estado,0,0,1,604.0
+VA-0787,Covaresa,105.0,3,2,1,1,13.0,Buen estado,1,1,1,969.0
+VA-0788,Villa del Prado,80.0,3,2,2,1,14.0,Buen estado,1,0,1,917.0
+VA-0789,Huerta del Rey,62.0,2,1,0,0,51.0,A reformar,0,0,1,468.0
+VA-0790,Pajarillos,75.0,2,1,3,1,30.0,Buen estado,0,1,1,624.0
+VA-0791,Centro,89.0,3,2,1,1,26.0,A reformar,1,0,0,907.0
+VA-0792,Covaresa,91.0,3,2,1,1,20.0,Buen estado,1,0,1,845.0
+VA-0793,Huerta del Rey,55.0,2,1,2,1,,Buen estado,1,0,1,712.0
+VA-0794,Covaresa,76.0,2,1,2,1,7.0,Reformado/Nuevo,0,0,0,851.0
+VA-0795,Centro,94.0,4,2,3,1,16.0,A reformar,2,0,1,1101.0
+VA-0796,Rondilla,88.0,3,2,4,1,46.0,Buen estado,0,0,0,634.0
+VA-0797,Pajarillos,66.0,2,1,1,1,34.0,Buen estado,1,0,0,493.0
+VA-0798,Covaresa,108.0,3,1,5,1,26.0,Buen estado,1,0,0,933.0
+VA-0799,Delicias,59.0,2,1,0,1,41.0,Buen estado,0,0,1,509.0
+VA-0800,Pajarillos,74.0,2,1,3,1,51.0,Reformado/Nuevo,0,0,1,615.0
+VA-0801,Delicias,68.0,2,1,3,0,59.0,Reformado/Nuevo,0,1,0,420.0
+VA-0802,Centro,143.0,5,2,7,1,36.0,Buen estado,2,0,0,1279.0
+VA-0803,Covaresa,81.0,2,2,3,1,25.0,Reformado/Nuevo,0,0,1,913.0
+VA-0804,Covaresa,35.0,1,1,1,1,33.0,Buen estado,0,0,1,540.0
+VA-0805,Huerta del Rey,,1,1,3,1,26.0,Buen estado,0,1,0,566.0
+VA-0806,Delicias,78.0,3,2,2,1,28.0,Reformado/Nuevo,0,0,1,722.0
+VA-0807,Pajarillos,58.0,1,1,3,1,40.0,Reformado/Nuevo,0,1,1,603.0
+VA-0808,Pajarillos,68.0,2,1,1,0,38.0,Buen estado,0,0,1,534.0
+VA-0809,Huerta del Rey,78.0,3,1,3,1,39.0,Buen estado,0,0,1,682.0
+VA-0810,Centro,83.0,4,2,1,0,74.0,Reformado/Nuevo,0,0,1,1295.0
+VA-0811,Pajarillos,76.0,3,1,4,1,60.0,A reformar,0,0,0,420.0
+VA-0812,Rondilla,84.0,4,3,3,0,42.0,Buen estado,0,0,0,420.0
+VA-0813,Centro,37.0,1,1,0,1,75.0,Buen estado,1,0,0,876.0
+VA-0814,Pajarillos,60.0,2,1,6,1,34.0,Buen estado,0,1,1,689.0
+VA-0815,Rondilla,61.0,3,1,4,0,32.0,Reformado/Nuevo,0,1,1,427.0
+VA-0816,Huerta del Rey,46.0,2,1,2,0,46.0,A reformar,2,0,1,440.0
+VA-0817,Covaresa,115.0,4,3,0,1,32.0,Buen estado,2,0,1,1008.0
+VA-0818,Villa del Prado,74.0,3,1,4,1,,Buen estado,1,1,1,931.0
+VA-0819,Centro,64.0,2,1,2,1,19.0,A reformar,0,1,1,718.0
+VA-0820,Villa del Prado,85.0,2,2,6,1,16.0,Reformado/Nuevo,2,0,1,1130.0
+VA-0821,Rondilla,78.0,3,2,0,1,33.0,Reformado/Nuevo,0,0,1,723.0
+VA-0822,Centro,107.0,4,2,0,0,55.0,Reformado/Nuevo,0,0,1,1330.0
+VA-0823,Villa del Prado,89.0,4,2,7,1,6.0,Reformado/Nuevo,1,0,0,1128.0
+VA-0824,Villa del Prado,119.0,4,3,7,1,1.0,Reformado/Nuevo,2,0,0,1430.0
+VA-0825,Covaresa,70.0,2,1,0,1,21.0,Buen estado,1,0,0,729.0
+VA-0826,Pajarillos,62.0,2,1,4,1,65.0,Reformado/Nuevo,0,0,0,588.0
+VA-0827,Villa del Prado,60.0,2,1,1,1,19.0,Reformado/Nuevo,2,0,1,932.0
+VA-0828,Villa del Prado,72.0,3,1,4,1,12.0,Reformado/Nuevo,2,1,0,949.0
+VA-0829,Delicias,88.0,3,2,6,1,51.0,A reformar,0,0,0,566.0
+VA-0830,Huerta del Rey,66.0,2,1,1,1,18.0,Buen estado,1,0,1,773.0
+VA-0831,Parquesol,79.0,2,1,1,1,21.0,Buen estado,1,1,0,802.0
+VA-0832,Huerta del Rey,,3,1,0,0,29.0,Buen estado,0,0,1,712.0
+VA-0833,Centro,97.0,3,2,0,1,73.0,Buen estado,1,0,1,1192.0
+VA-0834,Centro,85.0,3,1,0,1,58.0,Reformado/Nuevo,0,0,1,1136.0
+VA-0835,Huerta del Rey,55.0,2,1,5,1,22.0,A reformar,1,1,1,757.0
+VA-0836,Villa del Prado,110.0,4,2,2,1,20.0,Buen estado,2,0,1,1032.0
+VA-0837,Pajarillos,77.0,3,1,3,0,48.0,Buen estado,0,1,1,420.0
+VA-0838,Villa del Prado,115.0,5,3,5,1,11.0,Reformado/Nuevo,1,1,1,1381.0
+VA-0839,Covaresa,76.0,3,1,3,1,31.0,Buen estado,2,1,1,836.0
+VA-0840,Covaresa,84.0,3,1,3,1,35.0,Reformado/Nuevo,2,0,0,786.0
+VA-0841,Centro,67.0,2,1,0,0,72.0,Reformado/Nuevo,0,0,0,1095.0
+VA-0842,Delicias,86.0,2,1,3,1,41.0,Buen estado,1,0,0,619.0
+VA-0843,Centro,98.0,4,2,1,1,31.0,Reformado/Nuevo,0,0,1,1085.0
+VA-0844,Pajarillos,53.0,1,1,5,1,42.0,Reformado/Nuevo,0,0,1,635.0
+VA-0845,Centro,35.0,2,1,2,0,59.0,Buen estado,1,0,1,750.0
+VA-0846,Villa del Prado,39.0,2,1,4,1,12.0,A reformar,1,0,1,579.0
+VA-0847,Centro,35.0,1,1,4,1,32.0,A reformar,1,0,1,680.0
+VA-0848,Pajarillos,97.0,3,1,4,1,66.0,Reformado/Nuevo,0,0,1,859.0
+VA-0849,Huerta del Rey,68.0,2,1,2,1,33.0,Reformado/Nuevo,0,0,1,758.0
+VA-0850,Covaresa,74.0,3,1,2,1,27.0,Buen estado,2,1,1,892.0
+VA-0851,Centro,89.0,4,3,6,0,74.0,A reformar,0,1,1,665.0
+VA-0852,Delicias,40.0,1,1,0,1,41.0,A reformar,0,1,1,420.0
+VA-0853,Parquesol,113.0,4,3,1,1,18.0,Buen estado,2,0,0,987.0
+VA-0854,Rondilla,70.0,2,1,4,1,55.0,Buen estado,0,0,1,573.0
+VA-0855,Parquesol,75.0,2,1,5,1,30.0,Reformado/Nuevo,1,1,0,966.0
+VA-0856,Parquesol,88.0,3,2,2,1,10.0,Reformado/Nuevo,0,0,0,926.0
+VA-0857,Centro,44.0,2,1,4,0,59.0,Reformado/Nuevo,1,0,0,838.0
+VA-0858,Huerta del Rey,70.0,2,1,3,0,33.0,Buen estado,2,0,1,563.0
+VA-0859,Covaresa,91.0,2,2,0,1,22.0,Reformado/Nuevo,0,0,1,944.0
+VA-0860,Centro,119.0,5,2,4,0,71.0,A reformar,0,0,1,688.0
+VA-0861,Delicias,72.0,3,1,5,0,33.0,Buen estado,0,0,0,420.0
+VA-0862,Huerta del Rey,89.0,3,2,8,1,37.0,Reformado/Nuevo,1,1,1,1070.0
+VA-0863,Huerta del Rey,85.0,2,2,0,1,35.0,A reformar,0,0,1,670.0
+VA-0864,Huerta del Rey,74.0,3,1,4,1,24.0,Buen estado,1,0,1,810.0
+VA-0865,Villa del Prado,119.0,4,2,2,1,13.0,A reformar,1,0,1,911.0
+VA-0866,Covaresa,112.0,3,1,0,1,29.0,A reformar,1,1,1,788.0
+VA-0867,Centro,60.0,2,1,4,1,23.0,Reformado/Nuevo,1,1,0,984.0
+VA-0868,Parquesol,105.0,4,2,1,1,12.0,Buen estado,1,1,1,990.0
+VA-0869,Rondilla,89.0,4,2,2,1,42.0,Reformado/Nuevo,1,0,1,724.0
+VA-0870,Pajarillos,85.0,3,2,2,1,55.0,A reformar,0,0,1,512.0
+VA-0871,Villa del Prado,94.0,4,2,2,1,18.0,Buen estado,0,0,1,889.0
+VA-0872,Parquesol,87.0,3,1,3,1,29.0,A reformar,1,0,1,715.0
+VA-0873,Delicias,81.0,3,1,2,0,54.0,Reformado/Nuevo,0,0,1,611.0
+VA-0874,Villa del Prado,67.0,3,1,3,1,15.0,Buen estado,1,1,1,865.0
+VA-0875,Centro,91.0,4,3,1,0,66.0,A reformar,1,0,0,967.0
+VA-0876,Centro,57.0,2,1,4,0,32.0,Buen estado,0,0,1,487.0
+VA-0877,Delicias,70.0,2,1,5,1,44.0,Reformado/Nuevo,1,0,1,777.0
+VA-0878,Delicias,93.0,3,2,1,0,68.0,Buen estado,0,0,0,740.0
+VA-0879,Centro,83.0,3,1,3,1,56.0,Reformado/Nuevo,0,1,1,1194.0
+VA-0880,Parquesol,108.0,3,2,4,0,28.0,Reformado/Nuevo,0,1,1,859.0
+VA-0881,Parquesol,67.0,2,1,3,0,26.0,Buen estado,1,1,1,577.0
+VA-0882,Delicias,82.0,3,1,2,0,43.0,Reformado/Nuevo,0,0,1,608.0
+VA-0883,Centro,35.0,2,1,4,1,18.0,Buen estado,0,0,1,729.0
+VA-0884,Centro,57.0,3,1,0,1,19.0,Buen estado,0,0,1,842.0
+VA-0885,Rondilla,66.0,2,1,2,1,39.0,Buen estado,0,0,1,558.0
+VA-0886,Centro,79.0,2,1,3,1,27.0,Reformado/Nuevo,0,0,0,905.0
+VA-0887,Delicias,69.0,2,1,0,0,45.0,Reformado/Nuevo,0,0,1,619.0
+VA-0888,Parquesol,79.0,3,2,3,1,6.0,Reformado/Nuevo,1,0,0,1007.0
+VA-0889,Centro,138.0,4,2,4,0,65.0,Reformado/Nuevo,0,0,0,1120.0
+VA-0890,Parquesol,99.0,4,2,5,1,24.0,Buen estado,1,1,0,1039.0
+VA-0891,Delicias,88.0,3,1,1,0,72.0,Buen estado,1,0,0,720.0
+VA-0892,Rondilla,70.0,2,1,8,1,48.0,A reformar,0,0,1,514.0
+VA-0893,Rondilla,72.0,2,1,4,1,44.0,Buen estado,0,0,1,576.0
+VA-0894,Villa del Prado,,3,2,2,1,9.0,Reformado/Nuevo,1,0,0,986.0
+VA-0895,Delicias,55.0,1,1,2,1,33.0,Reformado/Nuevo,1,0,1,675.0
+VA-0896,Parquesol,115.0,3,2,3,1,31.0,A reformar,1,1,1,900.0
+VA-0897,Parquesol,123.0,4,2,6,1,17.0,Buen estado,1,0,1,1070.0
+VA-0898,Rondilla,84.0,3,1,3,0,45.0,A reformar,1,0,1,420.0
+VA-0899,Centro,53.0,2,1,4,1,20.0,Reformado/Nuevo,2,0,1,1125.0
+VA-0900,Centro,98.0,3,2,2,0,37.0,Reformado/Nuevo,1,1,1,1186.0
+VA-0901,Parquesol,96.0,3,1,2,1,24.0,Reformado/Nuevo,2,0,0,1007.0
+VA-0902,Centro,82.0,3,1,2,0,84.0,A reformar,1,0,1,1035.0
+VA-0903,Parquesol,110.0,4,3,4,1,23.0,Reformado/Nuevo,2,0,0,1107.0
+VA-0904,Covaresa,107.0,4,3,2,0,22.0,Buen estado,1,1,1,926.0
+VA-0905,Huerta del Rey,77.0,3,1,1,0,30.0,Buen estado,2,0,1,834.0
+VA-0906,Rondilla,92.0,2,1,2,0,43.0,Buen estado,1,1,1,579.0
+VA-0907,Rondilla,59.0,2,1,5,1,34.0,Reformado/Nuevo,0,0,0,631.0
+VA-0908,Villa del Prado,116.0,5,2,4,1,8.0,Reformado/Nuevo,1,1,0,1198.0
+VA-0909,Parquesol,73.0,3,1,2,1,9.0,Reformado/Nuevo,0,0,1,935.0
+VA-0910,Villa del Prado,113.0,3,2,6,1,,A reformar,2,0,1,1017.0
+VA-0911,Covaresa,84.0,3,2,0,1,10.0,Reformado/Nuevo,1,1,0,926.0
+VA-0912,Parquesol,71.0,3,1,0,1,6.0,Reformado/Nuevo,1,1,1,1001.0
+VA-0913,Covaresa,103.0,3,1,1,1,21.0,Buen estado,1,1,1,910.0
+VA-0914,Villa del Prado,35.0,1,1,1,1,12.0,Buen estado,2,0,1,730.0
+VA-0915,Covaresa,54.0,2,1,1,1,31.0,Reformado/Nuevo,1,0,0,674.0
+VA-0916,Huerta del Rey,67.0,2,1,4,1,36.0,Buen estado,1,0,1,729.0
+VA-0917,Parquesol,98.0,3,2,4,1,15.0,Reformado/Nuevo,1,0,1,1076.0
+VA-0918,Pajarillos,58.0,2,1,4,1,63.0,Reformado/Nuevo,0,0,1,643.0
+VA-0919,Delicias,,2,1,4,0,52.0,Buen estado,0,0,1,420.0
+VA-0920,Centro,107.0,4,2,5,1,26.0,Reformado/Nuevo,1,0,1,1353.0
+VA-0921,Rondilla,66.0,2,1,1,0,45.0,Buen estado,0,1,0,529.0
+VA-0922,Huerta del Rey,93.0,3,2,4,1,26.0,Buen estado,0,0,0,794.0
+VA-0923,Rondilla,81.0,2,2,3,1,34.0,Buen estado,0,0,1,668.0
+VA-0924,Rondilla,43.0,2,1,7,1,35.0,Reformado/Nuevo,0,0,1,628.0
+VA-0925,Huerta del Rey,81.0,1,1,1,0,31.0,Buen estado,2,0,0,749.0
+VA-0926,Centro,80.0,3,1,0,1,5.0,Buen estado,0,0,1,1031.0
+VA-0927,Parquesol,89.0,3,2,4,1,27.0,Buen estado,0,1,1,887.0
+VA-0928,Covaresa,62.0,2,1,4,1,22.0,Reformado/Nuevo,0,0,0,715.0
+VA-0929,Covaresa,93.0,3,2,2,0,30.0,Buen estado,0,1,0,739.0
+VA-0930,Parquesol,123.0,5,2,3,1,6.0,Buen estado,1,0,1,1087.0
+VA-0931,Centro,70.0,1,1,0,1,29.0,Buen estado,0,0,1,800.0
+VA-0932,Rondilla,46.0,1,1,7,1,62.0,A reformar,0,1,1,533.0
+VA-0933,Pajarillos,70.0,1,1,1,1,40.0,Buen estado,0,1,0,489.0
+VA-0934,Huerta del Rey,68.0,2,1,0,1,50.0,Reformado/Nuevo,1,0,0,667.0
+VA-0935,Centro,102.0,3,2,0,1,40.0,Reformado/Nuevo,1,0,1,1204.0
+VA-0936,Parquesol,131.0,3,2,3,1,9.0,Reformado/Nuevo,1,1,0,1204.0
+VA-0937,Centro,99.0,4,2,1,1,77.0,Reformado/Nuevo,1,0,0,1498.0
+VA-0938,Pajarillos,64.0,2,1,4,0,,A reformar,0,1,1,420.0
+VA-0939,Centro,58.0,2,1,6,1,42.0,Buen estado,0,1,1,897.0
+VA-0940,Covaresa,91.0,4,3,2,1,19.0,Buen estado,1,0,1,941.0
+VA-0941,Parquesol,101.0,3,2,4,0,29.0,Buen estado,1,1,0,660.0
+VA-0942,Covaresa,127.0,4,3,0,1,33.0,Buen estado,2,1,1,1017.0
+VA-0943,Delicias,53.0,1,1,2,0,29.0,Reformado/Nuevo,0,0,1,538.0
+VA-0944,Rondilla,77.0,3,1,2,1,71.0,A reformar,0,0,1,599.0
+VA-0945,Parquesol,147.0,5,2,1,1,7.0,Reformado/Nuevo,2,1,1,1308.0
+VA-0946,Centro,35.0,1,1,4,0,79.0,Buen estado,0,0,1,554.0
+VA-0947,Centro,97.0,3,2,1,0,68.0,A reformar,1,0,1,1036.0
+VA-0948,Pajarillos,52.0,2,1,6,1,30.0,Buen estado,0,1,1,654.0
+VA-0949,Rondilla,100.0,3,1,4,0,54.0,A reformar,0,1,1,420.0
+VA-0950,Covaresa,72.0,3,1,4,1,32.0,,1,1,1,775.0
+VA-0951,Covaresa,102.0,3,2,7,1,16.0,Reformado/Nuevo,1,1,0,1221.0
+VA-0952,Delicias,51.0,1,1,7,1,38.0,Reformado/Nuevo,0,1,1,719.0
+VA-0953,Centro,127.0,4,3,3,1,3.0,Buen estado,0,0,1,1209.0
+VA-0954,Pajarillos,65.0,2,1,3,0,64.0,Buen estado,0,0,1,420.0
+VA-0955,Villa del Prado,90.0,3,2,2,0,12.0,Reformado/Nuevo,0,1,1,966.0
+VA-0956,Villa del Prado,59.0,1,1,4,1,8.0,Reformado/Nuevo,2,1,1,996.0
+VA-0957,Huerta del Rey,59.0,1,1,3,0,45.0,Buen estado,1,0,0,420.0
+VA-0958,Centro,42.0,2,1,7,1,37.0,Buen estado,0,1,1,851.0
+VA-0959,Centro,97.0,3,2,1,0,79.0,A reformar,0,1,1,951.0
+VA-0960,Delicias,77.0,3,1,2,0,70.0,A reformar,0,0,1,563.0
+VA-0961,Centro,35.0,1,1,2,0,71.0,A reformar,0,1,1,588.0
+VA-0962,Covaresa,102.0,3,2,5,1,23.0,Reformado/Nuevo,1,0,1,1173.0
+VA-0963,Parquesol,91.0,3,2,1,1,22.0,Buen estado,0,1,1,898.0
+VA-0964,Villa del Prado,68.0,2,1,3,1,5.0,Reformado/Nuevo,0,0,1,979.0
+VA-0965,Parquesol,131.0,4,2,3,1,6.0,Reformado/Nuevo,2,0,0,1198.0
+VA-0966,Villa del Prado,81.0,3,2,0,1,12.0,Buen estado,2,1,1,1013.0
+VA-0967,Delicias,98.0,3,2,2,1,62.0,Buen estado,0,1,1,779.0
+VA-0968,Parquesol,128.0,5,2,3,1,20.0,A reformar,2,1,0,897.0
+VA-0969,Covaresa,84.0,3,2,0,1,11.0,Reformado/Nuevo,0,0,1,958.0
+VA-0970,Huerta del Rey,86.0,2,2,3,0,40.0,A reformar,1,0,1,459.0
+VA-0971,Delicias,86.0,3,2,7,1,32.0,Reformado/Nuevo,0,1,1,894.0
+VA-0972,Pajarillos,80.0,2,2,8,1,47.0,Reformado/Nuevo,1,0,1,784.0
+VA-0973,Delicias,95.0,3,2,3,1,35.0,Buen estado,1,0,1,720.0
+VA-0974,Parquesol,97.0,3,2,3,0,10.0,Reformado/Nuevo,1,0,1,879.0
+VA-0975,Centro,91.0,4,2,2,0,61.0,Buen estado,1,0,1,1006.0
+VA-0976,Parquesol,106.0,4,3,8,1,16.0,A reformar,1,0,0,933.0
+VA-0977,Covaresa,95.0,3,2,2,1,20.0,Buen estado,1,1,1,938.0
+VA-0978,Centro,129.0,4,2,3,1,18.0,Reformado/Nuevo,1,0,0,1302.0
+VA-0979,Huerta del Rey,77.0,3,1,0,0,20.0,Reformado/Nuevo,1,1,1,939.0
+VA-0980,Covaresa,101.0,4,2,2,1,20.0,Buen estado,0,1,1,931.0
+VA-0981,Villa del Prado,77.0,3,1,0,1,2.0,Reformado/Nuevo,1,0,0,1022.0
+VA-0982,Delicias,78.0,2,1,4,0,31.0,Buen estado,0,0,0,420.0
+VA-0983,Centro,90.0,3,2,3,0,26.0,Reformado/Nuevo,0,0,0,782.0
+VA-0984,Centro,104.0,3,1,3,1,72.0,A reformar,1,0,1,1010.0
+VA-0985,Delicias,44.0,2,1,2,1,32.0,Reformado/Nuevo,0,0,0,501.0
+VA-0986,Huerta del Rey,100.0,4,3,5,1,17.0,Buen estado,0,1,1,1065.0
+VA-0987,Delicias,73.0,2,1,0,1,36.0,Buen estado,0,1,0,533.0
+VA-0988,Huerta del Rey,81.0,3,2,2,1,35.0,Reformado/Nuevo,2,1,0,939.0
+VA-0989,Parquesol,122.0,4,2,4,1,24.0,Buen estado,2,0,1,1003.0
+VA-0990,Rondilla,82.0,3,1,6,1,30.0,Buen estado,0,1,1,826.0
+VA-0991,Rondilla,79.0,4,2,1,1,70.0,Buen estado,0,1,0,733.0
+VA-0992,Delicias,76.0,2,1,3,0,65.0,Buen estado,0,0,1,465.0
+VA-0993,Parquesol,39.0,2,1,3,1,13.0,A reformar,0,1,1,529.0
+VA-0994,Covaresa,101.0,3,2,6,1,6.0,Reformado/Nuevo,1,0,1,1254.0
+VA-0995,Villa del Prado,105.0,3,2,0,1,4.0,Reformado/Nuevo,2,0,1,1282.0
+VA-0996,Centro,111.0,4,2,3,0,59.0,Reformado/Nuevo,2,1,1,1382.0
+VA-0997,Pajarillos,35.0,1,1,1,0,39.0,Reformado/Nuevo,1,1,1,506.0
+VA-0998,Centro,67.0,3,1,0,1,45.0,Reformado/Nuevo,0,0,1,848.0
+VA-0999,Pajarillos,70.0,2,1,1,0,70.0,A reformar,0,0,1,495.0
+VA-1000,Huerta del Rey,66.0,2,1,8,1,20.0,Buen estado,1,0,1,901.0
+VA-1001,Parquesol,82.0,2,1,1,1,16.0,A reformar,1,0,1,745.0
+VA-1002,Covaresa,107.0,4,2,7,1,21.0,Reformado/Nuevo,1,0,0,1166.0
+VA-1003,Rondilla,107.0,4,2,1,1,31.0,Buen estado,0,1,1,787.0
+VA-1004,Delicias,70.0,2,1,7,1,28.0,A reformar,0,0,0,526.0
+VA-1005,Rondilla,69.0,1,1,4,0,57.0,Reformado/Nuevo,1,0,0,420.0
+VA-1006,Delicias,55.0,2,1,1,0,56.0,Buen estado,0,0,1,540.0
+VA-1007,Delicias,72.0,2,1,3,0,46.0,A reformar,1,1,1,420.0
+VA-1008,Rondilla,97.0,4,2,2,1,50.0,A reformar,0,0,0,500.0
+VA-1009,Parquesol,105.0,4,3,2,1,17.0,Buen estado,1,0,1,1012.0
+VA-1010,Huerta del Rey,87.0,3,1,3,1,16.0,Buen estado,0,1,1,811.0
+VA-1011,Parquesol,86.0,2,1,3,1,14.0,Buen estado,1,1,1,888.0
+VA-1012,Pajarillos,,2,1,4,0,36.0,Reformado/Nuevo,0,0,1,420.0
+VA-1013,Pajarillos,46.0,2,1,5,0,32.0,Buen estado,0,1,1,420.0
+VA-1014,Centro,96.0,3,2,2,1,27.0,A reformar,2,0,1,1078.0
+VA-1015,Delicias,68.0,2,1,6,1,42.0,Buen estado,0,0,1,630.0
+VA-1016,Pajarillos,91.0,3,1,7,1,45.0,Reformado/Nuevo,1,0,1,741.0
+VA-1017,Parquesol,73.0,3,1,0,1,11.0,Reformado/Nuevo,0,0,0,885.0
+VA-1018,Covaresa,139.0,5,2,0,1,7.0,Reformado/Nuevo,1,0,1,1225.0
+VA-1019,Pajarillos,94.0,3,2,3,1,36.0,Reformado/Nuevo,0,0,1,733.0
+VA-1020,Centro,85.0,3,1,3,0,79.0,Buen estado,0,0,0,766.0
+VA-1021,Delicias,40.0,1,1,2,0,49.0,Buen estado,0,0,1,420.0
+VA-1022,Parquesol,101.0,3,1,2,1,33.0,Buen estado,1,0,1,866.0
+VA-1023,Pajarillos,96.0,3,2,4,1,31.0,Buen estado,1,0,0,667.0
+VA-1024,Pajarillos,47.0,2,1,4,1,40.0,Reformado/Nuevo,0,0,0,477.0
+VA-1025,Pajarillos,99.0,4,2,1,0,43.0,Buen estado,0,0,1,681.0
+VA-1026,Huerta del Rey,79.0,3,1,6,0,44.0,Buen estado,0,1,1,420.0
+VA-1027,Rondilla,75.0,2,1,4,0,72.0,Buen estado,0,0,1,461.0
+VA-1028,Rondilla,101.0,3,2,2,1,39.0,Reformado/Nuevo,0,0,1,856.0
+VA-1029,Parquesol,66.0,2,1,4,0,31.0,Buen estado,1,0,1,508.0
+VA-1030,Rondilla,84.0,3,1,1,1,65.0,Buen estado,0,0,1,689.0
+VA-1031,Centro,123.0,4,2,3,1,62.0,A reformar,1,0,1,1062.0
+VA-1032,Covaresa,103.0,3,1,1,1,34.0,Buen estado,2,0,1,870.0
+VA-1033,Parquesol,116.0,4,2,0,1,10.0,Buen estado,1,1,1,1047.0
+VA-1034,Centro,94.0,3,1,2,1,16.0,Buen estado,1,0,0,1054.0
+VA-1035,Centro,76.0,3,1,1,1,26.0,Buen estado,0,0,0,791.0
+VA-1036,Delicias,66.0,2,1,4,1,63.0,Reformado/Nuevo,0,0,0,597.0
+VA-1037,Villa del Prado,79.0,3,1,4,1,,Buen estado,2,0,1,903.0
+VA-1038,Delicias,61.0,2,1,1,1,31.0,Buen estado,0,0,1,572.0
+VA-1039,Centro,83.0,3,2,0,1,76.0,A reformar,1,1,0,1003.0
+VA-1040,Parquesol,91.0,2,2,5,1,21.0,Buen estado,1,0,1,975.0
+VA-1041,Covaresa,105.0,4,3,0,1,,Reformado/Nuevo,1,0,1,1066.0
+VA-1042,Rondilla,43.0,2,1,2,1,51.0,Reformado/Nuevo,0,0,1,529.0
+VA-1043,Parquesol,102.0,3,2,3,0,35.0,Buen estado,2,0,1,727.0
+VA-1044,Covaresa,80.0,3,1,5,1,8.0,Reformado/Nuevo,1,1,0,1038.0
+VA-1045,Rondilla,66.0,2,1,5,1,58.0,Reformado/Nuevo,0,0,1,717.0
+VA-1046,Covaresa,99.0,2,2,4,1,16.0,A reformar,1,1,1,869.0
+VA-1047,Parquesol,118.0,4,2,2,1,8.0,Reformado/Nuevo,1,0,1,1168.0
+VA-1048,Centro,128.0,4,3,4,1,43.0,Reformado/Nuevo,0,1,0,1151.0
+VA-1049,Rondilla,84.0,3,2,2,1,68.0,Reformado/Nuevo,0,1,1,848.0
+VA-1050,Centro,131.0,4,2,1,0,85.0,Reformado/Nuevo,0,0,0,1518.0
+VA-1051,Rondilla,91.0,3,1,3,1,57.0,Buen estado,0,1,1,671.0
+VA-1052,Huerta del Rey,76.0,3,1,4,0,33.0,Buen estado,1,0,0,449.0
+VA-1053,Pajarillos,81.0,2,2,0,1,46.0,Reformado/Nuevo,1,1,1,754.0
+VA-1054,Rondilla,75.0,3,1,0,0,44.0,A reformar,1,0,1,462.0
+VA-1055,Pajarillos,,3,2,5,1,54.0,,0,0,0,687.0
+VA-1056,Villa del Prado,95.0,4,2,5,1,12.0,Reformado/Nuevo,1,0,0,1135.0
+VA-1057,Delicias,56.0,2,1,4,1,35.0,A reformar,0,1,0,420.0
+VA-1058,Villa del Prado,99.0,3,2,3,1,10.0,Reformado/Nuevo,2,1,1,1163.0
+VA-1059,Huerta del Rey,35.0,1,1,5,1,35.0,A reformar,0,1,1,568.0
+VA-1060,Covaresa,74.0,3,1,4,1,22.0,Buen estado,1,0,1,792.0
+VA-1061,Rondilla,93.0,3,1,3,1,37.0,Reformado/Nuevo,0,0,1,727.0
+VA-1062,Pajarillos,70.0,2,1,2,1,61.0,Buen estado,1,0,1,625.0
+VA-1063,Delicias,65.0,3,1,1,1,29.0,Buen estado,1,0,1,637.0
+VA-1064,Villa del Prado,79.0,2,2,2,1,8.0,Buen estado,1,0,0,902.0
+VA-1065,Huerta del Rey,66.0,2,1,2,1,44.0,Buen estado,0,0,1,600.0
+VA-1066,Delicias,73.0,3,1,2,1,53.0,Buen estado,0,0,1,583.0
+VA-1067,Parquesol,108.0,3,2,3,1,12.0,Reformado/Nuevo,1,0,1,1147.0
+VA-1068,Centro,64.0,2,1,1,1,26.0,Buen estado,1,1,1,1040.0
+VA-1069,Villa del Prado,120.0,4,3,5,1,15.0,Reformado/Nuevo,2,0,0,1278.0
+VA-1070,Parquesol,123.0,4,3,1,1,23.0,Reformado/Nuevo,0,1,1,1170.0
+VA-1071,Parquesol,69.0,3,1,3,1,19.0,A reformar,1,1,0,644.0
+VA-1072,Parquesol,76.0,2,1,4,1,8.0,Reformado/Nuevo,1,0,0,907.0
+VA-1073,Centro,79.0,3,2,3,1,19.0,Reformado/Nuevo,2,0,0,1176.0
+VA-1074,Centro,99.0,3,1,2,1,70.0,Buen estado,1,0,0,1078.0
+VA-1075,Pajarillos,54.0,1,1,3,1,50.0,A reformar,0,0,1,420.0
+VA-1076,Huerta del Rey,58.0,2,1,5,1,26.0,Reformado/Nuevo,2,0,1,941.0
+VA-1077,Villa del Prado,90.0,3,1,8,1,15.0,Reformado/Nuevo,0,1,1,1095.0
+VA-1078,Delicias,89.0,4,2,4,1,29.0,Reformado/Nuevo,0,0,1,795.0
+VA-1079,Parquesol,86.0,2,1,5,1,22.0,Reformado/Nuevo,1,0,0,975.0
+VA-1080,Pajarillos,48.0,1,1,0,1,69.0,Buen estado,0,1,0,500.0
+VA-1081,Delicias,131.0,4,2,6,1,36.0,Buen estado,0,0,1,837.0
+VA-1082,Centro,56.0,1,1,7,1,5.0,Reformado/Nuevo,1,0,1,1230.0
+VA-1083,Villa del Prado,122.0,5,2,3,1,11.0,Reformado/Nuevo,1,1,1,1205.0
+VA-1084,Rondilla,88.0,3,2,5,1,46.0,A reformar,0,0,1,560.0
+VA-1085,Pajarillos,70.0,2,1,3,0,51.0,Buen estado,0,0,1,420.0
+VA-1086,Huerta del Rey,88.0,3,2,2,0,48.0,A reformar,0,1,1,530.0
+VA-1087,Covaresa,49.0,2,1,5,1,10.0,Reformado/Nuevo,1,0,1,867.0
+VA-1088,Centro,84.0,2,1,3,1,39.0,Buen estado,0,0,1,829.0
+VA-1089,Pajarillos,70.0,3,1,3,1,67.0,Buen estado,1,0,1,661.0
+VA-1090,Parquesol,94.0,3,2,4,1,23.0,Buen estado,1,0,1,899.0
+VA-1091,Pajarillos,107.0,3,2,5,1,64.0,A reformar,0,0,1,765.0
+VA-1092,Delicias,55.0,2,1,4,0,47.0,Reformado/Nuevo,0,1,0,420.0
+VA-1093,Covaresa,110.0,4,2,1,1,27.0,Buen estado,2,0,1,968.0
+VA-1094,Huerta del Rey,68.0,3,1,3,0,49.0,A reformar,0,0,1,420.0
+VA-1095,Parquesol,104.0,3,2,8,1,22.0,Buen estado,1,1,0,1047.0
+VA-1096,Centro,87.0,3,2,3,0,60.0,Buen estado,1,1,1,885.0
+VA-1097,Parquesol,84.0,3,1,7,1,12.0,Buen estado,1,0,1,931.0
+VA-1098,Parquesol,125.0,4,2,5,1,13.0,Reformado/Nuevo,1,0,1,1282.0
+VA-1099,Delicias,87.0,4,2,4,0,52.0,A reformar,1,1,1,420.0
+VA-1100,Villa del Prado,91.0,2,2,2,1,12.0,Buen estado,1,0,1,929.0
+VA-1101,Centro,73.0,2,1,2,0,68.0,A reformar,0,0,1,718.0
+VA-1102,Pajarillos,79.0,2,2,4,0,32.0,Reformado/Nuevo,0,0,1,505.0
+VA-1103,Rondilla,40.0,1,1,3,0,36.0,Reformado/Nuevo,1,0,1,420.0
+VA-1104,Pajarillos,82.0,2,1,5,1,51.0,Buen estado,1,0,1,664.0
+VA-1105,Pajarillos,46.0,2,1,5,1,37.0,Buen estado,0,0,1,568.0
+VA-1106,Centro,51.0,2,1,2,1,19.0,Buen estado,0,0,1,784.0
+VA-1107,Villa del Prado,111.0,4,2,4,0,1.0,Reformado/Nuevo,1,1,1,1112.0
+VA-1108,Delicias,69.0,3,1,3,0,57.0,Reformado/Nuevo,0,0,1,454.0
+VA-1109,Delicias,58.0,2,1,2,0,57.0,Reformado/Nuevo,0,1,1,607.0
+VA-1110,Centro,72.0,3,1,2,1,79.0,Reformado/Nuevo,0,0,1,1269.0
+VA-1111,Rondilla,113.0,4,2,6,1,35.0,Reformado/Nuevo,1,0,0,979.0
+VA-1112,Parquesol,71.0,1,1,2,1,31.0,Buen estado,1,1,1,756.0
+VA-1113,Parquesol,55.0,1,1,2,1,18.0,Buen estado,0,1,1,767.0
+VA-1114,Covaresa,87.0,3,2,2,1,22.0,Buen estado,1,0,0,834.0
+VA-1115,Covaresa,58.0,2,1,1,1,25.0,A reformar,1,0,1,569.0
+VA-1116,Covaresa,60.0,2,1,3,1,25.0,Buen estado,1,1,1,739.0
+VA-1117,Centro,102.0,3,2,1,1,45.0,A reformar,1,0,1,939.0
+VA-1118,Rondilla,72.0,3,1,5,1,41.0,Reformado/Nuevo,0,0,1,736.0
+VA-1119,Parquesol,73.0,3,1,1,1,31.0,Buen estado,0,1,1,737.0
+VA-1120,Centro,54.0,2,1,3,1,11.0,Reformado/Nuevo,0,0,0,820.0
+VA-1121,Rondilla,75.0,3,1,1,1,39.0,Buen estado,0,0,1,592.0
+VA-1122,Pajarillos,64.0,2,1,8,1,38.0,Buen estado,0,1,0,635.0
+VA-1123,Rondilla,46.0,2,1,3,1,34.0,Reformado/Nuevo,0,1,1,586.0
+VA-1124,Rondilla,111.0,4,2,5,0,66.0,A reformar,0,0,1,420.0
+VA-1125,Delicias,51.0,2,1,5,1,50.0,Buen estado,0,0,0,460.0
+VA-1126,Covaresa,105.0,4,2,4,1,25.0,Reformado/Nuevo,0,0,1,1069.0
+VA-1127,Centro,73.0,2,1,5,1,34.0,Buen estado,0,0,1,909.0
+VA-1128,Villa del Prado,39.0,1,1,1,1,7.0,Buen estado,1,0,1,759.0
+VA-1129,Villa del Prado,104.0,3,1,4,1,9.0,Reformado/Nuevo,1,1,0,1103.0
+VA-1130,Parquesol,108.0,4,3,2,0,11.0,Reformado/Nuevo,1,0,1,1088.0
+VA-1131,Delicias,83.0,3,2,5,0,71.0,A reformar,2,0,1,466.0
+VA-1132,Huerta del Rey,67.0,3,1,7,1,39.0,A reformar,1,0,1,665.0
+VA-1133,Centro,46.0,2,1,6,0,14.0,Reformado/Nuevo,0,0,1,535.0
+VA-1134,Parquesol,91.0,3,2,1,1,28.0,A reformar,1,0,1,738.0
+VA-1135,Delicias,61.0,3,1,2,1,58.0,Buen estado,0,0,1,543.0
+VA-1136,Centro,95.0,3,2,2,1,84.0,A reformar,0,0,1,973.0
+VA-1137,Rondilla,75.0,3,1,1,1,58.0,Buen estado,0,0,0,539.0
+VA-1138,Huerta del Rey,83.0,3,2,1,0,42.0,A reformar,1,0,1,672.0
+VA-1139,Huerta del Rey,72.0,2,1,2,1,36.0,Buen estado,0,0,0,581.0
+VA-1140,Covaresa,103.0,3,2,8,1,10.0,Reformado/Nuevo,0,0,1,1189.0
+VA-1141,Rondilla,,2,1,3,0,50.0,Reformado/Nuevo,0,1,1,420.0
+VA-1142,Villa del Prado,,3,1,4,1,7.0,Reformado/Nuevo,0,0,0,917.0
+VA-1143,Delicias,95.0,3,2,3,1,47.0,Reformado/Nuevo,1,0,1,822.0
+VA-1144,Covaresa,97.0,3,1,4,1,24.0,Buen estado,1,1,1,868.0
+VA-1145,Parquesol,43.0,1,1,7,1,27.0,A reformar,0,0,1,602.0
+VA-1146,Rondilla,85.0,3,1,3,1,38.0,Reformado/Nuevo,0,1,1,764.0
+VA-1147,Rondilla,69.0,3,1,0,0,46.0,Buen estado,0,1,0,491.0
+VA-1148,Delicias,78.0,2,2,3,1,40.0,Buen estado,0,0,1,598.0
+VA-1149,Rondilla,52.0,3,1,8,1,37.0,Buen estado,0,1,0,571.0
+VA-1150,Rondilla,95.0,3,1,2,1,62.0,Reformado/Nuevo,0,0,0,786.0
+VA-1151,Delicias,35.0,1,1,3,1,68.0,Reformado/Nuevo,0,0,1,571.0
+VA-1152,Rondilla,70.0,3,1,1,0,44.0,A reformar,0,0,0,420.0
+VA-1153,Delicias,93.0,3,2,1,1,61.0,A reformar,0,0,1,579.0
+VA-1154,Delicias,47.0,2,1,6,1,67.0,A reformar,1,1,1,626.0
+VA-1155,Covaresa,97.0,3,2,2,0,30.0,Buen estado,1,0,0,733.0
+VA-1156,Delicias,60.0,2,1,2,0,36.0,Buen estado,0,0,1,494.0
+VA-1157,Centro,,2,1,2,0,84.0,A reformar,0,0,1,725.0
+VA-1158,Rondilla,89.0,3,1,7,1,31.0,Buen estado,0,1,1,836.0
+VA-1159,Rondilla,76.0,2,1,1,0,49.0,Reformado/Nuevo,0,1,1,657.0
+VA-1160,Centro,133.0,5,2,5,1,58.0,Buen estado,0,0,1,1096.0
+VA-1161,Rondilla,54.0,1,1,2,0,64.0,Reformado/Nuevo,0,0,1,587.0
+VA-1162,Centro,69.0,2,1,5,1,14.0,Buen estado,0,0,1,958.0
+VA-1163,Villa del Prado,94.0,4,2,8,1,17.0,Reformado/Nuevo,0,0,0,1037.0
+VA-1164,Delicias,103.0,3,1,2,0,62.0,Buen estado,0,0,1,678.0
+VA-1165,Centro,91.0,2,2,1,0,31.0,Buen estado,1,0,1,1077.0
+VA-1166,Rondilla,66.0,2,1,1,0,58.0,Buen estado,0,0,1,549.0
+VA-1167,Rondilla,117.0,4,2,5,1,43.0,Buen estado,2,0,0,849.0
+VA-1168,Huerta del Rey,72.0,2,1,1,1,34.0,A reformar,1,0,1,658.0
+VA-1169,Centro,85.0,3,2,2,0,74.0,Reformado/Nuevo,1,0,0,1344.0
+VA-1170,Parquesol,134.0,5,2,1,1,14.0,Buen estado,1,1,0,1041.0
+VA-1171,Covaresa,89.0,3,2,2,1,29.0,Buen estado,1,1,1,820.0
+VA-1172,Pajarillos,101.0,4,3,0,1,66.0,A reformar,1,0,1,706.0
+VA-1173,Covaresa,73.0,2,1,5,1,8.0,Reformado/Nuevo,1,0,1,1035.0
+VA-1174,Parquesol,74.0,3,1,6,1,,Buen estado,1,0,1,877.0
+VA-1175,Covaresa,40.0,2,1,2,1,14.0,Reformado/Nuevo,1,0,1,739.0
+VA-1176,Covaresa,136.0,4,2,4,1,25.0,Reformado/Nuevo,1,1,1,1134.0
+VA-1177,Delicias,55.0,1,1,4,0,61.0,Buen estado,0,0,0,420.0
+VA-1178,Centro,49.0,2,1,4,0,79.0,A reformar,0,0,0,420.0
+VA-1179,Delicias,68.0,2,1,3,1,66.0,Reformado/Nuevo,0,0,1,726.0
+VA-1180,Covaresa,113.0,3,1,3,1,8.0,Reformado/Nuevo,1,1,0,1134.0
+VA-1181,Pajarillos,65.0,3,1,4,1,59.0,Reformado/Nuevo,0,0,1,626.0
+VA-1182,Villa del Prado,65.0,2,1,4,1,15.0,Reformado/Nuevo,1,1,1,947.0
+VA-1183,Covaresa,107.0,3,1,2,0,25.0,A reformar,2,1,1,743.0
+VA-1184,Pajarillos,67.0,3,1,2,0,39.0,Buen estado,0,1,1,486.0
+VA-1185,Centro,97.0,3,2,2,0,81.0,Reformado/Nuevo,0,0,0,1344.0
+VA-1186,Pajarillos,85.0,3,1,3,1,60.0,Reformado/Nuevo,0,0,1,691.0
+VA-1187,Delicias,,3,2,2,1,49.0,A reformar,1,0,1,556.0
+VA-1188,Centro,92.0,3,2,3,0,80.0,Reformado/Nuevo,0,0,0,1087.0
+VA-1189,Parquesol,49.0,3,1,2,1,30.0,Buen estado,1,0,1,698.0
+VA-1190,Delicias,82.0,2,1,5,0,52.0,A reformar,0,1,1,420.0
+VA-1191,Centro,55.0,2,1,0,1,61.0,Buen estado,0,0,1,783.0
+VA-1192,Covaresa,83.0,3,1,3,1,23.0,Reformado/Nuevo,1,1,1,908.0
+VA-1193,Villa del Prado,144.0,5,2,3,1,10.0,Reformado/Nuevo,0,1,0,1200.0
+VA-1194,Covaresa,140.0,5,2,2,1,30.0,A reformar,2,1,1,911.0
+VA-1195,Centro,63.0,3,1,3,0,80.0,Reformado/Nuevo,0,0,1,1007.0
+VA-1196,Rondilla,84.0,2,2,5,1,65.0,Buen estado,0,0,1,790.0
+VA-1197,Pajarillos,62.0,3,1,2,1,58.0,A reformar,1,0,1,446.0
+VA-1198,Pajarillos,81.0,2,1,6,1,59.0,A reformar,0,1,1,615.0
+VA-1199,Delicias,75.0,2,1,6,1,44.0,Buen estado,0,0,0,599.0
+VA-1200,Centro,69.0,2,1,4,1,81.0,Reformado/Nuevo,2,0,0,1407.0
+VA-1201,Delicias,80.0,4,2,5,1,46.0,Buen estado,0,1,0,715.0
+VA-1202,Centro,68.0,2,1,4,1,3.0,Reformado/Nuevo,1,0,1,1200.0
+VA-1203,Centro,57.0,2,1,3,1,75.0,Reformado/Nuevo,1,0,1,1297.0
+VA-1204,Villa del Prado,78.0,3,2,7,1,6.0,Buen estado,0,1,0,1087.0
+VA-1205,Huerta del Rey,69.0,2,1,2,0,50.0,Reformado/Nuevo,1,1,0,680.0
+VA-1206,Delicias,97.0,3,1,1,1,41.0,Reformado/Nuevo,0,0,1,769.0
+VA-1207,Delicias,81.0,3,2,2,0,62.0,Buen estado,0,0,0,551.0
+VA-1208,Huerta del Rey,53.0,2,1,4,0,30.0,Buen estado,1,0,0,420.0
+VA-1209,Parquesol,118.0,4,2,1,1,8.0,Reformado/Nuevo,1,1,1,1250.0
+VA-1210,Pajarillos,61.0,3,1,6,1,28.0,Buen estado,0,1,1,678.0
+VA-1211,Huerta del Rey,79.0,3,2,2,1,35.0,Buen estado,1,0,1,821.0
+VA-1212,Huerta del Rey,78.0,2,2,5,1,51.0,Buen estado,1,0,0,782.0
+VA-1213,Centro,55.0,2,1,2,0,66.0,Buen estado,1,0,1,840.0
+VA-1214,Rondilla,51.0,1,1,2,0,51.0,Reformado/Nuevo,0,0,1,462.0
+VA-1215,Delicias,77.0,2,1,0,1,47.0,Buen estado,0,1,0,543.0
+VA-1216,Parquesol,76.0,5,2,2,1,31.0,Buen estado,1,1,1,859.0
+VA-1217,Centro,74.0,3,1,3,0,70.0,Reformado/Nuevo,0,0,1,964.0
+VA-1218,Delicias,73.0,3,1,7,1,71.0,Reformado/Nuevo,0,1,1,919.0
+VA-1219,Delicias,105.0,3,2,2,1,39.0,Buen estado,0,0,0,672.0
+VA-1220,Parquesol,107.0,4,2,4,1,6.0,Reformado/Nuevo,2,0,0,1183.0
+VA-1221,Pajarillos,44.0,2,1,3,0,57.0,Buen estado,0,0,0,420.0
+VA-1222,Centro,105.0,4,2,0,0,73.0,Buen estado,2,0,1,1290.0
+VA-1223,Huerta del Rey,,4,2,3,1,44.0,Buen estado,1,0,1,812.0
+VA-1224,Pajarillos,104.0,3,1,0,0,37.0,A reformar,0,0,0,538.0
+VA-1225,Villa del Prado,97.0,3,2,6,1,17.0,Buen estado,1,0,1,1055.0
+VA-1226,Covaresa,55.0,1,1,5,1,24.0,Buen estado,1,0,1,826.0
+VA-1227,Villa del Prado,97.0,3,2,2,1,9.0,Reformado/Nuevo,1,1,1,1164.0
+VA-1228,Parquesol,137.0,5,2,4,1,18.0,Buen estado,1,0,1,979.0
+VA-1229,Pajarillos,85.0,3,2,1,1,39.0,Buen estado,1,0,1,688.0
+VA-1230,Villa del Prado,89.0,4,2,4,1,15.0,Buen estado,1,0,1,925.0
+VA-1231,Rondilla,72.0,3,1,5,1,51.0,Reformado/Nuevo,1,0,0,688.0
+VA-1232,Parquesol,118.0,4,3,5,1,14.0,Buen estado,1,1,1,1175.0
+VA-1233,Parquesol,76.0,3,1,2,1,22.0,Reformado/Nuevo,0,1,0,853.0
+VA-1234,Centro,99.0,4,3,2,1,20.0,Buen estado,1,0,1,1159.0
+VA-1235,Delicias,82.0,3,2,3,1,43.0,Reformado/Nuevo,0,1,1,749.0
+VA-1236,Villa del Prado,102.0,2,2,7,1,2.0,Reformado/Nuevo,1,0,1,1342.0
+VA-1237,Rondilla,69.0,2,1,6,1,37.0,Buen estado,1,1,0,704.0
+VA-1238,Huerta del Rey,77.0,2,1,2,1,30.0,Buen estado,0,0,0,667.0
+VA-1239,Pajarillos,78.0,3,1,5,1,38.0,Buen estado,0,0,1,658.0
+VA-1240,Parquesol,77.0,3,1,6,1,4.0,Reformado/Nuevo,1,0,1,1128.0
+VA-1241,Rondilla,81.0,3,2,2,0,68.0,A reformar,0,0,1,549.0
+VA-1242,Delicias,52.0,2,1,5,1,65.0,A reformar,0,0,0,480.0
+VA-1243,Delicias,76.0,2,1,2,1,61.0,Reformado/Nuevo,0,0,0,675.0
+VA-1244,Rondilla,74.0,3,1,2,0,35.0,Buen estado,0,1,0,540.0
+VA-1245,Delicias,76.0,2,1,1,1,33.0,Buen estado,0,0,1,610.0
+VA-1246,Covaresa,85.0,3,1,3,1,6.0,Reformado/Nuevo,0,0,1,1024.0
+VA-1247,Centro,95.0,4,3,5,0,77.0,Reformado/Nuevo,1,1,1,1394.0
+VA-1248,Centro,85.0,2,2,3,0,,Reformado/Nuevo,0,0,0,906.0
+VA-1249,Pajarillos,35.0,1,1,1,0,44.0,A reformar,1,0,1,420.0
+VA-1250,Covaresa,78.0,3,2,2,1,23.0,Buen estado,2,0,1,884.0
+VA-1251,Rondilla,87.0,3,1,3,1,60.0,,0,1,0,651.0
+VA-1252,Huerta del Rey,87.0,3,2,3,1,19.0,Buen estado,0,1,1,816.0
+VA-1253,Centro,87.0,3,2,3,0,56.0,A reformar,0,1,1,555.0
+VA-1254,Centro,79.0,2,2,0,0,57.0,Buen estado,0,0,1,860.0
+VA-1255,Delicias,54.0,1,1,5,1,45.0,Buen estado,0,0,1,555.0
+VA-1256,Huerta del Rey,75.0,3,1,6,1,45.0,Reformado/Nuevo,1,1,1,918.0
+VA-1257,Parquesol,100.0,3,2,3,1,15.0,Buen estado,1,1,0,896.0
+VA-1258,Huerta del Rey,68.0,2,1,4,0,31.0,Buen estado,0,0,1,422.0
+VA-1259,Centro,82.0,4,2,6,1,23.0,Buen estado,0,1,1,1095.0
+VA-1260,Covaresa,139.0,5,2,4,0,31.0,Buen estado,1,1,0,706.0
+VA-1261,Parquesol,81.0,3,2,4,0,4.0,Reformado/Nuevo,2,0,0,776.0
+VA-1262,Rondilla,60.0,3,1,4,0,62.0,Buen estado,0,0,0,420.0
+VA-1263,Parquesol,120.0,4,2,2,1,18.0,Buen estado,1,0,0,935.0
+VA-1264,Huerta del Rey,64.0,2,1,3,1,52.0,Reformado/Nuevo,1,0,0,687.0
+VA-1265,Centro,76.0,3,1,5,1,44.0,Buen estado,0,0,0,839.0
+VA-1266,Centro,,2,1,2,1,25.0,Buen estado,1,0,0,975.0
+VA-1267,Villa del Prado,79.0,2,1,6,1,17.0,Buen estado,1,1,0,955.0
+VA-1268,Huerta del Rey,90.0,3,2,4,1,19.0,A reformar,0,0,1,698.0
+VA-1269,Covaresa,79.0,4,3,3,1,26.0,Reformado/Nuevo,1,1,0,903.0
+VA-1270,Parquesol,69.0,2,1,4,1,15.0,Reformado/Nuevo,1,0,0,832.0
+VA-1271,Delicias,50.0,1,1,2,0,28.0,Buen estado,0,0,0,420.0
+VA-1272,Rondilla,86.0,2,1,5,1,,Reformado/Nuevo,0,1,0,811.0
+VA-1273,Delicias,60.0,2,1,3,1,38.0,Reformado/Nuevo,0,1,1,665.0
+VA-1274,Centro,96.0,3,2,6,1,16.0,Buen estado,0,0,0,1013.0
+VA-1275,Huerta del Rey,99.0,4,2,3,0,15.0,Reformado/Nuevo,1,0,1,854.0
+VA-1276,Centro,85.0,3,1,4,0,64.0,Reformado/Nuevo,1,0,1,1098.0
+VA-1277,Parquesol,87.0,2,2,8,1,6.0,Buen estado,2,1,0,1091.0
+VA-1278,Pajarillos,,1,1,1,1,36.0,Reformado/Nuevo,0,0,1,507.0
+VA-1279,Centro,104.0,4,2,4,0,72.0,Reformado/Nuevo,0,0,1,1169.0
+VA-1280,Huerta del Rey,50.0,2,1,1,1,29.0,Reformado/Nuevo,0,0,1,699.0
+VA-1281,Covaresa,,3,1,5,1,31.0,Buen estado,2,1,1,972.0
+VA-1282,Delicias,73.0,2,1,3,1,68.0,Buen estado,0,0,1,677.0
+VA-1283,Covaresa,45.0,1,1,7,1,19.0,Reformado/Nuevo,1,1,1,892.0
+VA-1284,Centro,113.0,4,3,6,1,6.0,Reformado/Nuevo,1,1,0,1548.0
+VA-1285,Villa del Prado,80.0,2,1,0,1,2.0,Reformado/Nuevo,1,1,1,1119.0
+VA-1286,Huerta del Rey,123.0,4,2,1,1,26.0,Reformado/Nuevo,0,0,1,1046.0
+VA-1287,Centro,104.0,4,2,4,1,64.0,A reformar,0,0,0,845.0
+VA-1288,Villa del Prado,65.0,2,1,3,1,16.0,Buen estado,1,1,1,846.0
+VA-1289,Centro,123.0,3,2,1,0,59.0,Reformado/Nuevo,1,0,1,1557.0
+VA-1290,Centro,71.0,2,1,1,0,57.0,A reformar,1,0,1,859.0
+VA-1291,Villa del Prado,138.0,4,2,3,1,17.0,Buen estado,1,0,1,1052.0
+VA-1292,Centro,89.0,3,1,0,1,4.0,Reformado/Nuevo,0,1,1,1163.0
+VA-1293,Covaresa,102.0,3,2,6,1,12.0,Buen estado,1,1,0,1083.0
+VA-1294,Delicias,79.0,2,2,5,1,66.0,A reformar,1,0,1,718.0
+VA-1295,Rondilla,63.0,3,1,5,1,35.0,Reformado/Nuevo,0,0,1,677.0
+VA-1296,Parquesol,79.0,3,2,0,1,30.0,Buen estado,0,1,1,820.0
+VA-1297,Centro,87.0,3,2,0,1,24.0,Reformado/Nuevo,1,0,1,1141.0
+VA-1298,Centro,71.0,2,1,3,1,41.0,A reformar,0,1,1,700.0
+VA-1299,Covaresa,97.0,3,2,8,1,32.0,Buen estado,0,0,1,915.0
+VA-1300,Delicias,79.0,3,2,2,1,37.0,Reformado/Nuevo,0,1,1,774.0
+VA-1301,Centro,105.0,3,2,2,0,64.0,Buen estado,2,1,1,1154.0
+VA-1302,Pajarillos,35.0,1,1,1,0,45.0,Buen estado,0,0,0,420.0
+VA-1303,Centro,66.0,2,1,4,1,8.0,Buen estado,0,0,1,907.0
+VA-1304,Covaresa,116.0,4,3,4,1,9.0,Reformado/Nuevo,2,1,0,1218.0
+VA-1305,Delicias,89.0,3,2,1,1,42.0,A reformar,0,0,1,546.0
+VA-1306,Rondilla,72.0,3,1,3,1,50.0,Buen estado,0,0,1,512.0
+VA-1307,Delicias,92.0,3,2,4,0,63.0,Reformado/Nuevo,0,1,1,591.0
+VA-1308,Rondilla,48.0,2,1,3,1,61.0,A reformar,0,0,0,420.0
+VA-1309,Villa del Prado,131.0,4,2,4,1,13.0,Buen estado,2,0,1,1045.0
+VA-1310,Rondilla,85.0,3,1,5,1,35.0,Buen estado,0,0,1,680.0
+VA-1311,Centro,51.0,1,1,4,0,71.0,A reformar,0,0,0,420.0
+VA-1312,Rondilla,96.0,3,2,4,1,46.0,Buen estado,1,1,0,679.0
+VA-1313,Covaresa,86.0,3,2,5,1,5.0,Reformado/Nuevo,1,1,1,1206.0
+VA-1314,Rondilla,79.0,3,2,6,1,40.0,A reformar,0,1,1,668.0
+VA-1315,Huerta del Rey,56.0,2,1,2,1,50.0,Reformado/Nuevo,1,0,1,691.0
+VA-1316,Delicias,95.0,4,3,1,0,70.0,Buen estado,1,0,1,823.0
+VA-1317,Huerta del Rey,51.0,2,1,5,1,28.0,Reformado/Nuevo,1,1,1,924.0
+VA-1318,Delicias,87.0,3,1,1,1,30.0,Reformado/Nuevo,0,0,0,686.0
+VA-1319,Centro,35.0,2,1,6,1,18.0,Buen estado,1,1,1,1038.0
+VA-1320,Centro,69.0,3,1,0,0,59.0,Buen estado,2,0,1,1025.0
+VA-1321,Parquesol,87.0,2,1,6,0,34.0,Buen estado,1,0,1,437.0
+VA-1322,Centro,,5,2,3,0,66.0,A reformar,0,0,1,651.0
+VA-1323,Rondilla,84.0,3,2,5,0,56.0,Buen estado,1,1,1,476.0
+VA-1324,Parquesol,124.0,4,2,2,1,10.0,Reformado/Nuevo,2,1,1,1236.0
+VA-1325,Pajarillos,110.0,3,2,8,0,34.0,Buen estado,0,0,1,420.0
+VA-1326,Villa del Prado,80.0,3,2,1,1,19.0,Buen estado,1,0,0,823.0
+VA-1327,Parquesol,72.0,3,1,2,0,32.0,Buen estado,1,1,1,703.0
+VA-1328,Delicias,54.0,2,1,0,0,67.0,Buen estado,0,0,1,549.0
+VA-1329,Delicias,61.0,2,1,7,1,56.0,Buen estado,0,1,1,711.0
+VA-1330,Huerta del Rey,86.0,3,2,3,0,45.0,Buen estado,0,1,0,488.0
+VA-1331,Covaresa,160.0,5,3,4,1,6.0,Reformado/Nuevo,1,0,0,1229.0
+VA-1332,Delicias,49.0,1,1,4,1,43.0,Buen estado,0,0,1,441.0
+VA-1333,Parquesol,123.0,3,2,6,1,14.0,Reformado/Nuevo,2,1,1,1322.0
+VA-1334,Pajarillos,91.0,3,1,4,1,56.0,A reformar,0,0,1,484.0
+VA-1335,Pajarillos,55.0,1,1,3,0,44.0,A reformar,0,0,1,420.0
+VA-1336,Delicias,101.0,3,2,4,0,35.0,Reformado/Nuevo,1,1,0,650.0
+VA-1337,Parquesol,101.0,3,2,5,1,22.0,Reformado/Nuevo,1,0,1,1194.0
+VA-1338,Delicias,61.0,3,1,1,0,64.0,Buen estado,1,1,1,651.0
+VA-1339,Centro,72.0,2,1,1,0,66.0,,0,0,1,775.0
+VA-1340,Centro,86.0,3,2,0,1,14.0,A reformar,0,0,1,832.0
+VA-1341,Parquesol,95.0,3,2,2,1,23.0,Reformado/Nuevo,1,0,0,1014.0
+VA-1342,Huerta del Rey,76.0,3,1,3,0,41.0,Reformado/Nuevo,0,0,1,563.0
+VA-1343,Rondilla,69.0,3,1,4,0,44.0,A reformar,0,0,1,420.0
+VA-1344,Delicias,87.0,2,2,7,1,64.0,Reformado/Nuevo,0,0,1,871.0
+VA-1345,Delicias,68.0,2,1,2,0,37.0,Buen estado,1,0,1,513.0
+VA-1346,Huerta del Rey,76.0,4,2,5,1,32.0,Reformado/Nuevo,1,1,1,1065.0
+VA-1347,Villa del Prado,128.0,4,2,3,1,,Buen estado,1,0,1,1028.0
+VA-1348,Villa del Prado,97.0,3,2,1,0,4.0,Reformado/Nuevo,1,1,1,1274.0
+VA-1349,Pajarillos,86.0,3,2,4,1,33.0,Buen estado,0,1,0,640.0
+VA-1350,Centro,61.0,2,1,7,1,16.0,Buen estado,1,0,1,1089.0
+VA-1351,Rondilla,81.0,2,2,1,1,29.0,A reformar,0,0,1,538.0
+VA-1352,Covaresa,49.0,2,1,3,1,25.0,Reformado/Nuevo,1,1,0,755.0
+VA-1353,Huerta del Rey,49.0,1,1,0,0,27.0,Reformado/Nuevo,0,0,0,618.0
+VA-1354,Delicias,71.0,2,1,2,1,30.0,Reformado/Nuevo,0,0,0,626.0
+VA-1355,Huerta del Rey,56.0,2,1,4,1,38.0,Buen estado,1,0,1,683.0
+VA-1356,Rondilla,86.0,3,2,5,1,39.0,Buen estado,2,0,1,836.0
+VA-1357,Pajarillos,87.0,3,1,4,0,45.0,Buen estado,0,0,1,420.0
+VA-1358,Huerta del Rey,38.0,2,1,3,1,18.0,Reformado/Nuevo,0,1,1,732.0
+VA-1359,Parquesol,62.0,2,1,6,1,9.0,Reformado/Nuevo,1,1,0,983.0
+VA-1360,Covaresa,146.0,4,2,2,1,13.0,Buen estado,1,1,1,1049.0
+VA-1361,Pajarillos,64.0,2,1,5,1,32.0,Buen estado,0,1,0,639.0
+VA-1362,Parquesol,95.0,3,2,3,0,32.0,Buen estado,1,0,1,691.0
+VA-1363,Covaresa,,3,1,6,1,4.0,Reformado/Nuevo,2,0,1,1309.0
+VA-1364,Covaresa,119.0,4,3,5,0,19.0,Buen estado,2,0,1,782.0
+VA-1365,Delicias,95.0,3,2,6,1,33.0,Buen estado,0,0,1,763.0
+VA-1366,Centro,44.0,1,1,1,0,64.0,A reformar,1,0,0,729.0
+VA-1367,Delicias,94.0,3,2,4,0,70.0,A reformar,1,1,1,459.0
+VA-1368,Pajarillos,62.0,2,1,4,1,37.0,Reformado/Nuevo,0,1,1,654.0
+VA-1369,Centro,35.0,2,1,4,1,25.0,Buen estado,1,0,0,755.0
+VA-1370,Parquesol,83.0,3,2,3,1,21.0,Reformado/Nuevo,1,0,0,914.0
+VA-1371,Pajarillos,100.0,4,2,0,1,52.0,Reformado/Nuevo,0,0,0,740.0
+VA-1372,Parquesol,106.0,4,2,2,1,10.0,Reformado/Nuevo,2,0,1,1194.0
+VA-1373,Rondilla,72.0,3,1,2,1,35.0,Buen estado,0,0,0,541.0
+VA-1374,Huerta del Rey,81.0,3,2,5,1,49.0,Reformado/Nuevo,1,0,0,851.0
+VA-1375,Parquesol,113.0,3,1,5,1,14.0,Reformado/Nuevo,1,0,1,1208.0
+VA-1376,Rondilla,55.0,2,1,1,0,44.0,Buen estado,1,0,1,538.0
+VA-1377,Huerta del Rey,69.0,2,1,7,1,43.0,Reformado/Nuevo,0,0,0,717.0
+VA-1378,Huerta del Rey,56.0,3,1,1,1,28.0,Buen estado,1,0,0,614.0
+VA-1379,Villa del Prado,135.0,4,2,2,1,19.0,Reformado/Nuevo,1,0,0,1102.0
+VA-1380,Covaresa,128.0,5,2,1,1,27.0,Reformado/Nuevo,1,0,1,1070.0
+VA-1381,Centro,62.0,2,1,6,1,73.0,Buen estado,1,1,1,1162.0
+VA-1382,Villa del Prado,131.0,4,3,4,1,6.0,Buen estado,1,1,1,1194.0
+VA-1383,Pajarillos,91.0,4,2,2,0,48.0,Buen estado,0,1,1,590.0
+VA-1384,Parquesol,,4,3,4,1,11.0,Buen estado,1,0,1,949.0
+VA-1385,Delicias,49.0,1,1,1,1,61.0,Reformado/Nuevo,0,0,1,597.0
+VA-1386,Villa del Prado,114.0,4,2,2,1,18.0,A reformar,2,0,1,882.0
+VA-1387,Delicias,60.0,3,1,2,0,47.0,Buen estado,0,0,1,461.0
+VA-1388,Centro,87.0,3,2,1,0,65.0,A reformar,1,0,1,945.0
+VA-1389,Pajarillos,41.0,1,1,6,1,50.0,Buen estado,0,1,1,513.0
+VA-1390,Huerta del Rey,91.0,3,2,4,1,28.0,Reformado/Nuevo,0,0,1,872.0
+VA-1391,Parquesol,127.0,5,3,2,1,32.0,Reformado/Nuevo,2,1,0,1167.0
+VA-1392,Centro,136.0,5,3,2,1,35.0,Buen estado,0,0,0,969.0
+VA-1393,Centro,129.0,4,2,0,1,20.0,Reformado/Nuevo,1,0,1,1331.0
+VA-1394,Huerta del Rey,90.0,4,3,2,1,28.0,A reformar,1,0,0,699.0
+VA-1395,Villa del Prado,83.0,3,1,3,1,16.0,Reformado/Nuevo,1,1,0,965.0
+VA-1396,Rondilla,114.0,4,2,2,0,69.0,Buen estado,0,0,1,759.0
+VA-1397,Huerta del Rey,74.0,2,1,4,1,38.0,Reformado/Nuevo,0,0,0,674.0
+VA-1398,Parquesol,106.0,3,1,2,1,27.0,Reformado/Nuevo,1,1,1,1080.0
+VA-1399,Covaresa,103.0,4,2,2,0,29.0,Buen estado,1,0,1,828.0
+VA-1400,Delicias,71.0,2,1,7,1,65.0,Buen estado,0,0,1,746.0
+VA-1401,Centro,38.0,2,1,2,0,67.0,A reformar,0,0,1,575.0
+VA-1402,Centro,84.0,3,2,2,1,21.0,Reformado/Nuevo,0,0,1,1051.0
+VA-1403,Centro,109.0,4,2,2,1,66.0,A reformar,1,0,1,1042.0
+VA-1404,Delicias,62.0,2,1,2,0,61.0,Buen estado,1,0,1,554.0
+VA-1405,Delicias,75.0,2,1,1,1,52.0,A reformar,0,0,1,479.0
+VA-1406,Huerta del Rey,94.0,4,2,2,1,23.0,Reformado/Nuevo,0,0,1,931.0
+VA-1407,Rondilla,109.0,3,2,6,1,41.0,A reformar,0,1,1,740.0
+VA-1408,Rondilla,87.0,3,2,5,1,61.0,Buen estado,0,0,0,740.0
+VA-1409,Covaresa,58.0,2,1,4,1,19.0,Buen estado,1,0,1,751.0
+VA-1410,Rondilla,61.0,2,1,3,1,38.0,Reformado/Nuevo,0,0,1,633.0
+VA-1411,Parquesol,41.0,1,1,3,0,34.0,Buen estado,1,0,1,451.0
+VA-1412,Centro,142.0,5,3,2,0,76.0,Reformado/Nuevo,0,0,1,1442.0
+VA-1413,Parquesol,114.0,4,2,0,1,19.0,Buen estado,1,0,0,924.0
+VA-1414,Centro,80.0,3,1,2,1,24.0,Buen estado,0,0,0,838.0
+VA-1415,Covaresa,107.0,3,2,3,1,12.0,Buen estado,1,0,1,976.0
+VA-1416,Pajarillos,54.0,2,1,0,0,48.0,A reformar,0,0,0,420.0
+VA-1417,Centro,63.0,2,1,1,1,59.0,Reformado/Nuevo,1,0,0,1125.0
+VA-1418,Centro,89.0,3,1,2,1,56.0,Buen estado,0,0,1,860.0
+VA-1419,Huerta del Rey,94.0,3,2,2,1,40.0,Buen estado,0,0,0,736.0
+VA-1420,Pajarillos,80.0,2,1,2,1,65.0,A reformar,0,1,1,532.0
+VA-1421,Parquesol,65.0,2,1,1,1,21.0,A reformar,1,1,0,648.0
+VA-1422,Huerta del Rey,64.0,1,1,1,0,21.0,A reformar,1,0,1,630.0
+VA-1423,Centro,36.0,2,1,2,0,27.0,A reformar,1,0,1,624.0
+VA-1424,Centro,104.0,3,2,0,0,44.0,A reformar,0,0,0,742.0
+VA-1425,Pajarillos,76.0,2,1,2,0,43.0,A reformar,0,1,1,420.0
+VA-1426,Pajarillos,111.0,3,2,0,0,57.0,Buen estado,0,0,0,673.0
+VA-1427,Centro,55.0,2,1,4,1,57.0,A reformar,0,0,1,574.0
+VA-1428,Pajarillos,72.0,2,1,2,1,42.0,A reformar,0,0,1,420.0
+VA-1429,Covaresa,90.0,3,2,2,0,29.0,Reformado/Nuevo,0,1,1,878.0
+VA-1430,Rondilla,52.0,2,1,1,0,54.0,Reformado/Nuevo,0,1,0,502.0
+VA-1431,Huerta del Rey,69.0,2,1,1,1,30.0,Reformado/Nuevo,1,0,1,828.0
+VA-1432,Huerta del Rey,80.0,2,1,1,1,33.0,Buen estado,0,1,1,734.0
+VA-1433,Huerta del Rey,81.0,3,2,8,1,47.0,Buen estado,2,0,1,916.0
+VA-1434,Delicias,111.0,4,2,5,1,43.0,Reformado/Nuevo,1,0,0,906.0
+VA-1435,Centro,111.0,4,2,0,1,5.0,Reformado/Nuevo,2,0,1,1533.0
+VA-1436,Centro,136.0,4,2,4,0,80.0,Reformado/Nuevo,0,1,1,1268.0
+VA-1437,Parquesol,102.0,4,2,2,1,9.0,Buen estado,1,1,1,1020.0
+VA-1438,Delicias,102.0,4,2,1,0,59.0,A reformar,1,0,1,627.0
+VA-1439,Parquesol,87.0,3,2,4,1,21.0,A reformar,2,0,0,734.0
+VA-1440,Delicias,82.0,2,1,1,0,56.0,Reformado/Nuevo,0,0,1,673.0
+VA-1441,Pajarillos,54.0,1,1,3,1,37.0,A reformar,1,1,0,420.0
+VA-1442,Centro,76.0,3,1,4,0,61.0,Buen estado,0,0,1,580.0
+VA-1443,Delicias,77.0,2,1,3,1,53.0,Buen estado,0,1,1,594.0
+VA-1444,Huerta del Rey,80.0,2,2,8,1,47.0,Buen estado,0,0,1,827.0
+VA-1445,Rondilla,85.0,2,2,5,0,57.0,Buen estado,1,1,0,438.0
+VA-1446,Centro,99.0,4,3,5,1,43.0,A reformar,0,0,1,870.0
+VA-1447,Delicias,72.0,2,1,2,1,69.0,Buen estado,0,1,1,710.0
+VA-1448,Rondilla,61.0,2,1,0,1,51.0,A reformar,1,0,1,420.0
+VA-1449,Pajarillos,79.0,3,1,4,1,39.0,Reformado/Nuevo,0,0,0,559.0
+VA-1450,Delicias,105.0,3,1,8,1,30.0,Buen estado,1,1,1,895.0
+VA-1451,Huerta del Rey,90.0,3,2,2,1,42.0,Buen estado,1,1,0,794.0
+VA-1452,Covaresa,92.0,3,1,8,1,8.0,Reformado/Nuevo,0,0,1,1078.0
+VA-1453,Rondilla,91.0,3,2,1,1,41.0,A reformar,0,0,1,523.0
+VA-1454,Covaresa,126.0,4,3,2,1,21.0,Buen estado,1,0,1,999.0
+VA-1455,Centro,94.0,3,1,1,0,72.0,Buen estado,2,0,1,1189.0
+VA-1456,Pajarillos,59.0,2,1,3,1,,A reformar,1,0,0,420.0
+VA-1457,Delicias,70.0,2,1,5,1,55.0,Buen estado,0,1,1,752.0
+VA-1458,Delicias,64.0,3,1,2,1,71.0,Reformado/Nuevo,0,0,1,757.0
+VA-1459,Parquesol,99.0,3,2,6,1,27.0,Buen estado,1,1,1,1066.0
+VA-1460,Delicias,63.0,2,1,3,1,69.0,Buen estado,0,0,1,607.0
+VA-1461,Villa del Prado,97.0,2,2,3,1,15.0,A reformar,1,0,0,816.0
+VA-1462,Delicias,107.0,3,2,5,1,54.0,Reformado/Nuevo,0,0,0,919.0
+VA-1463,Centro,74.0,3,1,1,1,30.0,Buen estado,1,0,1,976.0
+VA-1464,Delicias,75.0,3,1,5,1,55.0,Reformado/Nuevo,0,0,1,767.0
+VA-1465,Pajarillos,80.0,2,1,2,1,50.0,Reformado/Nuevo,0,0,1,632.0
+VA-1466,Centro,59.0,3,1,2,0,71.0,Buen estado,1,0,0,846.0
+VA-1467,Pajarillos,94.0,3,2,3,0,37.0,Reformado/Nuevo,0,1,0,516.0
+VA-1468,Villa del Prado,55.0,1,1,6,1,16.0,Buen estado,1,1,0,828.0
+VA-1469,Rondilla,100.0,3,2,3,1,36.0,Buen estado,0,0,1,708.0
+VA-1470,Delicias,60.0,3,1,4,1,32.0,Reformado/Nuevo,0,0,1,669.0
+VA-1471,Covaresa,75.0,2,1,5,1,18.0,Buen estado,1,0,1,859.0
+VA-1472,Delicias,73.0,3,1,2,1,57.0,Reformado/Nuevo,1,0,1,711.0
+VA-1473,Rondilla,77.0,2,1,5,1,47.0,A reformar,0,0,1,540.0
+VA-1474,Villa del Prado,93.0,3,2,2,1,6.0,Reformado/Nuevo,1,0,1,1117.0
+VA-1475,Villa del Prado,98.0,4,2,1,1,12.0,Reformado/Nuevo,1,1,1,1141.0
+VA-1476,Delicias,46.0,1,1,2,1,43.0,Buen estado,0,0,1,438.0
+VA-1477,Rondilla,78.0,3,2,2,0,69.0,A reformar,0,0,1,524.0
+VA-1478,Delicias,35.0,2,1,1,0,69.0,A reformar,0,0,1,426.0
+VA-1479,Rondilla,39.0,1,1,2,0,50.0,Reformado/Nuevo,0,0,0,420.0
+VA-1480,Huerta del Rey,87.0,3,2,1,0,27.0,Reformado/Nuevo,1,1,1,929.0
+VA-1481,Rondilla,62.0,2,1,4,0,60.0,Buen estado,0,1,0,420.0
+VA-1482,Centro,123.0,4,2,3,1,56.0,A reformar,1,0,1,973.0
+VA-1483,Covaresa,72.0,2,1,4,1,33.0,Buen estado,0,1,0,689.0
+VA-1484,Centro,138.0,5,2,2,1,25.0,Buen estado,1,0,1,1208.0
+VA-1485,Villa del Prado,128.0,5,2,5,1,10.0,Reformado/Nuevo,1,0,1,1250.0
+VA-1486,Villa del Prado,73.0,2,1,1,1,3.0,Reformado/Nuevo,1,1,1,1086.0
+VA-1487,Villa del Prado,121.0,5,2,3,1,19.0,Buen estado,1,1,0,999.0
+VA-1488,Delicias,61.0,3,1,2,1,51.0,Reformado/Nuevo,0,1,1,616.0
+VA-1489,Villa del Prado,138.0,5,3,3,1,13.0,Reformado/Nuevo,1,1,1,1224.0
+VA-1490,Huerta del Rey,71.0,2,1,2,1,24.0,,0,0,0,713.0
+VA-1491,Parquesol,76.0,2,1,5,1,19.0,,1,0,1,901.0
+VA-1492,Villa del Prado,112.0,3,1,6,1,9.0,Reformado/Nuevo,2,0,1,1288.0
+VA-1493,Parquesol,86.0,3,2,4,1,6.0,Reformado/Nuevo,1,1,0,1055.0
+VA-1494,Centro,72.0,2,1,1,0,58.0,A reformar,1,0,0,737.0
+VA-1495,Covaresa,85.0,3,2,2,1,10.0,Reformado/Nuevo,1,1,1,1023.0
+VA-1496,Delicias,72.0,2,1,6,1,50.0,Buen estado,0,0,0,554.0
+VA-1497,Covaresa,128.0,5,2,3,1,28.0,Buen estado,1,1,1,1021.0
+VA-1498,Huerta del Rey,35.0,1,1,7,0,17.0,Buen estado,0,1,1,420.0
+VA-1499,Villa del Prado,97.0,4,2,2,1,12.0,Reformado/Nuevo,2,0,0,1084.0
+VA-1500,Rondilla,63.0,3,1,7,1,33.0,Reformado/Nuevo,1,1,1,811.0
+VA-1501,Huerta del Rey,48.0,2,1,6,1,16.0,Buen estado,0,0,1,722.0
+VA-1502,Huerta del Rey,89.0,4,3,4,1,17.0,Buen estado,1,0,0,886.0
+VA-1503,Centro,95.0,3,1,0,0,80.0,Reformado/Nuevo,2,1,1,1678.0
+VA-1504,Villa del Prado,92.0,3,2,2,1,9.0,Buen estado,1,0,1,974.0
+VA-1505,Villa del Prado,110.0,3,2,6,1,17.0,Buen estado,1,0,1,1083.0
+VA-1506,Villa del Prado,98.0,2,2,6,1,6.0,Reformado/Nuevo,1,1,1,1346.0
+VA-1507,Covaresa,87.0,2,2,1,0,17.0,Buen estado,1,1,0,868.0
+VA-1508,Covaresa,108.0,4,2,2,1,5.0,Reformado/Nuevo,1,0,1,1170.0
+VA-1509,Covaresa,80.0,2,1,5,1,18.0,Buen estado,1,0,0,853.0
+VA-1510,Delicias,57.0,2,1,3,0,53.0,Reformado/Nuevo,0,0,0,420.0
+VA-1511,Rondilla,83.0,3,1,5,0,53.0,Buen estado,0,0,1,420.0
+VA-1512,Delicias,69.0,2,1,5,0,43.0,Reformado/Nuevo,1,0,1,441.0
+VA-1513,Pajarillos,73.0,2,1,6,1,42.0,Buen estado,1,1,1,744.0
+VA-1514,Centro,107.0,4,3,1,0,58.0,Reformado/Nuevo,0,0,1,1366.0
+VA-1515,Parquesol,97.0,3,2,1,0,28.0,Buen estado,0,0,1,854.0
+VA-1516,Centro,63.0,2,1,1,0,44.0,Reformado/Nuevo,0,0,1,841.0
+VA-1517,Delicias,61.0,3,1,7,1,54.0,Reformado/Nuevo,0,1,1,743.0
+VA-1518,Rondilla,80.0,3,1,3,1,59.0,Reformado/Nuevo,0,0,1,703.0
+VA-1519,Parquesol,110.0,4,3,0,1,13.0,Reformado/Nuevo,1,0,0,1121.0
+VA-1520,Pajarillos,88.0,4,3,2,0,56.0,A reformar,1,0,1,522.0
+VA-1521,Centro,37.0,1,1,2,1,22.0,A reformar,1,1,1,750.0
+VA-1522,Pajarillos,64.0,2,1,5,1,40.0,A reformar,0,0,1,502.0
+VA-1523,Villa del Prado,112.0,4,2,4,1,7.0,Buen estado,2,0,1,1101.0
+VA-1524,Centro,62.0,3,1,4,0,83.0,Reformado/Nuevo,1,0,1,1163.0
+VA-1525,Huerta del Rey,56.0,2,1,0,0,49.0,Reformado/Nuevo,0,0,1,652.0
+VA-1526,Parquesol,112.0,4,2,6,1,23.0,Buen estado,2,0,1,1101.0
+VA-1527,Parquesol,87.0,3,2,1,1,21.0,A reformar,1,1,0,726.0
+VA-1528,Parquesol,46.0,1,1,4,1,12.0,Buen estado,1,0,0,686.0
+VA-1529,Rondilla,49.0,1,1,0,0,43.0,Buen estado,0,1,1,459.0
+VA-1530,Covaresa,77.0,3,1,1,0,30.0,Reformado/Nuevo,1,0,1,861.0
+VA-1531,Parquesol,75.0,3,1,0,1,21.0,Reformado/Nuevo,1,1,1,921.0
+VA-1532,Covaresa,86.0,3,2,3,1,20.0,Buen estado,1,0,1,830.0
+VA-1533,Delicias,71.0,2,1,4,0,32.0,Buen estado,0,0,1,420.0
+VA-1534,Parquesol,95.0,3,1,0,1,4.0,Reformado/Nuevo,2,0,1,1168.0
+VA-1535,Villa del Prado,109.0,3,2,2,1,,Buen estado,1,0,1,987.0
+VA-1536,Centro,83.0,3,2,5,0,66.0,A reformar,0,0,1,534.0
+VA-1537,Parquesol,78.0,2,1,1,0,25.0,A reformar,0,0,1,663.0
+VA-1538,Delicias,57.0,1,1,1,0,69.0,A reformar,1,0,1,504.0
+VA-1539,Parquesol,142.0,5,3,3,1,22.0,Reformado/Nuevo,1,1,0,1160.0
+VA-1540,Huerta del Rey,41.0,1,1,5,1,20.0,A reformar,0,1,0,566.0
+VA-1541,Delicias,61.0,3,1,2,1,54.0,Buen estado,1,1,1,598.0
+VA-1542,Centro,,2,1,8,1,19.0,Buen estado,2,0,1,1202.0
+VA-1543,Covaresa,84.0,2,2,2,1,24.0,Reformado/Nuevo,1,1,1,998.0
+VA-1544,Parquesol,90.0,3,2,2,1,32.0,Buen estado,0,0,1,825.0
+VA-1545,Pajarillos,61.0,2,1,1,1,55.0,Reformado/Nuevo,0,1,1,630.0
+VA-1546,Huerta del Rey,81.0,2,2,4,1,20.0,Reformado/Nuevo,1,0,1,953.0
+VA-1547,Rondilla,84.0,3,1,2,1,42.0,A reformar,1,0,1,509.0
+VA-1548,Covaresa,105.0,3,2,4,1,10.0,Buen estado,2,1,1,1057.0
+VA-1549,Centro,84.0,2,1,1,1,34.0,Buen estado,0,0,0,779.0
+VA-1550,Covaresa,73.0,3,1,2,1,13.0,Buen estado,1,0,1,778.0
+VA-1551,Pajarillos,61.0,2,1,5,0,36.0,Buen estado,0,1,1,420.0
+VA-1552,Covaresa,79.0,3,2,4,1,27.0,Buen estado,1,0,1,864.0
+VA-1553,Rondilla,76.0,3,1,1,0,49.0,A reformar,0,0,1,423.0
+VA-1554,Rondilla,52.0,2,1,4,1,38.0,Buen estado,1,0,1,531.0
+VA-1555,Parquesol,114.0,4,2,4,1,23.0,Buen estado,0,1,0,924.0
+VA-1556,Parquesol,74.0,2,1,1,1,5.0,Buen estado,1,0,0,875.0
+VA-1557,Covaresa,97.0,3,2,3,1,14.0,Buen estado,2,1,1,993.0
+VA-1558,Villa del Prado,112.0,4,2,2,1,10.0,Reformado/Nuevo,1,0,1,1177.0
+VA-1559,Rondilla,57.0,2,1,3,1,35.0,A reformar,0,1,1,450.0
+VA-1560,Pajarillos,93.0,3,1,5,0,71.0,A reformar,0,0,0,420.0
+VA-1561,Villa del Prado,89.0,3,2,1,1,5.0,Buen estado,1,0,0,986.0
+VA-1562,Parquesol,47.0,2,1,1,1,8.0,Reformado/Nuevo,1,0,1,849.0
+VA-1563,Delicias,56.0,2,1,2,1,37.0,Buen estado,1,0,0,488.0
+VA-1564,Parquesol,97.0,3,1,7,1,28.0,Reformado/Nuevo,1,0,1,1074.0
+VA-1565,Rondilla,63.0,1,1,4,0,47.0,Reformado/Nuevo,1,0,1,420.0
+VA-1566,Huerta del Rey,40.0,1,1,0,1,36.0,Buen estado,1,0,1,595.0
+VA-1567,Delicias,54.0,3,1,2,1,29.0,Reformado/Nuevo,0,0,1,650.0
+VA-1568,Centro,102.0,3,1,2,1,21.0,Buen estado,1,0,0,1024.0
+VA-1569,Covaresa,107.0,3,2,4,1,31.0,A reformar,0,0,1,771.0
+VA-1570,Huerta del Rey,83.0,3,1,3,1,18.0,A reformar,0,0,0,553.0
+VA-1571,Covaresa,139.0,4,2,7,1,21.0,Reformado/Nuevo,2,1,0,1289.0
+VA-1572,Centro,95.0,3,1,1,1,18.0,Buen estado,0,0,0,881.0
+VA-1573,Delicias,75.0,3,1,3,1,34.0,Buen estado,0,0,1,625.0
+VA-1574,Rondilla,98.0,3,1,4,0,69.0,Buen estado,0,0,0,459.0
+VA-1575,Parquesol,116.0,4,2,5,1,27.0,Buen estado,1,0,1,1006.0
+VA-1576,Centro,88.0,4,2,2,0,83.0,A reformar,1,0,0,1010.0
+VA-1577,Centro,86.0,3,2,4,1,83.0,Buen estado,1,1,1,1254.0
+VA-1578,Delicias,48.0,1,1,2,1,59.0,,0,0,1,521.0
+VA-1579,Covaresa,103.0,4,2,3,1,28.0,Buen estado,1,0,0,847.0
+VA-1580,Covaresa,132.0,4,3,6,0,33.0,Buen estado,1,0,0,627.0
+VA-1581,Parquesol,66.0,3,1,7,1,10.0,Reformado/Nuevo,1,1,0,968.0
+VA-1582,Villa del Prado,124.0,4,2,4,1,16.0,Buen estado,1,1,1,1003.0
+VA-1583,Covaresa,153.0,5,3,2,1,27.0,A reformar,1,0,1,843.0
+VA-1584,Huerta del Rey,73.0,3,1,5,1,17.0,Reformado/Nuevo,1,1,1,1029.0
+VA-1585,Pajarillos,74.0,3,1,0,0,45.0,A reformar,0,0,1,420.0
+VA-1586,Centro,83.0,4,3,1,1,14.0,Buen estado,1,0,1,1135.0
+VA-1587,Delicias,62.0,2,1,4,1,56.0,A reformar,0,1,1,448.0
+VA-1588,Villa del Prado,110.0,4,2,2,1,15.0,Reformado/Nuevo,2,1,0,1170.0
+VA-1589,Huerta del Rey,80.0,2,2,7,0,51.0,Reformado/Nuevo,0,1,0,420.0
+VA-1590,Delicias,94.0,3,2,3,1,45.0,Buen estado,1,1,1,730.0
+VA-1591,Delicias,70.0,2,1,3,0,63.0,Reformado/Nuevo,1,0,1,522.0
+VA-1592,Pajarillos,47.0,2,1,4,1,47.0,Reformado/Nuevo,1,0,1,518.0
+VA-1593,Centro,123.0,4,2,5,1,9.0,Buen estado,0,0,1,1203.0
+VA-1594,Centro,80.0,3,2,3,1,15.0,Buen estado,1,0,0,1024.0
+VA-1595,Delicias,88.0,3,2,1,0,45.0,A reformar,0,0,1,513.0
+VA-1596,Covaresa,171.0,5,2,5,1,23.0,Buen estado,1,1,1,1173.0
+VA-1597,Parquesol,96.0,4,2,2,1,18.0,Reformado/Nuevo,2,1,1,1105.0
+VA-1598,Centro,112.0,4,3,1,0,77.0,Buen estado,0,0,0,1107.0
+VA-1599,Centro,67.0,3,1,4,1,64.0,A reformar,0,0,0,665.0
+VA-1600,Rondilla,48.0,2,1,1,0,44.0,Buen estado,0,1,0,426.0
+VA-1601,Parquesol,100.0,3,2,8,1,16.0,Reformado/Nuevo,1,1,1,1227.0
+VA-1602,Villa del Prado,112.0,4,2,4,1,2.0,Buen estado,2,0,1,1168.0
+VA-1603,Parquesol,71.0,2,1,8,1,22.0,Reformado/Nuevo,1,0,1,968.0
+VA-1604,Villa del Prado,137.0,4,2,2,1,18.0,Buen estado,1,0,1,974.0
+VA-1605,Centro,61.0,2,1,8,1,27.0,Buen estado,1,1,1,1072.0
+VA-1606,Huerta del Rey,100.0,3,1,1,1,31.0,Buen estado,0,1,0,817.0
+VA-1607,Centro,44.0,1,1,0,1,76.0,Reformado/Nuevo,1,0,1,1277.0
+VA-1608,Rondilla,88.0,2,2,0,1,28.0,A reformar,0,1,1,629.0
+VA-1609,Parquesol,90.0,3,1,3,0,25.0,A reformar,1,0,0,484.0
+VA-1610,Covaresa,103.0,4,2,1,1,25.0,Buen estado,2,0,1,950.0
+VA-1611,Rondilla,85.0,3,2,3,1,30.0,Reformado/Nuevo,0,0,1,765.0
+VA-1612,Delicias,77.0,3,1,2,0,44.0,Reformado/Nuevo,0,1,1,644.0
+VA-1613,Covaresa,113.0,5,2,2,0,34.0,Reformado/Nuevo,2,1,0,1052.0
+VA-1614,Villa del Prado,85.0,3,2,4,1,9.0,Reformado/Nuevo,1,0,1,1065.0
+VA-1615,Villa del Prado,76.0,2,1,1,1,11.0,Reformado/Nuevo,1,0,1,961.0
+VA-1616,Delicias,36.0,1,1,5,1,68.0,Reformado/Nuevo,0,0,0,618.0
+VA-1617,Pajarillos,72.0,2,1,3,0,60.0,Buen estado,0,0,1,420.0
+VA-1618,Delicias,58.0,2,1,6,1,54.0,A reformar,1,0,0,430.0
+VA-1619,Covaresa,93.0,4,2,2,0,29.0,A reformar,1,0,1,678.0
+VA-1620,Delicias,69.0,2,1,8,1,66.0,Buen estado,0,1,1,790.0
+VA-1621,Huerta del Rey,95.0,3,2,3,1,32.0,Buen estado,1,0,1,847.0
+VA-1622,Centro,86.0,3,1,8,1,18.0,Buen estado,1,1,1,1185.0
+VA-1623,Covaresa,104.0,3,2,0,0,26.0,Buen estado,0,1,1,907.0
+VA-1624,Pajarillos,74.0,1,1,4,0,32.0,Buen estado,1,0,1,420.0
+VA-1625,Centro,101.0,3,1,5,1,81.0,A reformar,1,0,1,1210.0
+VA-1626,Delicias,64.0,2,1,0,1,52.0,Buen estado,0,1,1,542.0
+VA-1627,Parquesol,113.0,3,2,3,1,17.0,Buen estado,1,1,1,1028.0
+VA-1628,Covaresa,140.0,5,2,5,1,31.0,A reformar,2,0,0,872.0
+VA-1629,Centro,105.0,3,2,3,1,37.0,Buen estado,0,0,1,949.0
+VA-1630,Huerta del Rey,79.0,1,2,0,1,17.0,Buen estado,1,0,1,875.0
+VA-1631,Delicias,81.0,3,2,4,0,71.0,A reformar,0,0,1,420.0
+VA-1632,Villa del Prado,155.0,5,3,0,1,11.0,Reformado/Nuevo,1,1,1,1249.0
+VA-1633,Delicias,83.0,3,1,5,0,41.0,Buen estado,0,1,0,420.0
+VA-1634,Rondilla,71.0,3,1,0,1,49.0,A reformar,1,0,0,420.0
+VA-1635,Pajarillos,66.0,2,1,1,0,66.0,Buen estado,1,0,0,570.0
+VA-1636,Parquesol,129.0,4,2,2,1,13.0,Reformado/Nuevo,2,1,1,1232.0
+VA-1637,Villa del Prado,92.0,3,2,4,1,5.0,Reformado/Nuevo,1,0,1,1087.0
+VA-1638,Centro,97.0,4,2,8,1,14.0,Reformado/Nuevo,0,0,1,1234.0
+VA-1639,Pajarillos,68.0,2,1,1,1,,,0,1,1,528.0
+VA-1640,Pajarillos,86.0,3,2,1,1,38.0,Reformado/Nuevo,0,0,0,661.0
+VA-1641,Covaresa,100.0,3,2,2,1,9.0,Reformado/Nuevo,0,0,0,1033.0
+VA-1642,Rondilla,73.0,2,1,5,1,,Buen estado,0,0,1,659.0
+VA-1643,Huerta del Rey,63.0,2,1,3,1,50.0,Buen estado,1,1,1,725.0
+VA-1644,Covaresa,102.0,3,2,2,1,15.0,Buen estado,0,1,1,965.0
+VA-1645,Centro,141.0,4,2,3,0,85.0,Reformado/Nuevo,0,0,0,1337.0
+VA-1646,Delicias,74.0,2,1,2,1,67.0,Buen estado,0,0,1,641.0
+VA-1647,Centro,65.0,2,1,2,1,32.0,Buen estado,0,0,1,780.0
+VA-1648,Rondilla,46.0,1,1,2,1,30.0,Reformado/Nuevo,1,1,0,591.0
+VA-1649,Delicias,66.0,2,1,5,1,32.0,Buen estado,0,1,0,712.0
+VA-1650,Delicias,68.0,2,1,6,0,60.0,Buen estado,0,1,1,420.0
+VA-1651,Centro,90.0,4,2,5,1,63.0,Reformado/Nuevo,0,0,1,1290.0
+VA-1652,Parquesol,114.0,4,2,3,1,5.0,Reformado/Nuevo,1,0,0,1186.0
+VA-1653,Parquesol,77.0,2,1,3,1,28.0,Reformado/Nuevo,1,0,1,889.0
+VA-1654,Villa del Prado,129.0,4,2,1,1,4.0,Reformado/Nuevo,1,1,0,1274.0
+VA-1655,Centro,115.0,4,2,4,0,69.0,Reformado/Nuevo,1,0,1,1306.0
+VA-1656,Pajarillos,55.0,2,1,3,1,29.0,Reformado/Nuevo,0,0,0,528.0
+VA-1657,Covaresa,126.0,4,2,6,0,28.0,Buen estado,2,1,0,691.0
+VA-1658,Parquesol,71.0,2,1,1,1,4.0,Buen estado,2,0,0,872.0
+VA-1659,Villa del Prado,122.0,4,2,5,0,15.0,Buen estado,2,0,1,791.0
+VA-1660,Huerta del Rey,77.0,2,1,4,1,48.0,A reformar,0,0,1,517.0
+VA-1661,Covaresa,117.0,4,2,2,1,17.0,Reformado/Nuevo,2,0,1,1152.0
+VA-1662,Huerta del Rey,,3,2,4,1,35.0,Reformado/Nuevo,1,0,0,843.0
+VA-1663,Pajarillos,103.0,3,1,6,1,49.0,Reformado/Nuevo,0,0,1,850.0
+VA-1664,Huerta del Rey,89.0,3,2,6,0,29.0,A reformar,1,1,1,498.0
+VA-1665,Pajarillos,82.0,3,2,4,1,67.0,Reformado/Nuevo,1,0,1,796.0
+VA-1666,Rondilla,85.0,3,1,0,0,67.0,Buen estado,0,1,0,686.0
+VA-1667,Parquesol,99.0,3,2,6,1,14.0,Buen estado,1,0,0,1012.0
+VA-1668,Pajarillos,91.0,4,2,4,1,55.0,A reformar,0,0,0,453.0
+VA-1669,Centro,35.0,1,1,2,1,83.0,Reformado/Nuevo,0,0,1,1129.0
+VA-1670,Rondilla,91.0,3,1,1,1,48.0,Buen estado,1,0,0,580.0
+VA-1671,Villa del Prado,79.0,2,1,1,1,6.0,Buen estado,1,1,1,993.0
+VA-1672,Rondilla,45.0,2,1,0,0,70.0,Buen estado,0,0,0,509.0
+VA-1673,Rondilla,75.0,2,1,5,1,34.0,Buen estado,0,1,1,743.0
+VA-1674,Rondilla,73.0,3,1,1,0,54.0,Buen estado,1,1,1,631.0
+VA-1675,Rondilla,62.0,2,1,0,1,40.0,A reformar,0,0,1,440.0
+VA-1676,Parquesol,104.0,3,2,2,1,13.0,Reformado/Nuevo,0,0,1,1116.0
+VA-1677,Centro,93.0,3,2,3,1,67.0,Reformado/Nuevo,0,1,1,1320.0
+VA-1678,Villa del Prado,35.0,1,1,1,1,12.0,Buen estado,2,1,1,766.0
+VA-1679,Centro,86.0,3,2,0,0,57.0,Buen estado,1,0,1,1067.0
+VA-1680,Delicias,43.0,1,1,1,1,50.0,A reformar,0,0,1,420.0
+VA-1681,Villa del Prado,71.0,4,2,4,1,6.0,Reformado/Nuevo,1,0,1,1037.0
+VA-1682,Pajarillos,48.0,1,1,1,0,42.0,Buen estado,0,1,0,420.0
+VA-1683,Delicias,61.0,2,1,3,1,32.0,Reformado/Nuevo,0,0,0,569.0
+VA-1684,Rondilla,88.0,2,2,1,1,41.0,A reformar,0,0,0,484.0
+VA-1685,Centro,70.0,1,1,1,1,84.0,Buen estado,0,0,0,938.0
+VA-1686,Rondilla,52.0,2,1,2,0,53.0,Buen estado,0,1,0,420.0
+VA-1687,Pajarillos,84.0,3,2,1,1,68.0,Reformado/Nuevo,1,0,0,765.0
+VA-1688,Huerta del Rey,77.0,3,1,1,1,15.0,A reformar,0,1,1,645.0
+VA-1689,Covaresa,74.0,3,1,2,0,29.0,Buen estado,1,0,1,712.0
+VA-1690,Delicias,79.0,3,1,2,0,70.0,Reformado/Nuevo,0,0,1,744.0
+VA-1691,Centro,118.0,4,2,4,1,8.0,Buen estado,0,1,1,1112.0
+VA-1692,Huerta del Rey,57.0,3,1,0,1,35.0,Buen estado,1,1,0,650.0
+VA-1693,Villa del Prado,111.0,4,2,6,1,1.0,Reformado/Nuevo,2,1,0,1492.0
+VA-1694,Centro,103.0,3,2,5,1,21.0,A reformar,0,0,1,929.0
+VA-1695,Villa del Prado,85.0,3,2,5,1,15.0,Reformado/Nuevo,0,1,1,1138.0
+VA-1696,Centro,78.0,3,2,2,0,85.0,Reformado/Nuevo,1,0,1,1472.0
+VA-1697,Centro,91.0,3,2,5,0,71.0,Buen estado,1,0,0,821.0
+VA-1698,Centro,49.0,2,1,1,0,84.0,Reformado/Nuevo,1,0,1,1332.0
+VA-1699,Pajarillos,35.0,2,1,1,1,55.0,A reformar,0,1,1,420.0
+VA-1700,Covaresa,106.0,3,2,0,1,11.0,Buen estado,1,0,1,991.0
+VA-1701,Pajarillos,73.0,2,1,7,1,52.0,Reformado/Nuevo,0,1,1,769.0
+VA-1702,Huerta del Rey,80.0,3,1,2,1,41.0,A reformar,1,1,0,612.0
+VA-1703,Parquesol,167.0,5,2,6,1,,Reformado/Nuevo,1,0,0,1218.0
+VA-1704,Huerta del Rey,58.0,2,1,2,0,52.0,Buen estado,0,1,1,560.0
+VA-1705,Huerta del Rey,81.0,2,2,6,1,38.0,A reformar,1,1,1,853.0
+VA-1706,Centro,82.0,3,2,6,1,66.0,A reformar,0,1,1,976.0
+VA-1707,Delicias,90.0,3,2,6,1,45.0,Buen estado,0,0,1,709.0
+VA-1708,Parquesol,103.0,2,2,3,1,15.0,Reformado/Nuevo,1,1,1,1157.0
+VA-1709,Covaresa,95.0,3,2,6,1,17.0,Reformado/Nuevo,1,0,1,1140.0
+VA-1710,Delicias,61.0,2,1,7,1,62.0,,0,1,0,670.0
+VA-1711,Centro,71.0,2,1,2,1,36.0,Buen estado,1,0,1,962.0
+VA-1712,Centro,54.0,1,1,2,0,65.0,Reformado/Nuevo,0,0,0,985.0
+VA-1713,Delicias,35.0,1,1,4,1,38.0,Buen estado,0,0,1,431.0
+VA-1714,Huerta del Rey,59.0,3,1,2,1,34.0,Buen estado,2,0,1,739.0
+VA-1715,Centro,68.0,2,1,5,1,1.0,Reformado/Nuevo,0,1,0,1168.0
+VA-1716,Pajarillos,69.0,3,1,0,0,50.0,Reformado/Nuevo,0,0,0,513.0
+VA-1717,Centro,103.0,3,2,3,1,44.0,A reformar,0,1,1,830.0
+VA-1718,Delicias,79.0,3,2,1,0,66.0,Reformado/Nuevo,1,0,0,765.0
+VA-1719,Pajarillos,72.0,2,1,2,1,34.0,Buen estado,0,0,1,563.0
+VA-1720,Parquesol,65.0,2,1,2,1,22.0,Reformado/Nuevo,1,1,1,906.0
+VA-1721,Centro,108.0,4,2,5,1,27.0,Buen estado,0,1,0,1116.0
+VA-1722,Centro,80.0,3,2,1,0,66.0,Buen estado,1,0,1,1141.0
+VA-1723,Parquesol,74.0,1,1,5,1,16.0,Buen estado,1,0,1,922.0
+VA-1724,Centro,43.0,1,1,5,1,12.0,Buen estado,1,0,0,878.0
+VA-1725,Delicias,88.0,3,2,3,1,70.0,Reformado/Nuevo,0,0,1,815.0
+VA-1726,Centro,62.0,1,1,1,1,16.0,Buen estado,0,0,1,851.0
+VA-1727,Huerta del Rey,86.0,3,2,1,1,51.0,Buen estado,1,0,1,749.0
+VA-1728,Pajarillos,70.0,2,1,3,0,48.0,Reformado/Nuevo,0,0,1,420.0
+VA-1729,Rondilla,63.0,2,1,0,1,42.0,A reformar,0,0,1,420.0
+VA-1730,Covaresa,90.0,3,2,3,1,20.0,Buen estado,1,1,0,862.0
+VA-1731,Parquesol,67.0,2,1,7,1,25.0,A reformar,2,0,1,767.0
+VA-1732,Covaresa,143.0,5,2,1,1,12.0,Buen estado,1,1,1,1055.0
+VA-1733,Huerta del Rey,69.0,2,1,3,1,42.0,Reformado/Nuevo,0,1,1,734.0
+VA-1734,Huerta del Rey,50.0,1,1,7,1,17.0,Buen estado,1,0,0,753.0
+VA-1735,Centro,93.0,3,2,6,1,56.0,A reformar,0,0,0,790.0
+VA-1736,Rondilla,56.0,1,1,5,0,42.0,Reformado/Nuevo,0,0,1,420.0
+VA-1737,Huerta del Rey,73.0,2,1,5,0,33.0,Buen estado,1,0,0,420.0
+VA-1738,Parquesol,114.0,4,2,2,1,14.0,Buen estado,1,0,1,976.0
+VA-1739,Villa del Prado,,5,2,6,1,5.0,Reformado/Nuevo,2,1,1,1440.0
+VA-1740,Villa del Prado,85.0,2,2,7,1,7.0,Reformado/Nuevo,1,0,0,1105.0
+VA-1741,Rondilla,69.0,2,1,3,0,71.0,A reformar,1,0,1,420.0
+VA-1742,Delicias,69.0,2,1,2,1,46.0,A reformar,1,1,0,420.0
+VA-1743,Delicias,68.0,3,1,2,0,48.0,Reformado/Nuevo,0,0,1,566.0
+VA-1744,Centro,80.0,3,2,2,1,72.0,Buen estado,1,0,0,1072.0
+VA-1745,Villa del Prado,87.0,3,2,1,1,14.0,Reformado/Nuevo,1,1,1,1016.0
+VA-1746,Huerta del Rey,73.0,3,1,4,1,41.0,Buen estado,0,0,0,594.0
+VA-1747,Centro,90.0,3,1,3,1,5.0,Buen estado,0,0,0,961.0
+VA-1748,Parquesol,143.0,5,2,3,1,6.0,Reformado/Nuevo,2,1,1,1328.0
+VA-1749,Delicias,64.0,3,1,1,1,54.0,A reformar,0,0,1,450.0
+VA-1750,Centro,108.0,4,2,5,1,10.0,Reformado/Nuevo,0,0,0,1230.0
+VA-1751,Covaresa,110.0,3,1,1,1,5.0,Reformado/Nuevo,2,0,1,1211.0
+VA-1752,Parquesol,106.0,3,2,1,1,30.0,Buen estado,1,1,1,976.0
+VA-1753,Centro,152.0,5,2,4,1,69.0,,0,1,0,959.0
+VA-1754,Parquesol,105.0,4,3,2,0,34.0,Buen estado,0,0,1,855.0
+VA-1755,Pajarillos,81.0,2,1,0,1,31.0,A reformar,0,0,1,494.0
+VA-1756,Rondilla,89.0,3,2,2,1,37.0,Buen estado,1,1,0,660.0
+VA-1757,Pajarillos,44.0,1,1,5,1,43.0,A reformar,1,0,1,420.0
+VA-1758,Huerta del Rey,76.0,2,1,4,1,38.0,Buen estado,0,1,0,678.0
+VA-1759,Centro,52.0,2,1,2,1,71.0,Reformado/Nuevo,1,0,1,1272.0
+VA-1760,Covaresa,104.0,4,3,1,1,11.0,Reformado/Nuevo,1,0,1,1185.0
+VA-1761,Huerta del Rey,89.0,3,2,4,1,23.0,,1,0,1,824.0
+VA-1762,Rondilla,61.0,2,1,6,1,46.0,Buen estado,0,0,0,533.0
+VA-1763,Centro,35.0,1,1,4,1,76.0,A reformar,0,0,0,585.0
+VA-1764,Huerta del Rey,75.0,3,1,5,0,29.0,Reformado/Nuevo,0,0,1,491.0
+VA-1765,Centro,117.0,5,2,3,1,43.0,Reformado/Nuevo,0,0,1,1131.0
+VA-1766,Villa del Prado,88.0,3,1,4,1,6.0,Buen estado,0,1,1,963.0
+VA-1767,Delicias,78.0,3,2,6,1,31.0,Reformado/Nuevo,0,0,0,763.0
+VA-1768,Huerta del Rey,68.0,2,1,5,0,27.0,Reformado/Nuevo,2,0,1,607.0
+VA-1769,Villa del Prado,129.0,4,3,6,1,6.0,Reformado/Nuevo,2,0,1,1355.0
+VA-1770,Villa del Prado,99.0,4,2,3,1,11.0,Reformado/Nuevo,1,0,0,1119.0
+VA-1771,Huerta del Rey,61.0,2,1,6,1,44.0,Buen estado,0,1,0,739.0
+VA-1772,Delicias,93.0,3,2,4,0,66.0,A reformar,0,1,1,436.0
+VA-1773,Rondilla,53.0,2,1,6,1,65.0,Reformado/Nuevo,0,1,0,747.0
+VA-1774,Pajarillos,54.0,2,1,0,1,44.0,A reformar,0,1,0,420.0
+VA-1775,Delicias,71.0,3,1,4,0,58.0,Reformado/Nuevo,0,0,0,420.0
+VA-1776,Parquesol,92.0,4,2,5,1,14.0,Reformado/Nuevo,1,0,1,1112.0
+VA-1777,Delicias,56.0,2,1,1,0,31.0,Buen estado,0,0,1,567.0
+VA-1778,Huerta del Rey,74.0,2,1,4,0,41.0,Reformado/Nuevo,1,0,0,509.0
+VA-1779,Parquesol,87.0,2,1,5,1,4.0,Reformado/Nuevo,1,0,1,1142.0
+VA-1780,Rondilla,54.0,2,1,2,0,46.0,Buen estado,0,0,1,420.0
+VA-1781,Centro,118.0,4,3,2,1,32.0,Reformado/Nuevo,1,0,1,1310.0
+VA-1782,Pajarillos,80.0,3,2,3,0,41.0,A reformar,0,0,1,420.0
+VA-1783,Huerta del Rey,59.0,3,1,3,0,45.0,Buen estado,0,0,1,420.0
+VA-1784,Covaresa,98.0,3,2,0,1,13.0,A reformar,1,1,0,794.0
+VA-1785,Delicias,82.0,4,2,1,1,48.0,A reformar,1,0,1,557.0
+VA-1786,Rondilla,90.0,2,1,1,1,60.0,Reformado/Nuevo,0,0,1,731.0
+VA-1787,Covaresa,151.0,5,3,2,1,25.0,Buen estado,1,0,1,1007.0
+VA-1788,Covaresa,54.0,1,1,2,1,35.0,Buen estado,1,0,1,700.0
+VA-1789,Centro,122.0,3,3,4,1,30.0,Buen estado,0,1,1,1087.0
+VA-1790,Huerta del Rey,53.0,2,1,3,0,49.0,A reformar,0,0,0,420.0
+VA-1791,Centro,110.0,3,2,5,1,34.0,Buen estado,1,0,1,1177.0
+VA-1792,Delicias,78.0,3,1,0,1,40.0,Reformado/Nuevo,0,0,1,693.0
+VA-1793,Huerta del Rey,56.0,2,1,3,1,,Buen estado,1,0,0,598.0
+VA-1794,Delicias,77.0,3,1,2,0,43.0,A reformar,0,1,1,424.0
+VA-1795,Centro,86.0,2,1,5,1,40.0,Buen estado,0,0,0,875.0
+VA-1796,Centro,86.0,3,1,4,0,74.0,A reformar,1,0,1,733.0
+VA-1797,Delicias,90.0,3,2,6,1,38.0,Buen estado,0,0,0,728.0
+VA-1798,Centro,100.0,4,2,0,1,70.0,Reformado/Nuevo,0,0,1,1404.0
+VA-1799,Centro,85.0,3,1,4,1,70.0,A reformar,0,1,0,816.0
+VA-1800,Centro,72.0,2,1,3,1,7.0,Buen estado,1,0,0,995.0
+VA-1801,Pajarillos,65.0,2,1,5,1,66.0,Reformado/Nuevo,0,0,1,816.0
+VA-1802,Delicias,72.0,2,1,3,0,59.0,Reformado/Nuevo,0,0,1,477.0
+VA-1803,Villa del Prado,97.0,3,1,3,1,3.0,Reformado/Nuevo,1,0,1,1222.0
+VA-1804,Parquesol,62.0,3,1,0,1,28.0,Buen estado,1,0,0,622.0
+VA-1805,Villa del Prado,107.0,3,2,4,1,16.0,Buen estado,1,0,1,988.0
+VA-1806,Delicias,79.0,3,2,2,1,62.0,Reformado/Nuevo,0,1,1,775.0
+VA-1807,Delicias,49.0,1,1,0,1,33.0,Buen estado,0,0,1,491.0
+VA-1808,Parquesol,103.0,4,2,0,1,24.0,Buen estado,1,0,0,891.0
+VA-1809,Centro,44.0,2,1,7,0,26.0,Buen estado,0,1,1,446.0
+VA-1810,Centro,76.0,2,1,2,1,69.0,Buen estado,1,1,1,1118.0
+VA-1811,Delicias,89.0,3,1,6,1,56.0,A reformar,0,0,1,629.0
+VA-1812,Delicias,64.0,2,1,7,1,32.0,Buen estado,0,0,0,575.0
+VA-1813,Parquesol,138.0,3,2,7,1,17.0,Buen estado,1,1,1,1154.0
+VA-1814,Centro,71.0,3,1,6,1,64.0,Buen estado,0,1,1,991.0
+VA-1815,Centro,84.0,3,2,6,0,76.0,Buen estado,0,0,1,735.0
+VA-1816,Pajarillos,78.0,3,1,2,1,33.0,Buen estado,0,1,1,637.0
+VA-1817,Parquesol,53.0,2,1,1,1,9.0,Reformado/Nuevo,1,0,1,863.0
+VA-1818,Delicias,96.0,2,2,4,1,67.0,Reformado/Nuevo,0,0,1,927.0
+VA-1819,Covaresa,,4,2,3,1,20.0,A reformar,1,0,0,789.0
+VA-1820,Villa del Prado,84.0,3,2,1,1,10.0,Buen estado,1,0,0,864.0
+VA-1821,Parquesol,126.0,4,2,4,1,7.0,Reformado/Nuevo,1,0,0,1176.0
+VA-1822,Centro,80.0,3,1,3,1,39.0,A reformar,1,0,1,845.0
+VA-1823,Covaresa,85.0,3,1,6,1,23.0,A reformar,1,1,0,814.0
+VA-1824,Delicias,75.0,3,1,4,0,31.0,A reformar,0,0,1,420.0
+VA-1825,Delicias,52.0,2,1,3,0,33.0,Reformado/Nuevo,0,0,1,420.0
+VA-1826,Covaresa,121.0,4,2,3,1,6.0,Reformado/Nuevo,0,0,1,1166.0
+VA-1827,Centro,58.0,2,1,3,0,63.0,Buen estado,0,0,1,588.0
+VA-1828,Pajarillos,75.0,3,1,7,1,45.0,A reformar,0,0,1,524.0
+VA-1829,Rondilla,57.0,2,1,1,1,69.0,Reformado/Nuevo,2,1,1,770.0
+VA-1830,Parquesol,114.0,3,1,3,1,23.0,Buen estado,2,0,1,986.0
+VA-1831,Pajarillos,86.0,3,2,4,1,65.0,Buen estado,1,0,1,678.0
+VA-1832,Covaresa,64.0,3,1,3,0,26.0,Buen estado,1,0,1,566.0
+VA-1833,Covaresa,81.0,3,2,2,1,7.0,Buen estado,1,1,0,943.0
+VA-1834,Delicias,76.0,3,1,2,1,60.0,Reformado/Nuevo,0,1,0,661.0
+VA-1835,Rondilla,85.0,3,2,1,1,40.0,Reformado/Nuevo,0,0,0,653.0
+VA-1836,Delicias,52.0,2,1,2,0,56.0,Buen estado,0,0,0,420.0
+VA-1837,Centro,78.0,2,1,6,1,65.0,Buen estado,0,0,0,929.0
+VA-1838,Villa del Prado,75.0,2,1,3,1,6.0,Reformado/Nuevo,0,1,0,950.0
+VA-1839,Pajarillos,82.0,3,1,2,1,69.0,A reformar,0,0,0,489.0
+VA-1840,Parquesol,87.0,2,2,2,1,5.0,Buen estado,0,0,1,935.0
+VA-1841,Villa del Prado,86.0,3,2,1,1,14.0,Reformado/Nuevo,1,0,0,997.0
+VA-1842,Huerta del Rey,80.0,3,1,6,1,42.0,Buen estado,2,0,1,859.0
+VA-1843,Huerta del Rey,86.0,4,2,2,0,46.0,A reformar,0,0,0,476.0
+VA-1844,Covaresa,89.0,3,1,8,1,34.0,Buen estado,1,1,0,914.0
+VA-1845,Pajarillos,44.0,2,1,2,0,71.0,Reformado/Nuevo,0,0,1,553.0
+VA-1846,Parquesol,127.0,5,2,5,1,6.0,Reformado/Nuevo,1,0,1,1302.0
+VA-1847,Centro,96.0,3,2,2,0,29.0,Reformado/Nuevo,1,0,1,1161.0
+VA-1848,Parquesol,138.0,5,2,0,1,8.0,Buen estado,2,1,0,1097.0
+VA-1849,Rondilla,66.0,3,1,0,0,57.0,Buen estado,0,0,0,487.0
+VA-1850,Delicias,54.0,2,1,4,0,71.0,Buen estado,0,0,1,420.0
+VA-1851,Parquesol,142.0,5,2,2,1,32.0,Reformado/Nuevo,2,1,1,1154.0
+VA-1852,Rondilla,76.0,3,1,3,0,47.0,Reformado/Nuevo,1,1,0,448.0
+VA-1853,Rondilla,110.0,3,1,5,1,30.0,Buen estado,0,0,0,738.0
+VA-1854,Rondilla,61.0,2,1,2,0,44.0,Buen estado,0,0,1,430.0
+VA-1855,Pajarillos,98.0,3,1,2,0,64.0,Buen estado,0,0,0,569.0
+VA-1856,Parquesol,89.0,3,2,5,1,,Reformado/Nuevo,1,0,1,1008.0
+VA-1857,Delicias,60.0,2,1,3,1,,Buen estado,1,0,1,540.0
+VA-1858,Huerta del Rey,86.0,2,1,5,1,17.0,Buen estado,1,0,0,879.0
+VA-1859,Rondilla,82.0,3,2,2,0,47.0,Reformado/Nuevo,0,1,0,555.0
+VA-1860,Delicias,73.0,2,1,2,0,49.0,A reformar,0,1,1,441.0
+VA-1861,Delicias,77.0,3,1,1,0,69.0,Reformado/Nuevo,0,0,1,782.0
+VA-1862,Delicias,61.0,3,1,6,1,56.0,Reformado/Nuevo,0,0,1,708.0
+VA-1863,Centro,58.0,3,1,6,0,64.0,Buen estado,0,0,0,450.0
+VA-1864,Covaresa,77.0,3,1,8,1,34.0,A reformar,1,0,0,683.0
+VA-1865,Pajarillos,68.0,2,1,2,1,44.0,Buen estado,0,0,1,513.0
+VA-1866,Pajarillos,71.0,2,1,5,1,49.0,Buen estado,0,1,1,632.0
+VA-1867,Centro,66.0,2,1,2,0,,Buen estado,1,0,1,895.0
+VA-1868,Centro,79.0,2,1,3,1,76.0,Reformado/Nuevo,0,0,0,1179.0
+VA-1869,Centro,44.0,2,1,5,1,59.0,Reformado/Nuevo,0,0,1,1115.0
+VA-1870,Delicias,95.0,3,2,1,1,54.0,A reformar,0,0,1,533.0
+VA-1871,Rondilla,74.0,3,1,1,1,66.0,Reformado/Nuevo,0,0,0,660.0
+VA-1872,Parquesol,92.0,4,2,2,0,32.0,Buen estado,1,1,1,798.0
+VA-1873,Huerta del Rey,80.0,2,2,5,1,32.0,A reformar,1,0,1,752.0
+VA-1874,Rondilla,76.0,3,1,2,0,48.0,Reformado/Nuevo,1,0,1,601.0
+VA-1875,Delicias,86.0,3,2,2,0,31.0,Buen estado,0,0,1,608.0
+VA-1876,Covaresa,98.0,3,2,8,1,25.0,Reformado/Nuevo,1,1,0,1151.0
+VA-1877,Covaresa,80.0,3,2,2,0,29.0,Reformado/Nuevo,0,1,1,896.0
+VA-1878,Huerta del Rey,96.0,4,2,2,1,24.0,Reformado/Nuevo,0,0,1,985.0
+VA-1879,Parquesol,101.0,4,2,4,0,17.0,Buen estado,1,0,1,702.0
+VA-1880,Covaresa,77.0,3,1,5,1,30.0,Buen estado,1,1,1,879.0
+VA-1881,Delicias,52.0,2,1,0,0,67.0,Buen estado,0,0,1,601.0
+VA-1882,Rondilla,102.0,3,1,4,1,39.0,A reformar,1,0,1,639.0
+VA-1883,Covaresa,138.0,4,2,0,1,21.0,Reformado/Nuevo,1,0,0,1082.0
+VA-1884,Delicias,63.0,2,1,3,1,36.0,Buen estado,0,0,0,475.0
+VA-1885,Centro,83.0,3,2,2,1,41.0,Buen estado,0,1,0,844.0
+VA-1886,Huerta del Rey,78.0,3,2,2,1,43.0,Reformado/Nuevo,0,0,0,692.0
+VA-1887,Centro,91.0,3,1,3,0,56.0,Reformado/Nuevo,0,1,0,943.0
+VA-1888,Parquesol,,4,2,6,0,15.0,Buen estado,1,1,0,731.0
+VA-1889,Delicias,80.0,3,2,4,0,52.0,A reformar,0,0,1,420.0
+VA-1890,Pajarillos,63.0,2,1,7,1,32.0,A reformar,0,1,1,563.0
+VA-1891,Centro,42.0,1,1,4,1,78.0,Reformado/Nuevo,1,0,1,1271.0
+VA-1892,Villa del Prado,112.0,5,2,0,1,5.0,Buen estado,2,0,1,1123.0
+VA-1893,Rondilla,64.0,2,1,2,1,36.0,Buen estado,1,0,0,484.0
+VA-1894,Parquesol,58.0,3,1,6,0,6.0,Reformado/Nuevo,1,1,1,680.0
+VA-1895,Covaresa,100.0,3,2,4,1,22.0,Reformado/Nuevo,1,1,1,1082.0
+VA-1896,Delicias,65.0,2,1,8,1,65.0,A reformar,0,1,1,687.0
+VA-1897,Covaresa,94.0,3,1,1,1,5.0,Reformado/Nuevo,2,0,1,1103.0
+VA-1898,Parquesol,77.0,2,1,2,1,6.0,Buen estado,2,0,0,921.0
+VA-1899,Villa del Prado,120.0,4,2,2,1,12.0,,2,0,1,1076.0
+VA-1900,Delicias,83.0,2,2,2,0,64.0,Buen estado,0,0,0,597.0
+VA-1901,Covaresa,60.0,2,1,2,1,14.0,Reformado/Nuevo,1,1,0,799.0
+VA-1902,Centro,87.0,3,2,3,1,65.0,A reformar,1,0,0,944.0
+VA-1903,Delicias,83.0,3,1,4,0,29.0,Reformado/Nuevo,1,0,1,535.0
+VA-1904,Centro,71.0,3,1,2,1,29.0,Reformado/Nuevo,1,1,0,997.0
+VA-1905,Delicias,103.0,3,2,0,0,61.0,Buen estado,0,0,1,736.0
+VA-1906,Parquesol,85.0,4,2,4,0,25.0,Buen estado,1,1,1,642.0
+VA-1907,Pajarillos,80.0,2,2,3,1,37.0,Reformado/Nuevo,0,0,1,662.0
+VA-1908,Villa del Prado,70.0,2,1,3,1,8.0,Reformado/Nuevo,1,0,1,976.0
+VA-1909,Villa del Prado,86.0,3,2,3,1,3.0,Reformado/Nuevo,0,0,1,1059.0
+VA-1910,Centro,53.0,2,1,6,1,31.0,Buen estado,1,0,1,962.0
+VA-1911,Parquesol,78.0,2,2,3,1,34.0,Reformado/Nuevo,1,0,1,901.0
+VA-1912,Rondilla,,2,1,6,1,56.0,Buen estado,0,0,1,630.0
+VA-1913,Pajarillos,35.0,1,1,3,1,36.0,Reformado/Nuevo,0,0,1,475.0
+VA-1914,Villa del Prado,95.0,4,2,2,1,3.0,Reformado/Nuevo,1,1,1,1290.0
+VA-1915,Huerta del Rey,60.0,2,1,2,1,45.0,Buen estado,0,0,0,496.0
+VA-1916,Delicias,,2,1,3,0,53.0,Reformado/Nuevo,0,0,1,458.0
+VA-1917,Rondilla,79.0,2,1,3,1,55.0,Reformado/Nuevo,0,0,1,688.0
+VA-1918,Covaresa,107.0,4,2,4,1,28.0,Buen estado,1,1,0,898.0
+VA-1919,Villa del Prado,96.0,3,1,1,1,14.0,Reformado/Nuevo,1,1,1,1092.0
+VA-1920,Villa del Prado,72.0,2,1,4,1,17.0,Reformado/Nuevo,1,1,1,932.0
+VA-1921,Delicias,110.0,4,3,5,1,30.0,Buen estado,0,0,1,904.0
+VA-1922,Centro,106.0,4,2,4,1,77.0,A reformar,1,0,0,1080.0
+VA-1923,Covaresa,104.0,4,2,3,1,24.0,Buen estado,1,1,0,917.0
+VA-1924,Villa del Prado,142.0,4,3,8,1,7.0,Reformado/Nuevo,1,1,1,1430.0
+VA-1925,Rondilla,63.0,1,1,2,1,70.0,Buen estado,0,1,1,657.0
+VA-1926,Centro,45.0,2,1,1,0,56.0,A reformar,0,0,1,562.0
+VA-1927,Covaresa,117.0,4,2,5,1,26.0,Reformado/Nuevo,1,0,1,1198.0
+VA-1928,Huerta del Rey,64.0,2,1,1,1,22.0,Reformado/Nuevo,0,0,1,805.0
+VA-1929,Delicias,40.0,2,1,4,1,38.0,Buen estado,0,0,0,420.0
+VA-1930,Centro,79.0,2,1,1,0,70.0,Buen estado,2,0,1,1169.0
+VA-1931,Covaresa,75.0,3,1,0,1,8.0,,1,0,1,974.0
+VA-1932,Covaresa,91.0,3,1,1,0,28.0,Reformado/Nuevo,1,0,1,872.0
+VA-1933,Covaresa,59.0,2,1,2,1,20.0,Buen estado,1,1,0,697.0
+VA-1934,Covaresa,69.0,2,1,1,1,32.0,A reformar,1,1,1,663.0
+VA-1935,Delicias,38.0,1,1,1,1,34.0,Buen estado,1,0,0,423.0
+VA-1936,Rondilla,65.0,2,1,5,1,56.0,Buen estado,1,0,1,671.0
+VA-1937,Parquesol,105.0,3,2,5,1,11.0,Reformado/Nuevo,1,0,1,1240.0
+VA-1938,Rondilla,60.0,2,1,5,1,35.0,Reformado/Nuevo,1,0,1,753.0
+VA-1939,Huerta del Rey,83.0,2,1,5,1,40.0,Reformado/Nuevo,2,0,1,955.0
+VA-1940,Centro,104.0,4,2,3,0,73.0,Buen estado,0,0,0,809.0
+VA-1941,Centro,73.0,3,1,6,1,19.0,A reformar,0,0,0,747.0
+VA-1942,Villa del Prado,82.0,3,2,3,1,7.0,Buen estado,1,1,1,1003.0
+VA-1943,Delicias,67.0,2,1,3,1,41.0,,0,0,1,519.0
+VA-1944,Delicias,52.0,2,1,4,0,44.0,A reformar,0,1,1,420.0
+VA-1945,Delicias,73.0,3,1,1,0,53.0,Buen estado,0,0,1,531.0
+VA-1946,Huerta del Rey,55.0,2,1,5,1,24.0,Buen estado,1,1,0,816.0
+VA-1947,Huerta del Rey,74.0,2,1,3,0,49.0,Reformado/Nuevo,0,0,1,536.0
+VA-1948,Centro,98.0,3,2,1,1,63.0,Buen estado,0,1,1,1012.0
+VA-1949,Villa del Prado,44.0,1,1,1,1,13.0,Reformado/Nuevo,1,1,1,855.0
+VA-1950,Huerta del Rey,81.0,4,3,1,1,49.0,Buen estado,1,0,0,768.0
+VA-1951,Centro,97.0,4,2,6,1,60.0,A reformar,1,1,1,1127.0
+VA-1952,Parquesol,62.0,3,1,8,0,33.0,Reformado/Nuevo,2,1,1,506.0
+VA-1953,Covaresa,125.0,4,3,2,1,25.0,Reformado/Nuevo,2,1,1,1204.0
+VA-1954,Delicias,55.0,2,1,2,1,41.0,Reformado/Nuevo,0,0,1,631.0
+VA-1955,Pajarillos,35.0,1,1,1,0,36.0,Buen estado,0,0,0,420.0
+VA-1956,Pajarillos,96.0,4,3,5,0,41.0,Reformado/Nuevo,0,0,1,527.0
+VA-1957,Delicias,85.0,2,2,1,1,32.0,Buen estado,0,1,1,744.0
+VA-1958,Huerta del Rey,81.0,2,1,6,1,20.0,Buen estado,1,1,1,986.0
+VA-1959,Covaresa,71.0,2,1,4,1,7.0,Reformado/Nuevo,1,1,0,909.0
+VA-1960,Delicias,80.0,2,2,6,1,47.0,Reformado/Nuevo,0,0,1,760.0
+VA-1961,Centro,97.0,4,2,3,0,79.0,A reformar,0,0,0,655.0
+VA-1962,Villa del Prado,100.0,4,2,4,1,13.0,Buen estado,2,0,1,974.0
+VA-1963,Rondilla,55.0,1,1,4,1,37.0,Buen estado,0,0,1,547.0
+VA-1964,Villa del Prado,111.0,4,2,5,1,3.0,Reformado/Nuevo,1,0,1,1368.0
+VA-1965,Covaresa,78.0,3,1,5,1,9.0,Reformado/Nuevo,1,1,0,1001.0
+VA-1966,Covaresa,94.0,2,2,3,1,33.0,Reformado/Nuevo,1,1,1,989.0
+VA-1967,Parquesol,131.0,4,2,4,1,29.0,Buen estado,2,1,1,1049.0
+VA-1968,Villa del Prado,80.0,2,2,6,1,8.0,Reformado/Nuevo,1,1,0,1164.0
+VA-1969,Villa del Prado,58.0,2,1,6,1,13.0,Buen estado,1,0,1,874.0
+VA-1970,Centro,111.0,3,2,4,1,31.0,Reformado/Nuevo,1,0,1,1278.0
+VA-1971,Centro,94.0,3,2,0,1,74.0,Reformado/Nuevo,0,0,1,1324.0
+VA-1972,Rondilla,78.0,2,1,1,1,48.0,Buen estado,1,1,1,662.0
+VA-1973,Parquesol,93.0,3,2,5,1,32.0,Reformado/Nuevo,1,0,1,1015.0
+VA-1974,Huerta del Rey,73.0,2,1,1,1,36.0,A reformar,0,0,0,471.0
+VA-1975,Parquesol,108.0,3,2,1,1,30.0,Reformado/Nuevo,1,0,1,1094.0
+VA-1976,Pajarillos,96.0,3,1,1,0,72.0,Buen estado,0,0,1,767.0
+VA-1977,Parquesol,103.0,4,2,4,1,9.0,Reformado/Nuevo,1,1,1,1178.0
+VA-1978,Huerta del Rey,86.0,3,1,3,0,41.0,A reformar,1,0,1,432.0
+VA-1979,Rondilla,85.0,2,2,2,0,58.0,Buen estado,0,0,0,550.0
+VA-1980,Rondilla,93.0,3,1,1,0,71.0,Reformado/Nuevo,1,0,1,845.0
+VA-1981,Parquesol,87.0,3,2,5,1,35.0,Reformado/Nuevo,1,1,0,1009.0
+VA-1982,Rondilla,48.0,1,1,7,1,58.0,Buen estado,0,0,0,487.0
+VA-1983,Huerta del Rey,73.0,3,1,0,1,24.0,Buen estado,0,0,0,641.0
+VA-1984,Huerta del Rey,57.0,2,1,1,1,45.0,Buen estado,1,0,1,625.0
+VA-1985,Centro,125.0,4,2,4,1,,Reformado/Nuevo,0,0,1,1143.0
+VA-1986,Centro,67.0,2,1,5,0,66.0,A reformar,0,0,1,474.0
+VA-1987,Delicias,117.0,5,3,5,1,,Reformado/Nuevo,0,0,1,998.0
+VA-1988,Huerta del Rey,74.0,2,1,4,1,26.0,Buen estado,0,0,1,697.0
+VA-1989,Huerta del Rey,79.0,3,1,6,1,43.0,A reformar,0,0,1,656.0
+VA-1990,Delicias,50.0,3,1,1,1,69.0,Buen estado,0,0,0,530.0
+VA-1991,Delicias,39.0,1,1,1,0,69.0,Buen estado,1,1,1,618.0
+VA-1992,Centro,35.0,1,1,4,1,39.0,Reformado/Nuevo,0,0,1,714.0
+VA-1993,Covaresa,77.0,2,1,5,1,12.0,A reformar,1,0,1,828.0
+VA-1994,Centro,99.0,3,1,3,1,13.0,Reformado/Nuevo,0,0,1,1147.0
+VA-1995,Delicias,83.0,3,2,7,1,56.0,Buen estado,0,0,1,747.0
+VA-1996,Delicias,85.0,3,2,5,1,60.0,A reformar,0,0,1,678.0
+VA-1997,Pajarillos,61.0,2,1,4,1,39.0,Reformado/Nuevo,0,0,1,614.0
+VA-1998,Centro,78.0,2,1,0,0,77.0,A reformar,0,0,1,838.0
+VA-1999,Centro,122.0,3,2,1,1,7.0,Buen estado,1,0,1,1260.0
+VA-2000,Parquesol,,3,2,5,1,11.0,Reformado/Nuevo,0,1,1,1277.0
+VA-2001,Parquesol,57.0,3,1,1,0,24.0,Buen estado,1,1,1,746.0
+VA-2002,Parquesol,105.0,4,2,0,1,17.0,Buen estado,1,1,1,1007.0
+VA-2003,Pajarillos,59.0,2,1,6,1,54.0,Buen estado,0,1,1,673.0
+VA-2004,Parquesol,76.0,3,1,6,1,7.0,Reformado/Nuevo,0,1,1,1113.0
+VA-2005,Parquesol,119.0,4,2,1,1,5.0,Reformado/Nuevo,2,1,1,1312.0
+VA-2006,Delicias,72.0,2,1,5,0,68.0,Reformado/Nuevo,0,1,0,512.0
+VA-2007,Huerta del Rey,35.0,1,1,0,1,25.0,Reformado/Nuevo,1,1,1,731.0
+VA-2008,Delicias,79.0,2,2,2,0,64.0,Reformado/Nuevo,0,1,1,764.0
+VA-2009,Centro,64.0,3,1,4,0,85.0,Reformado/Nuevo,1,1,0,1125.0
+VA-2010,Huerta del Rey,45.0,1,1,5,1,40.0,Reformado/Nuevo,1,0,0,701.0
+VA-2011,Centro,73.0,2,1,0,1,84.0,Buen estado,1,0,1,1155.0
+VA-2012,Centro,85.0,3,2,2,1,7.0,Reformado/Nuevo,0,0,0,1052.0
+VA-2013,Pajarillos,67.0,2,1,1,0,70.0,A reformar,0,1,1,557.0
+VA-2014,Centro,69.0,2,1,8,0,60.0,A reformar,1,0,0,420.0
+VA-2015,Covaresa,85.0,3,2,4,1,12.0,Buen estado,1,1,1,955.0
+VA-2016,Villa del Prado,96.0,3,1,2,1,17.0,Buen estado,0,0,1,918.0
+VA-2017,Villa del Prado,,5,2,0,1,,Reformado/Nuevo,1,1,1,1273.0
+VA-2018,Rondilla,63.0,3,1,3,0,32.0,Buen estado,0,0,1,420.0
+VA-2019,Centro,141.0,5,3,4,0,44.0,Buen estado,0,1,1,804.0
+VA-2020,Delicias,35.0,1,1,5,0,46.0,A reformar,1,0,0,420.0
+VA-2021,Pajarillos,48.0,2,1,2,1,35.0,Reformado/Nuevo,0,1,1,581.0
+VA-2022,Covaresa,71.0,2,1,8,0,35.0,Buen estado,1,1,0,420.0
+VA-2023,Pajarillos,79.0,3,1,3,1,64.0,A reformar,0,0,1,518.0
+VA-2024,Centro,93.0,4,2,2,1,63.0,Buen estado,0,0,0,922.0
+VA-2025,Villa del Prado,94.0,3,2,2,1,3.0,Reformado/Nuevo,0,0,1,1146.0
+VA-2026,Parquesol,108.0,3,2,3,1,22.0,Buen estado,1,1,1,990.0
+VA-2027,Delicias,81.0,4,2,7,1,69.0,Buen estado,0,0,1,790.0
+VA-2028,Pajarillos,66.0,2,1,4,1,50.0,Buen estado,1,0,1,566.0
+VA-2029,Parquesol,132.0,4,3,3,1,30.0,Buen estado,1,0,1,975.0
+VA-2030,Delicias,93.0,3,1,1,0,48.0,Reformado/Nuevo,0,0,1,695.0
+VA-2031,Parquesol,114.0,3,1,1,0,26.0,Reformado/Nuevo,0,1,1,1090.0
+VA-2032,Covaresa,76.0,3,1,3,1,27.0,Reformado/Nuevo,1,1,1,932.0
+VA-2033,Huerta del Rey,98.0,3,2,4,1,21.0,Reformado/Nuevo,1,0,1,1095.0
+VA-2034,Pajarillos,82.0,3,1,5,1,44.0,Reformado/Nuevo,2,0,0,728.0
+VA-2035,Covaresa,80.0,3,1,1,1,24.0,Reformado/Nuevo,1,0,1,919.0
+VA-2036,Villa del Prado,112.0,4,2,1,1,2.0,Reformado/Nuevo,2,0,1,1333.0
+VA-2037,Centro,105.0,4,2,2,1,25.0,Buen estado,0,0,0,1010.0
+VA-2038,Centro,86.0,3,2,6,1,69.0,A reformar,1,1,1,1163.0
+VA-2039,Parquesol,,2,1,3,1,29.0,Buen estado,1,1,0,741.0
+VA-2040,Parquesol,84.0,3,2,2,1,22.0,Buen estado,1,1,0,839.0
+VA-2041,Rondilla,73.0,2,1,2,0,67.0,A reformar,0,0,1,420.0
+VA-2042,Covaresa,95.0,3,2,1,1,17.0,,1,1,0,917.0
+VA-2043,Huerta del Rey,104.0,3,1,3,1,37.0,Reformado/Nuevo,0,0,1,946.0
+VA-2044,Centro,84.0,2,2,5,0,74.0,Buen estado,0,0,0,682.0
+VA-2045,Rondilla,116.0,4,3,7,1,,Buen estado,0,1,1,908.0
+VA-2046,Delicias,71.0,2,1,3,1,29.0,Buen estado,0,0,1,587.0
+VA-2047,Centro,45.0,1,1,1,1,81.0,A reformar,1,1,0,867.0
+VA-2048,Delicias,88.0,3,2,4,0,60.0,Reformado/Nuevo,1,0,0,553.0
+VA-2049,Covaresa,91.0,3,1,5,1,14.0,A reformar,1,0,1,826.0
+VA-2050,Centro,91.0,3,1,0,1,8.0,Reformado/Nuevo,0,0,1,1085.0
+VA-2051,Huerta del Rey,97.0,3,1,5,1,47.0,Buen estado,0,0,1,773.0
+VA-2052,Huerta del Rey,72.0,2,1,5,1,47.0,Buen estado,0,0,0,660.0
+VA-2053,Centro,63.0,2,1,3,1,67.0,A reformar,0,0,1,712.0
+VA-2054,Pajarillos,79.0,3,2,3,1,28.0,Reformado/Nuevo,1,0,0,726.0
+VA-2055,Rondilla,59.0,2,1,4,0,29.0,Buen estado,0,0,1,420.0
+VA-2056,Delicias,88.0,2,2,4,1,54.0,A reformar,1,1,1,624.0
+VA-2057,Huerta del Rey,85.0,4,2,0,1,32.0,Buen estado,1,0,1,833.0
+VA-2058,Villa del Prado,118.0,3,2,1,1,11.0,Reformado/Nuevo,2,1,0,1181.0
+VA-2059,Delicias,88.0,3,2,1,1,28.0,Reformado/Nuevo,1,0,0,743.0
+VA-2060,Covaresa,109.0,4,2,5,0,17.0,Buen estado,1,1,1,745.0
+VA-2061,Centro,120.0,4,2,3,1,20.0,A reformar,0,0,0,878.0
+VA-2062,Huerta del Rey,86.0,3,1,3,1,24.0,Buen estado,1,0,0,759.0
+VA-2063,Rondilla,107.0,3,1,5,1,64.0,Buen estado,0,1,0,850.0
+VA-2064,Huerta del Rey,60.0,2,1,2,1,37.0,Reformado/Nuevo,0,0,0,657.0
+VA-2065,Centro,116.0,4,2,4,1,11.0,Reformado/Nuevo,0,0,0,1103.0
+VA-2066,Delicias,62.0,2,1,3,1,65.0,Buen estado,0,1,1,636.0
+VA-2067,Parquesol,111.0,4,2,2,1,17.0,Buen estado,0,1,1,959.0
+VA-2068,Parquesol,131.0,5,2,2,1,12.0,,2,0,0,863.0
+VA-2069,Centro,125.0,4,2,7,1,81.0,A reformar,0,1,0,1151.0
+VA-2070,Villa del Prado,62.0,2,1,5,1,10.0,Reformado/Nuevo,1,1,1,1060.0
+VA-2071,Delicias,55.0,2,1,0,1,37.0,Buen estado,0,0,0,450.0
+VA-2072,Huerta del Rey,80.0,3,1,7,1,38.0,Reformado/Nuevo,1,0,0,890.0
+VA-2073,Parquesol,117.0,5,3,5,1,15.0,Reformado/Nuevo,1,1,1,1340.0
+VA-2074,Rondilla,45.0,1,1,1,1,72.0,Reformado/Nuevo,1,0,1,728.0
+VA-2075,Rondilla,55.0,2,1,0,0,49.0,Buen estado,0,0,0,420.0
+VA-2076,Rondilla,58.0,2,1,2,0,49.0,Buen estado,1,0,1,426.0
+VA-2077,Parquesol,78.0,2,2,4,1,22.0,Buen estado,0,0,1,875.0
+VA-2078,Huerta del Rey,93.0,3,2,4,1,49.0,A reformar,0,1,1,639.0
+VA-2079,Pajarillos,45.0,2,1,2,1,63.0,Reformado/Nuevo,0,0,0,551.0
+VA-2080,Delicias,78.0,2,2,3,1,48.0,Buen estado,0,1,1,640.0
+VA-2081,Centro,81.0,3,1,1,0,77.0,,1,0,0,1071.0
+VA-2082,Centro,70.0,3,1,0,0,61.0,Reformado/Nuevo,0,0,1,1134.0
+VA-2083,Huerta del Rey,61.0,2,1,3,1,49.0,A reformar,1,0,1,521.0
+VA-2084,Pajarillos,53.0,2,1,2,1,43.0,Buen estado,0,0,1,490.0
+VA-2085,Covaresa,90.0,3,1,3,0,34.0,A reformar,1,0,0,461.0
+VA-2086,Huerta del Rey,61.0,2,1,7,1,35.0,Buen estado,1,1,1,808.0
+VA-2087,Centro,79.0,2,1,1,1,74.0,Reformado/Nuevo,1,0,1,1414.0
+VA-2088,Delicias,35.0,1,1,0,0,45.0,Reformado/Nuevo,1,0,1,500.0
+VA-2089,Rondilla,89.0,3,2,0,1,32.0,Buen estado,1,0,0,609.0
+VA-2090,Villa del Prado,124.0,4,2,3,1,13.0,Reformado/Nuevo,2,0,1,1219.0
+VA-2091,Delicias,72.0,2,1,4,1,48.0,A reformar,1,0,1,468.0
+VA-2092,Pajarillos,45.0,2,1,3,0,62.0,Buen estado,0,0,1,420.0
+VA-2093,Parquesol,92.0,3,1,3,1,11.0,Reformado/Nuevo,2,1,1,1050.0
+VA-2094,Huerta del Rey,60.0,1,1,2,1,21.0,Buen estado,0,0,1,698.0
+VA-2095,Parquesol,100.0,3,2,2,1,17.0,Reformado/Nuevo,2,0,1,1109.0
+VA-2096,Rondilla,114.0,4,2,2,0,69.0,Reformado/Nuevo,0,0,1,924.0
+VA-2097,Covaresa,135.0,5,2,4,1,26.0,Buen estado,1,1,1,1006.0
+VA-2098,Covaresa,62.0,2,1,1,1,17.0,Buen estado,1,1,1,830.0
+VA-2099,Rondilla,82.0,3,1,5,0,51.0,Buen estado,1,1,1,420.0
+VA-2100,Villa del Prado,57.0,2,1,3,1,3.0,Reformado/Nuevo,1,0,0,920.0
+VA-2101,Pajarillos,77.0,3,1,2,0,71.0,Reformado/Nuevo,2,0,1,756.0
+VA-2102,Covaresa,100.0,3,2,3,1,25.0,Buen estado,0,0,0,803.0
+VA-2103,Centro,42.0,1,1,7,1,64.0,Buen estado,0,0,0,771.0
+VA-2104,Delicias,71.0,2,1,0,0,70.0,A reformar,0,0,1,524.0
+VA-2105,Rondilla,99.0,3,2,1,1,36.0,Buen estado,0,1,1,746.0
+VA-2106,Parquesol,96.0,3,2,3,1,24.0,Buen estado,1,0,1,904.0
+VA-2107,Rondilla,90.0,3,2,4,1,39.0,Reformado/Nuevo,0,0,1,701.0
+VA-2108,Pajarillos,87.0,3,2,1,1,60.0,Reformado/Nuevo,0,1,1,737.0
+VA-2109,Parquesol,161.0,5,2,7,1,28.0,Reformado/Nuevo,1,1,0,1236.0
+VA-2110,Pajarillos,92.0,3,2,4,1,58.0,A reformar,0,0,1,528.0
+VA-2111,Centro,74.0,3,1,6,1,73.0,A reformar,1,1,1,1142.0
+VA-2112,Parquesol,111.0,3,2,2,1,14.0,Reformado/Nuevo,1,0,0,1101.0
+VA-2113,Parquesol,113.0,4,2,5,1,12.0,Reformado/Nuevo,1,0,1,1249.0
+VA-2114,Rondilla,,2,1,2,0,71.0,Buen estado,0,0,1,572.0
+VA-2115,Delicias,59.0,2,1,2,0,45.0,A reformar,1,0,1,420.0
+VA-2116,Centro,75.0,3,1,6,1,77.0,A reformar,0,0,0,856.0
+VA-2117,Huerta del Rey,63.0,1,1,1,1,24.0,Reformado/Nuevo,0,0,1,744.0
+VA-2118,Covaresa,77.0,3,1,7,1,13.0,Buen estado,1,0,1,935.0
+VA-2119,Centro,81.0,3,2,3,1,67.0,A reformar,2,0,1,1040.0
+VA-2120,Rondilla,85.0,4,3,8,1,67.0,Reformado/Nuevo,0,0,1,981.0
+VA-2121,Rondilla,112.0,4,2,3,0,70.0,Buen estado,0,0,1,648.0
+VA-2122,Huerta del Rey,83.0,3,1,5,1,28.0,Buen estado,1,1,1,976.0
+VA-2123,Pajarillos,68.0,3,1,0,1,43.0,Reformado/Nuevo,1,0,1,645.0
+VA-2124,Villa del Prado,104.0,4,2,3,1,1.0,Buen estado,1,0,0,1102.0
+VA-2125,Pajarillos,64.0,2,1,4,0,58.0,A reformar,0,0,0,420.0
+VA-2126,Delicias,74.0,2,1,5,1,64.0,Buen estado,0,0,0,682.0
+VA-2127,Covaresa,97.0,4,3,1,0,9.0,Reformado/Nuevo,2,0,1,1165.0
+VA-2128,Centro,86.0,2,2,2,1,36.0,Buen estado,1,0,1,1063.0
+VA-2129,Rondilla,102.0,4,2,2,1,30.0,Reformado/Nuevo,0,1,1,905.0
+VA-2130,Huerta del Rey,45.0,2,1,1,0,38.0,Reformado/Nuevo,0,1,1,682.0
+VA-2131,Centro,97.0,3,2,3,1,17.0,Buen estado,0,1,1,1003.0
+VA-2132,Centro,61.0,2,1,5,1,19.0,Buen estado,0,0,1,892.0
+VA-2133,Covaresa,128.0,4,3,2,1,17.0,Reformado/Nuevo,1,1,1,1163.0
+VA-2134,Huerta del Rey,78.0,3,1,3,1,44.0,Buen estado,1,0,1,744.0
+VA-2135,Delicias,66.0,2,1,7,0,49.0,Reformado/Nuevo,0,0,1,420.0
+VA-2136,Rondilla,68.0,2,1,0,1,67.0,A reformar,0,0,1,537.0
+VA-2137,Centro,130.0,4,3,3,1,5.0,Buen estado,1,0,0,1302.0
+VA-2138,Delicias,51.0,2,1,4,0,64.0,A reformar,0,0,1,420.0
+VA-2139,Parquesol,158.0,5,2,5,0,29.0,Buen estado,2,0,0,658.0
+VA-2140,Rondilla,40.0,1,1,4,1,37.0,Reformado/Nuevo,0,0,0,476.0
+VA-2141,Rondilla,55.0,2,1,4,0,63.0,A reformar,1,0,0,420.0
+VA-2142,Covaresa,124.0,5,2,0,1,,,2,0,0,767.0
+VA-2143,Delicias,77.0,2,1,3,0,41.0,Reformado/Nuevo,0,1,1,511.0
+VA-2144,Parquesol,91.0,2,1,5,1,34.0,Buen estado,1,0,1,869.0
+VA-2145,Huerta del Rey,70.0,1,1,1,1,17.0,Buen estado,1,0,0,686.0
+VA-2146,Rondilla,82.0,2,1,0,1,35.0,Buen estado,1,0,1,686.0
+VA-2147,Huerta del Rey,69.0,3,1,5,1,35.0,Buen estado,0,0,1,738.0
+VA-2148,Villa del Prado,110.0,4,2,4,1,12.0,A reformar,2,0,1,887.0
+VA-2149,Huerta del Rey,65.0,2,1,2,1,39.0,Reformado/Nuevo,0,0,1,694.0
+VA-2150,Rondilla,62.0,2,1,7,1,29.0,Buen estado,0,0,0,573.0
+VA-2151,Villa del Prado,91.0,3,1,5,1,19.0,A reformar,1,0,1,870.0
+VA-2152,Centro,88.0,3,2,7,1,56.0,Buen estado,0,0,1,924.0
+VA-2153,Delicias,114.0,4,2,6,1,53.0,A reformar,2,0,0,682.0
+VA-2154,Rondilla,59.0,2,1,3,0,69.0,Reformado/Nuevo,1,1,1,572.0
+VA-2155,Centro,65.0,3,1,5,1,75.0,A reformar,0,0,0,792.0
+VA-2156,Parquesol,159.0,5,2,4,0,21.0,Reformado/Nuevo,2,1,0,943.0
+VA-2157,Centro,130.0,4,2,5,1,69.0,A reformar,0,0,0,980.0
+VA-2158,Villa del Prado,97.0,3,2,5,1,14.0,Reformado/Nuevo,1,1,1,1315.0
+VA-2159,Huerta del Rey,35.0,1,1,1,1,34.0,Buen estado,1,0,0,500.0
+VA-2160,Delicias,,3,1,1,0,62.0,Reformado/Nuevo,0,0,0,610.0
+VA-2161,Delicias,87.0,3,1,2,1,49.0,Buen estado,0,0,1,617.0
+VA-2162,Covaresa,123.0,4,3,5,1,9.0,Reformado/Nuevo,2,0,1,1309.0
+VA-2163,Villa del Prado,99.0,3,2,5,1,13.0,A reformar,2,0,1,946.0
+VA-2164,Rondilla,80.0,3,2,3,1,36.0,Buen estado,0,0,0,603.0
+VA-2165,Huerta del Rey,88.0,3,1,3,0,47.0,Buen estado,1,0,1,552.0
+VA-2166,Pajarillos,76.0,3,1,5,1,,Reformado/Nuevo,1,0,1,743.0
+VA-2167,Covaresa,98.0,4,2,2,1,9.0,Buen estado,1,0,1,991.0
+VA-2168,Centro,78.0,3,2,0,0,84.0,Buen estado,1,0,0,1138.0
+VA-2169,Delicias,65.0,2,1,3,0,56.0,A reformar,0,0,0,420.0
+VA-2170,Villa del Prado,88.0,3,1,6,1,6.0,Reformado/Nuevo,1,1,1,1237.0
+VA-2171,Delicias,99.0,4,2,5,0,63.0,Reformado/Nuevo,1,0,1,671.0
+VA-2172,Centro,120.0,3,3,2,1,80.0,Buen estado,0,0,1,1175.0
+VA-2173,Centro,70.0,3,1,0,1,69.0,A reformar,0,1,1,780.0
+VA-2174,Rondilla,41.0,1,1,4,0,52.0,Buen estado,0,1,1,420.0
+VA-2175,Parquesol,77.0,3,1,5,1,21.0,Buen estado,1,1,0,904.0
+VA-2176,Rondilla,64.0,2,1,4,0,32.0,Reformado/Nuevo,1,0,1,438.0
+VA-2177,Parquesol,92.0,3,1,3,1,17.0,Buen estado,2,0,1,917.0
+VA-2178,Delicias,71.0,2,1,1,0,66.0,A reformar,0,0,0,475.0
+VA-2179,Delicias,58.0,3,1,6,1,66.0,Reformado/Nuevo,0,0,1,812.0
+VA-2180,Huerta del Rey,55.0,2,1,2,1,19.0,Reformado/Nuevo,1,0,1,811.0
+VA-2181,Parquesol,135.0,5,2,1,1,7.0,Reformado/Nuevo,1,0,0,1180.0
+VA-2182,Parquesol,50.0,1,1,5,1,12.0,Buen estado,1,0,1,867.0
+VA-2183,Centro,66.0,2,1,8,0,7.0,Reformado/Nuevo,1,0,0,693.0
+VA-2184,Parquesol,,4,2,4,1,7.0,Reformado/Nuevo,1,0,0,1039.0
+VA-2185,Delicias,77.0,3,1,4,0,55.0,A reformar,0,1,1,420.0
+VA-2186,Pajarillos,67.0,2,1,2,1,44.0,A reformar,1,0,1,441.0
+VA-2187,Rondilla,67.0,2,1,0,0,63.0,Buen estado,0,0,1,622.0
+VA-2188,Delicias,53.0,2,1,1,1,38.0,Reformado/Nuevo,0,0,1,581.0
+VA-2189,Delicias,74.0,2,1,3,1,56.0,Reformado/Nuevo,0,0,1,634.0
+VA-2190,Delicias,58.0,3,1,1,1,38.0,A reformar,0,0,1,420.0
+VA-2191,Parquesol,85.0,2,1,6,1,26.0,Buen estado,1,1,0,896.0
+VA-2192,Pajarillos,75.0,3,1,1,0,66.0,A reformar,1,0,0,477.0
+VA-2193,Delicias,77.0,2,1,3,1,34.0,Buen estado,1,0,1,599.0
+VA-2194,Covaresa,116.0,3,1,3,0,31.0,Reformado/Nuevo,1,0,1,825.0
+VA-2195,Centro,42.0,1,1,4,1,73.0,Buen estado,1,1,0,915.0
+VA-2196,Huerta del Rey,86.0,3,2,2,1,21.0,Reformado/Nuevo,0,0,0,851.0
+VA-2197,Huerta del Rey,109.0,4,3,6,0,41.0,A reformar,0,0,1,421.0
+VA-2198,Rondilla,96.0,3,1,3,1,61.0,Buen estado,0,0,1,703.0
+VA-2199,Covaresa,95.0,3,1,4,1,7.0,Reformado/Nuevo,1,1,1,1136.0
+VA-2200,Villa del Prado,91.0,3,1,4,1,11.0,Reformado/Nuevo,1,1,1,1020.0
+VA-2201,Pajarillos,76.0,3,1,1,0,64.0,A reformar,1,0,0,467.0
+VA-2202,Centro,69.0,2,1,4,1,24.0,Buen estado,0,0,1,820.0
+VA-2203,Huerta del Rey,81.0,4,2,3,1,35.0,Buen estado,0,0,1,754.0
+VA-2204,Centro,94.0,4,2,6,1,67.0,Reformado/Nuevo,1,0,1,1467.0
+VA-2205,Delicias,72.0,3,1,6,1,49.0,A reformar,0,1,0,542.0
+VA-2206,Pajarillos,90.0,3,1,1,0,50.0,Buen estado,0,0,1,541.0
+VA-2207,Parquesol,101.0,4,3,1,1,30.0,Buen estado,1,0,1,939.0
+VA-2208,Rondilla,101.0,3,2,2,0,65.0,A reformar,0,0,0,543.0
+VA-2209,Parquesol,113.0,4,2,8,1,17.0,Buen estado,2,1,0,1160.0
+VA-2210,Pajarillos,71.0,2,1,0,1,43.0,A reformar,0,0,1,420.0
+VA-2211,Delicias,69.0,2,1,4,1,50.0,A reformar,0,0,1,420.0
+VA-2212,Rondilla,81.0,2,1,4,0,53.0,Reformado/Nuevo,0,1,0,420.0
+VA-2213,Centro,50.0,1,1,4,0,62.0,Reformado/Nuevo,0,0,1,843.0
+VA-2214,Pajarillos,74.0,3,1,1,1,43.0,Reformado/Nuevo,0,0,1,627.0
+VA-2215,Delicias,75.0,2,1,1,1,33.0,Reformado/Nuevo,0,0,1,683.0
+VA-2216,Parquesol,87.0,3,1,3,1,11.0,Reformado/Nuevo,1,0,1,1001.0
+VA-2217,Rondilla,104.0,4,2,1,0,70.0,Buen estado,0,0,1,831.0
+VA-2218,Parquesol,131.0,5,2,0,1,13.0,Reformado/Nuevo,1,0,0,1154.0
+VA-2219,Rondilla,71.0,2,1,1,1,35.0,Buen estado,1,0,1,587.0
+VA-2220,Centro,122.0,4,2,3,1,69.0,A reformar,2,0,0,1141.0
+VA-2221,Delicias,75.0,3,1,2,1,42.0,A reformar,0,1,1,471.0
+VA-2222,Covaresa,88.0,3,2,2,1,21.0,A reformar,0,0,0,642.0
+VA-2223,Centro,62.0,3,1,2,0,72.0,Reformado/Nuevo,0,1,0,1087.0
+VA-2224,Parquesol,89.0,3,1,1,0,34.0,Buen estado,1,0,0,778.0
+VA-2225,Centro,80.0,3,2,2,1,66.0,Reformado/Nuevo,0,0,0,1158.0
+VA-2226,Huerta del Rey,60.0,2,1,1,1,32.0,Buen estado,0,1,0,642.0
+VA-2227,Parquesol,72.0,3,1,4,1,28.0,Buen estado,1,1,1,809.0
+VA-2228,Covaresa,75.0,3,1,1,0,10.0,Reformado/Nuevo,0,1,1,921.0
+VA-2229,Parquesol,67.0,2,1,7,1,26.0,Reformado/Nuevo,2,1,1,1038.0
+VA-2230,Parquesol,75.0,3,1,1,1,5.0,Reformado/Nuevo,1,0,0,942.0
+VA-2231,Delicias,74.0,2,1,7,1,46.0,A reformar,0,0,1,555.0
+VA-2232,Centro,71.0,3,1,5,1,16.0,Buen estado,1,1,1,1157.0
+VA-2233,Pajarillos,95.0,4,2,4,1,37.0,Reformado/Nuevo,0,0,1,796.0
+VA-2234,Rondilla,100.0,4,2,6,1,61.0,Buen estado,1,0,0,783.0
+VA-2235,Delicias,57.0,2,1,1,1,30.0,Reformado/Nuevo,0,0,0,611.0
+VA-2236,Covaresa,81.0,2,1,1,1,30.0,A reformar,2,0,0,629.0
+VA-2237,Rondilla,84.0,3,1,2,1,37.0,Buen estado,1,0,1,642.0
+VA-2238,Parquesol,72.0,3,1,2,0,31.0,Reformado/Nuevo,1,0,1,780.0
+VA-2239,Centro,91.0,4,2,2,1,66.0,Reformado/Nuevo,1,0,1,1417.0
+VA-2240,Parquesol,115.0,4,2,3,1,32.0,,1,1,1,984.0
+VA-2241,Rondilla,84.0,3,2,0,0,34.0,Reformado/Nuevo,0,0,1,741.0
+VA-2242,Centro,103.0,3,2,2,1,60.0,A reformar,0,0,1,830.0
+VA-2243,Covaresa,133.0,4,2,2,1,10.0,Reformado/Nuevo,1,1,0,1123.0
+VA-2244,Pajarillos,75.0,2,1,4,0,70.0,Reformado/Nuevo,0,0,1,505.0
+VA-2245,Rondilla,98.0,2,1,8,0,71.0,Reformado/Nuevo,0,1,1,629.0
+VA-2246,Huerta del Rey,68.0,3,1,3,1,29.0,Buen estado,1,0,0,670.0
+VA-2247,Centro,126.0,3,3,3,1,83.0,Buen estado,0,0,1,1215.0
+VA-2248,Rondilla,68.0,2,1,2,1,59.0,Buen estado,1,0,1,599.0
+VA-2249,Covaresa,82.0,2,1,5,1,24.0,Reformado/Nuevo,0,1,1,1007.0
+VA-2250,Centro,114.0,3,1,0,1,,Reformado/Nuevo,0,0,1,1185.0
+VA-2251,Centro,49.0,2,1,7,1,57.0,Buen estado,1,0,0,931.0
+VA-2252,Pajarillos,63.0,2,1,2,0,72.0,Buen estado,1,0,1,610.0
+VA-2253,Delicias,51.0,1,1,2,0,63.0,Reformado/Nuevo,1,0,0,521.0
+VA-2254,Rondilla,56.0,2,1,8,0,63.0,Reformado/Nuevo,0,1,0,420.0
+VA-2255,Rondilla,86.0,3,2,7,1,50.0,Buen estado,0,1,1,803.0
+VA-2256,Covaresa,95.0,3,1,4,1,13.0,Buen estado,0,1,1,898.0
+VA-2257,Huerta del Rey,97.0,3,1,0,1,21.0,Reformado/Nuevo,1,1,1,1035.0
+VA-2258,Huerta del Rey,48.0,2,1,4,0,26.0,Buen estado,1,0,1,429.0
+VA-2259,Parquesol,124.0,3,2,2,1,16.0,Reformado/Nuevo,1,1,1,1187.0
+VA-2260,Huerta del Rey,60.0,2,1,2,0,43.0,Buen estado,1,1,1,647.0
+VA-2261,Delicias,62.0,2,1,1,0,52.0,A reformar,0,0,1,427.0
+VA-2262,Covaresa,90.0,3,1,3,1,6.0,Reformado/Nuevo,1,1,0,1040.0
+VA-2263,Rondilla,85.0,3,1,4,1,29.0,Reformado/Nuevo,0,1,1,780.0
+VA-2264,Huerta del Rey,89.0,3,1,2,1,19.0,Reformado/Nuevo,1,0,1,921.0
+VA-2265,Covaresa,67.0,2,1,7,1,17.0,Reformado/Nuevo,0,0,0,864.0
+VA-2266,Covaresa,72.0,2,1,1,1,33.0,Buen estado,0,1,1,741.0
+VA-2267,Covaresa,50.0,2,1,0,1,24.0,Reformado/Nuevo,1,1,1,828.0
+VA-2268,Delicias,82.0,3,2,4,1,63.0,Reformado/Nuevo,0,1,0,757.0
+VA-2269,Parquesol,128.0,5,3,5,1,18.0,Reformado/Nuevo,2,0,1,1304.0
+VA-2270,Huerta del Rey,49.0,2,1,7,1,28.0,Buen estado,0,0,1,730.0
+VA-2271,Centro,67.0,2,1,5,1,40.0,A reformar,1,1,1,967.0
+VA-2272,Villa del Prado,,3,1,1,1,4.0,Reformado/Nuevo,0,0,1,1058.0
+VA-2273,Huerta del Rey,71.0,3,1,8,1,34.0,Buen estado,1,0,1,816.0
+VA-2274,Delicias,68.0,2,1,6,1,49.0,Reformado/Nuevo,0,0,1,696.0
+VA-2275,Pajarillos,71.0,2,1,1,1,56.0,Buen estado,0,0,1,528.0
+VA-2276,Covaresa,68.0,2,1,3,0,33.0,Reformado/Nuevo,1,0,1,615.0
+VA-2277,Delicias,45.0,1,1,3,0,54.0,Reformado/Nuevo,0,1,0,420.0
+VA-2278,Huerta del Rey,35.0,2,1,3,0,,Buen estado,1,0,1,420.0
+VA-2279,Covaresa,98.0,3,2,8,1,6.0,Reformado/Nuevo,2,0,1,1285.0
+VA-2280,Centro,95.0,3,2,0,0,57.0,A reformar,0,0,0,748.0
+VA-2281,Parquesol,115.0,4,2,4,1,27.0,Buen estado,2,0,1,970.0
+VA-2282,Villa del Prado,115.0,5,2,1,1,15.0,Reformado/Nuevo,2,1,1,1228.0
+VA-2283,Huerta del Rey,57.0,1,1,3,1,20.0,Reformado/Nuevo,1,0,1,775.0
+VA-2284,Centro,96.0,3,1,5,1,80.0,Buen estado,0,0,0,1104.0
+VA-2285,Centro,46.0,1,1,2,0,62.0,A reformar,2,0,0,709.0
+VA-2286,Parquesol,109.0,4,3,2,1,19.0,A reformar,1,0,0,875.0
+VA-2287,Pajarillos,74.0,3,1,7,1,46.0,Buen estado,0,0,0,566.0
+VA-2288,Villa del Prado,96.0,3,1,5,1,20.0,Buen estado,1,1,1,1066.0
+VA-2289,Huerta del Rey,35.0,1,1,3,1,17.0,Buen estado,0,0,1,596.0
+VA-2290,Parquesol,85.0,3,2,1,1,8.0,Reformado/Nuevo,1,0,0,956.0
+VA-2291,Covaresa,79.0,2,2,3,1,6.0,Reformado/Nuevo,1,0,1,1023.0
+VA-2292,Parquesol,107.0,4,2,5,1,23.0,Reformado/Nuevo,0,0,1,1157.0
+VA-2293,Parquesol,127.0,5,3,5,1,6.0,Reformado/Nuevo,1,0,1,1344.0
+VA-2294,Huerta del Rey,78.0,3,1,2,0,46.0,Reformado/Nuevo,2,1,1,810.0
+VA-2295,Centro,133.0,5,2,4,1,24.0,Buen estado,1,1,1,1205.0
+VA-2296,Centro,79.0,3,1,1,1,60.0,Buen estado,0,1,1,894.0
+VA-2297,Parquesol,88.0,3,1,0,1,22.0,Buen estado,0,0,1,863.0
+VA-2298,Centro,56.0,2,1,3,1,6.0,Buen estado,0,0,1,888.0
+VA-2299,Centro,64.0,2,1,1,1,36.0,A reformar,1,1,1,817.0
+VA-2300,Villa del Prado,99.0,3,1,0,1,7.0,Reformado/Nuevo,1,0,1,1140.0
+VA-2301,Rondilla,96.0,3,2,4,1,34.0,Buen estado,1,1,1,795.0
+VA-2302,Covaresa,60.0,2,1,3,1,9.0,Reformado/Nuevo,1,1,1,947.0
+VA-2303,Huerta del Rey,75.0,3,1,5,1,41.0,A reformar,1,0,0,671.0
+VA-2304,Parquesol,128.0,5,2,4,1,24.0,Reformado/Nuevo,1,0,1,1124.0
+VA-2305,Pajarillos,58.0,1,1,4,1,62.0,Reformado/Nuevo,0,0,1,637.0
+VA-2306,Villa del Prado,129.0,5,2,2,1,19.0,Buen estado,1,0,1,988.0
+VA-2307,Centro,93.0,3,2,2,1,76.0,A reformar,0,0,1,903.0
+VA-2308,Covaresa,116.0,3,1,4,0,30.0,A reformar,2,1,1,562.0
+VA-2309,Centro,105.0,3,2,1,1,4.0,Reformado/Nuevo,0,0,0,1252.0
+VA-2310,Villa del Prado,154.0,5,2,5,0,9.0,Buen estado,0,1,1,843.0
+VA-2311,Huerta del Rey,94.0,3,2,3,1,49.0,Reformado/Nuevo,1,0,0,836.0
+VA-2312,Rondilla,76.0,2,1,1,0,57.0,Reformado/Nuevo,1,0,0,626.0
+VA-2313,Huerta del Rey,83.0,3,1,4,0,18.0,Buen estado,1,0,1,620.0
+VA-2314,Delicias,56.0,2,1,7,1,70.0,Reformado/Nuevo,0,1,1,807.0
+VA-2315,Pajarillos,35.0,1,1,1,0,39.0,Reformado/Nuevo,1,1,1,540.0
+VA-2316,Centro,76.0,3,1,1,1,65.0,A reformar,0,0,1,754.0
+VA-2317,Parquesol,106.0,4,2,5,1,19.0,Buen estado,1,0,0,960.0
+VA-2318,Villa del Prado,73.0,3,1,1,1,,Buen estado,1,1,0,952.0
+VA-2319,Huerta del Rey,131.0,4,2,0,0,30.0,Reformado/Nuevo,1,0,1,1085.0
+VA-2320,Villa del Prado,115.0,4,2,2,1,8.0,Reformado/Nuevo,1,0,1,1223.0
+VA-2321,Pajarillos,121.0,4,2,3,1,62.0,Reformado/Nuevo,0,0,1,964.0
+VA-2322,Delicias,82.0,3,2,3,0,63.0,A reformar,0,0,1,420.0
+VA-2323,Covaresa,62.0,3,1,3,1,9.0,Reformado/Nuevo,0,1,1,911.0
+VA-2324,Parquesol,119.0,4,3,6,1,15.0,Buen estado,1,0,0,1107.0
+VA-2325,Rondilla,104.0,3,1,5,0,44.0,Reformado/Nuevo,1,0,1,570.0
+VA-2326,Pajarillos,105.0,4,2,8,1,35.0,Buen estado,0,1,1,850.0
+VA-2327,Rondilla,62.0,2,1,3,1,63.0,Reformado/Nuevo,0,0,1,630.0
+VA-2328,Centro,82.0,3,2,1,0,76.0,Reformado/Nuevo,0,0,0,1255.0
+VA-2329,Covaresa,95.0,4,2,7,1,7.0,Reformado/Nuevo,0,0,0,1133.0
+VA-2330,Centro,92.0,3,2,0,1,6.0,Reformado/Nuevo,0,1,0,1153.0
+VA-2331,Parquesol,98.0,2,1,5,1,28.0,Reformado/Nuevo,0,0,1,1056.0
+VA-2332,Centro,90.0,3,1,0,0,26.0,Reformado/Nuevo,0,0,1,971.0
+VA-2333,Covaresa,81.0,2,2,5,1,21.0,A reformar,1,1,1,872.0
+VA-2334,Delicias,78.0,3,2,7,1,36.0,Reformado/Nuevo,0,0,1,810.0
+VA-2335,Centro,65.0,1,1,2,1,38.0,Reformado/Nuevo,1,0,0,913.0
+VA-2336,Villa del Prado,114.0,4,2,2,1,13.0,Reformado/Nuevo,2,1,1,1216.0
+VA-2337,Huerta del Rey,75.0,2,1,1,0,47.0,A reformar,0,0,1,521.0
+VA-2338,Villa del Prado,85.0,2,1,3,1,18.0,Reformado/Nuevo,1,0,0,891.0
+VA-2339,Centro,104.0,3,2,1,0,83.0,A reformar,0,0,1,1062.0
+VA-2340,Villa del Prado,87.0,3,2,4,1,15.0,A reformar,1,0,1,811.0
+VA-2341,Delicias,54.0,1,1,2,1,61.0,Buen estado,0,0,1,573.0
+VA-2342,Centro,99.0,4,2,2,1,8.0,Reformado/Nuevo,0,1,1,1231.0
+VA-2343,Centro,97.0,3,2,3,1,77.0,Buen estado,0,0,0,1021.0
+VA-2344,Villa del Prado,111.0,4,2,3,1,4.0,Reformado/Nuevo,1,0,0,1218.0
+VA-2345,Pajarillos,75.0,3,1,1,1,43.0,A reformar,0,0,1,484.0
+VA-2346,Delicias,60.0,2,1,4,1,29.0,Buen estado,0,0,1,568.0
+VA-2347,Delicias,77.0,2,1,6,1,46.0,Reformado/Nuevo,0,0,1,731.0
+VA-2348,Villa del Prado,104.0,4,2,2,1,11.0,Reformado/Nuevo,1,1,1,1168.0
+VA-2349,Covaresa,72.0,3,1,1,0,23.0,Reformado/Nuevo,1,0,1,872.0
+VA-2350,Centro,70.0,2,1,5,1,75.0,Buen estado,0,1,0,1053.0
+VA-2351,Covaresa,98.0,3,2,1,1,8.0,Reformado/Nuevo,1,0,1,1148.0
+VA-2352,Pajarillos,76.0,3,1,0,0,65.0,Reformado/Nuevo,0,0,1,699.0
+VA-2353,Covaresa,74.0,2,1,4,1,9.0,Reformado/Nuevo,1,1,1,951.0
+VA-2354,Rondilla,62.0,2,1,1,0,71.0,Reformado/Nuevo,0,0,1,749.0
+VA-2355,Delicias,79.0,1,1,1,0,65.0,Buen estado,0,0,1,724.0
+VA-2356,Centro,101.0,3,2,8,1,70.0,A reformar,0,0,1,983.0
+VA-2357,Pajarillos,80.0,2,2,2,0,41.0,Buen estado,0,0,1,575.0
+VA-2358,Centro,91.0,3,2,6,1,16.0,Buen estado,1,0,1,1163.0
+VA-2359,Covaresa,101.0,3,2,1,1,6.0,Reformado/Nuevo,1,1,1,1182.0
+VA-2360,Centro,81.0,3,2,5,1,27.0,Reformado/Nuevo,0,0,0,989.0
+VA-2361,Centro,103.0,4,3,3,1,17.0,Reformado/Nuevo,0,0,1,1204.0
+VA-2362,Huerta del Rey,48.0,1,1,0,1,22.0,Buen estado,0,1,1,656.0
+VA-2363,Parquesol,125.0,5,3,4,1,30.0,Buen estado,1,1,1,1024.0
+VA-2364,Huerta del Rey,51.0,2,1,6,1,36.0,A reformar,0,0,1,575.0
+VA-2365,Covaresa,135.0,4,3,1,1,28.0,Buen estado,1,0,1,970.0
+VA-2366,Centro,74.0,3,1,4,1,10.0,Reformado/Nuevo,1,0,0,1070.0
+VA-2367,Centro,49.0,1,1,3,1,20.0,Reformado/Nuevo,1,0,0,901.0
+VA-2368,Covaresa,149.0,5,3,5,1,18.0,Reformado/Nuevo,2,0,1,1321.0
+VA-2369,Villa del Prado,104.0,4,2,4,1,4.0,Reformado/Nuevo,1,1,1,1302.0
+VA-2370,Delicias,65.0,3,1,0,0,45.0,Buen estado,0,0,1,542.0
+VA-2371,Delicias,75.0,3,1,1,1,70.0,Buen estado,2,0,1,760.0
+VA-2372,Rondilla,74.0,3,1,3,1,42.0,Reformado/Nuevo,0,1,1,675.0
+VA-2373,Delicias,68.0,2,1,7,1,66.0,Buen estado,0,1,0,705.0
+VA-2374,Huerta del Rey,68.0,2,1,2,0,48.0,Buen estado,0,0,1,558.0
+VA-2375,Delicias,112.0,4,2,4,1,43.0,Reformado/Nuevo,0,0,1,900.0
+VA-2376,Parquesol,113.0,4,2,0,1,7.0,Reformado/Nuevo,1,0,1,1249.0
+VA-2377,Parquesol,127.0,4,2,4,1,26.0,Buen estado,1,0,1,956.0
+VA-2378,Delicias,63.0,1,1,4,1,42.0,Reformado/Nuevo,0,0,1,623.0
+VA-2379,Huerta del Rey,70.0,3,1,4,0,44.0,Buen estado,2,0,0,463.0
+VA-2380,Rondilla,48.0,2,1,6,1,47.0,Reformado/Nuevo,1,0,1,667.0
+VA-2381,Rondilla,57.0,2,1,1,0,49.0,A reformar,0,1,1,420.0
+VA-2382,Rondilla,106.0,4,2,2,0,62.0,A reformar,0,0,0,529.0
+VA-2383,Pajarillos,63.0,2,1,8,0,45.0,Buen estado,1,0,0,420.0
+VA-2384,Huerta del Rey,107.0,4,3,1,1,31.0,Reformado/Nuevo,1,0,0,1032.0
+VA-2385,Parquesol,93.0,3,1,4,1,16.0,Buen estado,2,0,1,945.0
+VA-2386,Covaresa,95.0,3,1,4,1,15.0,Reformado/Nuevo,1,0,0,991.0
+VA-2387,Villa del Prado,87.0,3,2,4,1,11.0,Reformado/Nuevo,1,1,0,1005.0
+VA-2388,Covaresa,,5,2,1,1,29.0,Buen estado,1,0,0,905.0
+VA-2389,Delicias,89.0,2,2,1,1,44.0,Reformado/Nuevo,1,0,0,715.0
+VA-2390,Delicias,80.0,3,2,4,0,51.0,Reformado/Nuevo,0,0,0,420.0
+VA-2391,Villa del Prado,147.0,5,2,1,1,14.0,Buen estado,1,0,1,1026.0
+VA-2392,Centro,123.0,4,2,4,1,13.0,Buen estado,0,0,1,1096.0
+VA-2393,Huerta del Rey,66.0,3,1,3,1,42.0,Reformado/Nuevo,0,1,0,666.0
+VA-2394,Centro,41.0,1,1,2,1,72.0,Buen estado,1,1,1,946.0
+VA-2395,Rondilla,56.0,2,1,2,0,55.0,A reformar,0,0,1,420.0
+VA-2396,Villa del Prado,,3,1,7,1,11.0,Reformado/Nuevo,0,1,0,1058.0
+VA-2397,Centro,89.0,3,1,3,0,71.0,Buen estado,2,0,1,952.0
+VA-2398,Centro,131.0,5,2,3,1,61.0,A reformar,0,0,1,906.0
+VA-2399,Delicias,66.0,2,1,7,1,49.0,Buen estado,1,0,1,634.0
+VA-2400,Covaresa,97.0,3,1,4,1,6.0,Reformado/Nuevo,1,1,1,1155.0
+VA-2401,Villa del Prado,57.0,2,1,7,1,2.0,Reformado/Nuevo,1,0,0,1045.0
+VA-2402,Centro,93.0,3,2,1,1,77.0,A reformar,0,1,0,875.0
+VA-2403,Villa del Prado,86.0,3,2,5,1,6.0,Buen estado,1,0,1,1056.0
+VA-2404,Parquesol,132.0,5,2,2,1,27.0,Buen estado,1,0,1,985.0
+VA-2405,Delicias,92.0,3,1,5,1,35.0,A reformar,1,0,1,645.0
+VA-2406,Covaresa,115.0,3,1,5,1,10.0,Reformado/Nuevo,1,1,1,1276.0
+VA-2407,Villa del Prado,88.0,3,2,2,1,10.0,Buen estado,1,0,0,915.0
+VA-2408,Parquesol,144.0,5,3,2,1,13.0,Buen estado,2,0,1,1069.0
+VA-2409,Pajarillos,94.0,3,2,4,1,39.0,A reformar,0,1,1,585.0
+VA-2410,Huerta del Rey,65.0,2,1,1,1,39.0,Reformado/Nuevo,1,0,0,734.0
+VA-2411,Delicias,87.0,2,2,5,1,57.0,A reformar,0,0,0,589.0
+VA-2412,Centro,65.0,2,1,1,0,80.0,Reformado/Nuevo,0,0,1,1247.0
+VA-2413,Huerta del Rey,56.0,2,1,6,1,25.0,Reformado/Nuevo,0,1,1,913.0
+VA-2414,Centro,54.0,2,1,2,1,27.0,Buen estado,1,0,1,899.0
+VA-2415,Huerta del Rey,95.0,3,1,3,1,15.0,Buen estado,0,0,1,829.0
+VA-2416,Pajarillos,58.0,2,1,1,1,51.0,Reformado/Nuevo,0,0,0,519.0
+VA-2417,Villa del Prado,119.0,4,2,2,1,2.0,Buen estado,2,0,0,1158.0
+VA-2418,Centro,110.0,3,2,2,0,42.0,Buen estado,0,0,1,880.0
+VA-2419,Centro,127.0,4,3,3,1,21.0,A reformar,1,1,0,1138.0
+VA-2420,Villa del Prado,79.0,2,2,0,0,14.0,A reformar,1,1,1,829.0
+VA-2421,Centro,81.0,3,2,6,1,57.0,Buen estado,1,1,1,1216.0
+VA-2422,Centro,147.0,5,2,0,1,21.0,Reformado/Nuevo,0,0,1,1194.0
+VA-2423,Delicias,77.0,2,1,5,1,44.0,Reformado/Nuevo,0,1,0,784.0
+VA-2424,Huerta del Rey,57.0,1,1,3,1,21.0,Buen estado,1,0,0,654.0
+VA-2425,Parquesol,86.0,4,3,3,1,20.0,Buen estado,1,0,1,918.0
+VA-2426,Pajarillos,55.0,2,1,1,1,65.0,Buen estado,0,0,1,538.0
+VA-2427,Centro,109.0,4,2,4,1,16.0,Buen estado,1,0,1,1224.0
+VA-2428,Pajarillos,89.0,4,2,3,0,68.0,Reformado/Nuevo,0,0,0,544.0
+VA-2429,Parquesol,98.0,4,2,1,1,10.0,Reformado/Nuevo,1,1,1,1120.0
+VA-2430,Rondilla,59.0,2,1,1,1,30.0,Reformado/Nuevo,0,0,1,635.0
+VA-2431,Covaresa,100.0,3,2,0,1,27.0,Buen estado,1,0,0,864.0
+VA-2432,Rondilla,54.0,1,1,0,0,64.0,Reformado/Nuevo,0,0,1,639.0
+VA-2433,Pajarillos,92.0,3,2,0,1,71.0,Buen estado,1,0,1,764.0
+VA-2434,Parquesol,100.0,4,2,1,1,32.0,Reformado/Nuevo,0,0,0,993.0
+VA-2435,Pajarillos,56.0,2,1,4,1,54.0,A reformar,1,0,1,420.0
+VA-2436,Villa del Prado,120.0,4,3,2,1,11.0,Reformado/Nuevo,1,1,1,1215.0
+VA-2437,Villa del Prado,75.0,2,1,2,1,2.0,Reformado/Nuevo,1,0,1,1058.0
+VA-2438,Villa del Prado,98.0,4,3,1,1,6.0,Reformado/Nuevo,1,0,1,1220.0
+VA-2439,Covaresa,124.0,4,3,3,1,18.0,A reformar,1,0,1,874.0
+VA-2440,Centro,99.0,3,2,2,1,26.0,A reformar,0,0,1,849.0
+VA-2441,Covaresa,97.0,3,2,4,1,13.0,Reformado/Nuevo,1,0,1,1120.0
+VA-2442,Covaresa,87.0,2,2,4,1,22.0,Buen estado,1,0,1,850.0
+VA-2443,Delicias,70.0,3,1,3,1,32.0,Reformado/Nuevo,0,1,1,750.0
+VA-2444,Rondilla,68.0,2,1,2,0,46.0,Reformado/Nuevo,1,0,1,546.0
+VA-2445,Huerta del Rey,55.0,2,1,3,0,43.0,Buen estado,0,1,1,420.0
+VA-2446,Parquesol,77.0,2,1,2,1,25.0,Reformado/Nuevo,1,1,1,914.0
+VA-2447,Parquesol,46.0,1,1,6,1,35.0,Buen estado,1,0,1,746.0
+VA-2448,Parquesol,100.0,4,2,5,1,13.0,A reformar,2,1,1,983.0
+VA-2449,Centro,71.0,3,1,3,0,70.0,Reformado/Nuevo,0,0,1,953.0
+VA-2450,Villa del Prado,123.0,4,2,7,1,17.0,Reformado/Nuevo,2,0,1,1288.0
+VA-2451,Parquesol,105.0,3,2,3,1,25.0,Buen estado,0,1,0,886.0
+VA-2452,Pajarillos,84.0,3,2,2,1,67.0,Buen estado,0,0,1,710.0
+VA-2453,Covaresa,79.0,3,1,1,1,10.0,Buen estado,1,1,1,933.0
+VA-2454,Villa del Prado,123.0,4,2,3,1,18.0,A reformar,1,0,1,887.0
+VA-2455,Covaresa,83.0,3,1,6,1,6.0,Reformado/Nuevo,1,0,1,1119.0
+VA-2456,Centro,74.0,3,1,6,1,82.0,Reformado/Nuevo,0,1,1,1430.0
+VA-2457,Huerta del Rey,61.0,2,1,4,1,34.0,Buen estado,0,1,1,642.0
+VA-2458,Covaresa,102.0,4,2,2,0,33.0,Reformado/Nuevo,0,1,0,928.0
+VA-2459,Huerta del Rey,97.0,3,2,4,1,17.0,A reformar,1,1,0,753.0
+VA-2460,Villa del Prado,90.0,2,2,5,1,8.0,Reformado/Nuevo,0,0,1,1097.0
+VA-2461,Pajarillos,60.0,3,1,2,0,66.0,Buen estado,0,0,1,519.0
+VA-2462,Rondilla,62.0,1,1,3,0,45.0,Reformado/Nuevo,0,0,1,420.0
+VA-2463,Covaresa,71.0,1,1,4,1,10.0,Reformado/Nuevo,1,0,0,848.0
+VA-2464,Covaresa,116.0,4,2,6,1,17.0,Buen estado,2,1,1,1176.0
+VA-2465,Covaresa,94.0,3,2,5,1,16.0,,1,0,1,966.0
+VA-2466,Parquesol,84.0,3,1,0,0,32.0,Buen estado,1,0,1,795.0
+VA-2467,Villa del Prado,97.0,3,2,1,1,15.0,Buen estado,1,1,0,905.0
+VA-2468,Centro,103.0,2,2,5,1,70.0,Reformado/Nuevo,2,0,1,1706.0
+VA-2469,Huerta del Rey,84.0,3,2,5,1,17.0,A reformar,2,0,1,910.0
+VA-2470,Covaresa,124.0,4,3,2,1,12.0,Buen estado,2,1,1,1129.0
+VA-2471,Parquesol,106.0,4,2,3,0,18.0,Reformado/Nuevo,1,0,1,907.0
+VA-2472,Pajarillos,76.0,3,1,6,1,35.0,Buen estado,0,0,1,699.0
+VA-2473,Pajarillos,35.0,1,1,6,0,70.0,A reformar,0,1,1,420.0
+VA-2474,Delicias,64.0,2,1,5,1,62.0,Buen estado,0,1,0,694.0
+VA-2475,Covaresa,84.0,2,1,1,1,12.0,Reformado/Nuevo,1,1,0,908.0
+VA-2476,Rondilla,64.0,3,1,4,0,54.0,Buen estado,0,0,1,420.0
+VA-2477,Centro,105.0,4,2,1,0,42.0,Buen estado,1,1,0,1097.0
+VA-2478,Rondilla,113.0,3,2,6,1,51.0,Buen estado,0,0,0,750.0
+VA-2479,Centro,101.0,3,2,1,0,26.0,Buen estado,1,0,1,1146.0
+VA-2480,Rondilla,80.0,3,2,4,1,33.0,A reformar,0,0,1,516.0
+VA-2481,Parquesol,123.0,5,2,4,1,8.0,Reformado/Nuevo,2,0,0,1241.0
+VA-2482,Rondilla,35.0,1,1,5,0,51.0,Reformado/Nuevo,0,0,1,420.0
+VA-2483,Pajarillos,58.0,2,1,3,1,40.0,A reformar,0,1,1,420.0
+VA-2484,Centro,113.0,3,2,0,0,56.0,Reformado/Nuevo,0,0,1,1327.0
+VA-2485,Huerta del Rey,68.0,2,1,4,0,37.0,Reformado/Nuevo,1,0,1,558.0
+VA-2486,Pajarillos,63.0,2,1,2,1,52.0,Buen estado,0,1,0,461.0
+VA-2487,Huerta del Rey,35.0,1,1,2,0,51.0,Reformado/Nuevo,0,0,1,483.0
+VA-2488,Rondilla,79.0,2,1,8,1,49.0,A reformar,1,1,1,592.0
+VA-2489,Covaresa,72.0,2,1,3,1,6.0,Reformado/Nuevo,1,1,1,987.0
+VA-2490,Villa del Prado,104.0,4,2,4,1,11.0,Reformado/Nuevo,1,1,1,1208.0
+VA-2491,Parquesol,90.0,3,2,3,1,30.0,Reformado/Nuevo,1,0,0,878.0
+VA-2492,Parquesol,96.0,3,2,5,1,35.0,Buen estado,0,1,1,956.0
+VA-2493,Delicias,35.0,1,1,5,1,47.0,Buen estado,0,1,1,539.0
+VA-2494,Villa del Prado,68.0,2,1,4,1,7.0,Reformado/Nuevo,0,1,1,977.0
+VA-2495,Huerta del Rey,88.0,3,2,8,0,49.0,A reformar,1,0,1,420.0
+VA-2496,Huerta del Rey,61.0,2,1,3,1,22.0,Buen estado,0,0,1,673.0
+VA-2497,Covaresa,88.0,2,2,4,0,23.0,Buen estado,1,1,0,591.0
+VA-2498,Rondilla,,2,1,5,1,46.0,Reformado/Nuevo,0,0,1,716.0
+VA-2499,Pajarillos,75.0,3,1,2,1,30.0,Buen estado,0,0,1,608.0
+VA-2500,Villa del Prado,73.0,2,1,3,1,8.0,Buen estado,2,0,1,978.0
+VA-2501,Rondilla,77.0,2,1,7,0,40.0,A reformar,1,1,1,420.0
+VA-2502,Delicias,36.0,1,1,0,1,58.0,Buen estado,0,1,1,481.0
+VA-2503,Covaresa,89.0,3,1,2,1,33.0,A reformar,1,1,1,729.0
+VA-2504,Pajarillos,85.0,4,3,3,1,40.0,Buen estado,0,0,1,681.0
+VA-2505,Parquesol,103.0,3,2,0,1,29.0,Buen estado,1,1,0,887.0
+VA-2506,Centro,119.0,4,3,6,0,57.0,Buen estado,0,1,0,745.0
+VA-2507,Rondilla,75.0,3,1,2,1,69.0,Buen estado,0,0,1,689.0
+VA-2508,Huerta del Rey,82.0,3,1,2,0,43.0,Reformado/Nuevo,1,0,1,730.0
+VA-2509,Rondilla,80.0,3,1,5,1,57.0,Buen estado,1,0,1,717.0
+VA-2510,Rondilla,56.0,2,1,2,0,64.0,A reformar,0,0,0,420.0
+VA-2511,Centro,71.0,3,1,4,1,44.0,Reformado/Nuevo,1,0,0,969.0
+VA-2512,Rondilla,78.0,3,2,5,1,69.0,Reformado/Nuevo,0,0,1,907.0
+VA-2513,Huerta del Rey,69.0,3,1,5,1,34.0,Reformado/Nuevo,0,0,0,757.0
+VA-2514,Huerta del Rey,62.0,3,1,5,1,19.0,Buen estado,0,0,1,763.0
+VA-2515,Covaresa,61.0,2,1,1,1,20.0,Buen estado,0,1,1,774.0
+VA-2516,Pajarillos,71.0,3,1,0,1,34.0,Reformado/Nuevo,0,0,1,594.0
+VA-2517,Centro,119.0,4,2,2,1,22.0,Buen estado,2,0,0,1199.0
+VA-2518,Huerta del Rey,37.0,1,1,0,1,15.0,Buen estado,1,0,1,699.0
+VA-2519,Delicias,52.0,2,1,3,1,37.0,Buen estado,0,0,0,450.0
+VA-2520,Delicias,115.0,4,3,2,1,50.0,A reformar,0,0,1,604.0
+VA-2521,Delicias,85.0,3,2,3,0,70.0,Buen estado,0,0,1,536.0
+VA-2522,Centro,112.0,4,2,2,0,20.0,Reformado/Nuevo,0,1,1,1167.0
+VA-2523,Parquesol,107.0,3,2,3,1,23.0,Reformado/Nuevo,1,0,1,1101.0
+VA-2524,Villa del Prado,83.0,4,2,2,1,7.0,Reformado/Nuevo,1,0,1,1064.0
+VA-2525,Rondilla,93.0,2,2,1,1,46.0,Buen estado,1,0,0,641.0
+VA-2526,Parquesol,60.0,3,1,4,1,11.0,Reformado/Nuevo,1,0,1,877.0
+VA-2527,Parquesol,118.0,4,2,4,0,34.0,Reformado/Nuevo,1,1,1,871.0
+VA-2528,Pajarillos,66.0,2,1,5,1,34.0,Buen estado,0,0,1,603.0
+VA-2529,Centro,75.0,2,1,6,1,66.0,Buen estado,0,0,0,881.0
+VA-2530,Pajarillos,85.0,3,2,4,1,62.0,Buen estado,0,0,1,702.0
+VA-2531,Delicias,94.0,3,1,4,0,37.0,Reformado/Nuevo,0,0,0,461.0
+VA-2532,Rondilla,61.0,2,1,0,1,32.0,Buen estado,0,1,0,532.0
+VA-2533,Parquesol,93.0,4,2,1,0,19.0,Buen estado,1,1,1,930.0
+VA-2534,Centro,59.0,3,1,5,1,5.0,Buen estado,0,0,1,1025.0
+VA-2535,Delicias,74.0,3,1,1,1,62.0,A reformar,1,0,1,534.0
+VA-2536,Rondilla,101.0,3,2,2,1,68.0,Buen estado,0,1,1,851.0
+VA-2537,Delicias,53.0,2,1,1,1,66.0,Buen estado,0,0,1,563.0
+VA-2538,Centro,91.0,3,2,1,1,3.0,Reformado/Nuevo,0,0,1,1159.0
+VA-2539,Delicias,80.0,2,2,5,1,65.0,Reformado/Nuevo,1,1,0,919.0
+VA-2540,Delicias,,2,2,2,1,63.0,A reformar,0,1,0,571.0
+VA-2541,Delicias,64.0,3,1,3,1,50.0,Buen estado,0,1,1,547.0
+VA-2542,Delicias,110.0,4,2,1,1,38.0,Buen estado,0,0,1,750.0
+VA-2543,Rondilla,49.0,1,1,4,0,65.0,A reformar,0,0,1,420.0
+VA-2544,Covaresa,126.0,5,2,4,0,27.0,A reformar,1,1,0,576.0
+VA-2545,Centro,53.0,1,1,2,1,84.0,Buen estado,0,0,1,919.0
+VA-2546,Huerta del Rey,106.0,3,2,5,1,23.0,Reformado/Nuevo,1,1,1,1223.0
+VA-2547,Centro,105.0,3,1,1,1,79.0,Buen estado,2,0,1,1303.0
+VA-2548,Villa del Prado,123.0,5,2,4,1,20.0,A reformar,0,0,1,851.0
+VA-2549,Villa del Prado,134.0,4,2,4,0,1.0,Reformado/Nuevo,1,0,1,1138.0
+VA-2550,Centro,112.0,3,2,7,1,17.0,A reformar,0,0,1,986.0
+VA-2551,Villa del Prado,114.0,4,2,1,1,12.0,Reformado/Nuevo,2,1,1,1220.0
+VA-2552,Centro,91.0,3,1,1,1,82.0,Buen estado,0,1,1,1076.0
+VA-2553,Rondilla,75.0,2,1,2,1,31.0,Buen estado,0,0,0,527.0
+VA-2554,Pajarillos,101.0,3,2,1,1,39.0,Reformado/Nuevo,0,1,1,841.0
+VA-2555,Centro,107.0,4,3,1,0,75.0,A reformar,0,0,1,963.0
+VA-2556,Pajarillos,61.0,2,1,2,0,55.0,Buen estado,0,0,0,420.0
+VA-2557,Huerta del Rey,78.0,3,2,2,1,22.0,Reformado/Nuevo,2,0,0,891.0
+VA-2558,Parquesol,64.0,2,1,6,0,29.0,Buen estado,2,1,1,508.0
+VA-2559,Centro,114.0,4,2,1,1,84.0,A reformar,0,0,1,1033.0
+VA-2560,Huerta del Rey,69.0,2,1,8,1,18.0,Reformado/Nuevo,1,0,0,838.0
+VA-2561,Rondilla,37.0,1,1,5,1,53.0,A reformar,0,0,1,420.0
+VA-2562,Delicias,55.0,2,1,6,0,50.0,Reformado/Nuevo,0,0,0,420.0
+VA-2563,Centro,82.0,3,2,6,1,59.0,Reformado/Nuevo,1,1,1,1489.0
+VA-2564,Centro,78.0,3,1,5,1,71.0,Reformado/Nuevo,1,0,0,1404.0
+VA-2565,Villa del Prado,94.0,3,2,5,1,15.0,Reformado/Nuevo,1,1,1,1194.0
+VA-2566,Parquesol,98.0,3,1,3,1,26.0,Buen estado,1,1,1,889.0
+VA-2567,Parquesol,99.0,3,1,3,1,15.0,A reformar,1,1,0,790.0
+VA-2568,Parquesol,120.0,4,3,7,1,6.0,Reformado/Nuevo,1,1,0,1414.0
+VA-2569,Rondilla,74.0,3,1,2,0,61.0,Reformado/Nuevo,0,1,1,648.0
+VA-2570,Pajarillos,64.0,3,1,0,0,70.0,Reformado/Nuevo,0,1,1,755.0
+VA-2571,Villa del Prado,149.0,5,2,5,1,6.0,Reformado/Nuevo,1,1,1,1404.0
+VA-2572,Pajarillos,69.0,2,1,3,0,42.0,A reformar,0,0,1,420.0
+VA-2573,Villa del Prado,35.0,1,1,5,1,4.0,Reformado/Nuevo,1,0,1,951.0
+VA-2574,Huerta del Rey,75.0,3,1,0,0,36.0,Reformado/Nuevo,0,0,1,749.0
+VA-2575,Parquesol,83.0,2,2,4,1,9.0,Reformado/Nuevo,1,1,1,1079.0
+VA-2576,Delicias,75.0,3,1,2,1,44.0,Buen estado,0,0,0,529.0
+VA-2577,Pajarillos,97.0,3,1,6,1,59.0,Buen estado,0,0,1,723.0
+VA-2578,Covaresa,85.0,3,1,1,1,21.0,Buen estado,1,0,1,846.0
+VA-2579,Villa del Prado,111.0,4,3,5,1,8.0,Buen estado,2,0,0,1152.0
+VA-2580,Delicias,70.0,3,1,1,0,46.0,Buen estado,0,0,0,451.0
+VA-2581,Centro,100.0,3,2,0,0,72.0,Reformado/Nuevo,1,0,1,1550.0
+VA-2582,Rondilla,83.0,3,2,1,1,67.0,Reformado/Nuevo,1,0,1,835.0
+VA-2583,Huerta del Rey,69.0,2,1,2,1,18.0,Buen estado,0,0,0,639.0
+VA-2584,Huerta del Rey,103.0,3,1,4,1,41.0,Reformado/Nuevo,1,0,1,999.0
+VA-2585,Covaresa,77.0,3,1,1,0,33.0,Buen estado,1,0,0,684.0
+VA-2586,Covaresa,73.0,3,1,3,1,12.0,A reformar,1,1,1,740.0
+VA-2587,Centro,100.0,4,3,1,0,26.0,Buen estado,0,1,0,1020.0
+VA-2588,Delicias,65.0,3,1,5,1,69.0,Buen estado,1,1,0,769.0
+VA-2589,Parquesol,132.0,4,2,0,0,27.0,Buen estado,1,1,1,984.0
+VA-2590,Delicias,65.0,2,1,2,1,32.0,Buen estado,2,1,1,682.0
+VA-2591,Rondilla,86.0,3,2,4,1,57.0,Buen estado,0,0,1,660.0
+VA-2592,Rondilla,98.0,3,2,6,1,46.0,Buen estado,0,1,1,842.0
+VA-2593,Covaresa,56.0,2,1,6,1,19.0,Buen estado,0,0,1,830.0
+VA-2594,Huerta del Rey,89.0,3,2,6,1,17.0,Reformado/Nuevo,1,1,1,1113.0
+VA-2595,Centro,84.0,3,1,0,1,61.0,Buen estado,0,0,1,889.0
+VA-2596,Delicias,82.0,3,1,5,0,41.0,Reformado/Nuevo,0,1,1,464.0
+VA-2597,Parquesol,118.0,4,2,5,1,16.0,A reformar,2,0,1,997.0
+VA-2598,Huerta del Rey,103.0,4,2,6,0,47.0,Reformado/Nuevo,0,0,1,609.0
+VA-2599,Parquesol,86.0,2,2,2,1,27.0,Reformado/Nuevo,1,1,1,963.0
+VA-2600,Centro,128.0,4,2,6,1,63.0,Buen estado,1,0,0,1204.0
+VA-2601,Covaresa,90.0,3,2,2,1,33.0,Buen estado,0,1,0,789.0
+VA-2602,Centro,86.0,3,1,4,1,24.0,Buen estado,1,0,0,992.0
+VA-2603,Delicias,82.0,3,2,3,1,44.0,A reformar,0,0,0,430.0
+VA-2604,Parquesol,52.0,2,1,3,1,29.0,Buen estado,1,1,1,725.0
+VA-2605,Centro,91.0,3,2,3,1,71.0,Buen estado,1,1,1,1173.0
+VA-2606,Huerta del Rey,78.0,2,2,2,1,35.0,Buen estado,2,1,1,848.0
+VA-2607,Centro,83.0,3,2,5,1,15.0,Reformado/Nuevo,0,0,1,1103.0
+VA-2608,Parquesol,115.0,4,3,4,1,28.0,A reformar,1,0,1,843.0
+VA-2609,Delicias,78.0,2,1,4,0,39.0,Buen estado,0,0,1,420.0
+VA-2610,Centro,87.0,3,2,1,1,5.0,Buen estado,1,0,1,1172.0
+VA-2611,Rondilla,90.0,3,2,7,0,37.0,Buen estado,0,1,1,420.0
+VA-2612,Centro,90.0,4,2,4,1,23.0,Buen estado,0,1,1,949.0
+VA-2613,Parquesol,101.0,3,2,1,0,8.0,Reformado/Nuevo,0,0,0,1064.0
+VA-2614,Delicias,69.0,2,1,5,0,46.0,Reformado/Nuevo,1,0,1,420.0
+VA-2615,Parquesol,92.0,3,1,1,1,19.0,Buen estado,1,1,0,878.0
+VA-2616,Centro,92.0,4,2,0,0,71.0,Reformado/Nuevo,1,0,1,1408.0
+VA-2617,Villa del Prado,79.0,3,1,3,1,16.0,Buen estado,1,1,1,927.0
+VA-2618,Parquesol,64.0,2,1,3,0,25.0,Reformado/Nuevo,1,1,1,676.0
+VA-2619,Rondilla,99.0,3,1,1,0,52.0,Reformado/Nuevo,0,0,1,780.0
+VA-2620,Parquesol,86.0,3,2,2,0,26.0,,0,0,0,741.0
+VA-2621,Delicias,81.0,2,1,7,1,46.0,A reformar,1,0,1,653.0
+VA-2622,Rondilla,86.0,3,2,2,0,34.0,Buen estado,0,1,1,638.0
+VA-2623,Huerta del Rey,114.0,3,2,1,0,40.0,A reformar,1,0,1,741.0
+VA-2624,Pajarillos,75.0,2,1,8,0,51.0,Buen estado,0,0,0,420.0
+VA-2625,Villa del Prado,51.0,2,1,2,1,13.0,A reformar,1,0,0,583.0
+VA-2626,Pajarillos,87.0,3,2,4,1,43.0,,0,0,0,616.0
+VA-2627,Centro,77.0,2,1,1,0,82.0,A reformar,0,0,1,868.0
+VA-2628,Delicias,66.0,2,1,3,0,48.0,Reformado/Nuevo,0,1,1,461.0
+VA-2629,Huerta del Rey,87.0,3,1,2,1,43.0,A reformar,0,0,1,559.0
+VA-2630,Villa del Prado,101.0,3,1,7,1,16.0,Buen estado,1,1,1,1153.0
+VA-2631,Covaresa,88.0,3,2,3,1,19.0,Buen estado,0,1,1,871.0
+VA-2632,Delicias,74.0,3,1,3,1,67.0,A reformar,0,1,1,648.0
+VA-2633,Centro,71.0,2,1,7,1,19.0,Buen estado,1,0,1,1104.0
+VA-2634,Centro,70.0,3,1,8,0,31.0,Buen estado,1,1,1,672.0
+VA-2635,Delicias,80.0,3,1,1,1,32.0,Reformado/Nuevo,0,0,1,757.0
+VA-2636,Delicias,88.0,3,2,5,0,66.0,Reformado/Nuevo,0,1,1,589.0
+VA-2637,Pajarillos,78.0,3,2,2,1,42.0,Reformado/Nuevo,0,0,1,703.0
+VA-2638,Delicias,65.0,3,1,3,0,36.0,Reformado/Nuevo,1,0,1,460.0
+VA-2639,Pajarillos,82.0,3,1,2,0,39.0,Reformado/Nuevo,1,1,1,677.0
+VA-2640,Delicias,87.0,3,2,2,0,46.0,A reformar,0,0,1,441.0
+VA-2641,Parquesol,78.0,3,2,1,1,12.0,Buen estado,2,0,1,940.0
+VA-2642,Centro,121.0,4,2,3,0,65.0,A reformar,1,0,1,857.0
+VA-2643,Delicias,69.0,2,1,3,0,53.0,Buen estado,1,0,0,420.0
+VA-2644,Delicias,89.0,3,2,1,1,47.0,Buen estado,0,0,1,636.0
+VA-2645,Centro,66.0,2,1,3,1,34.0,Reformado/Nuevo,1,0,1,966.0
+VA-2646,Villa del Prado,87.0,3,1,8,1,15.0,Buen estado,1,1,1,1064.0
+VA-2647,Pajarillos,99.0,3,1,4,1,43.0,A reformar,0,0,0,495.0
+VA-2648,Huerta del Rey,81.0,2,2,3,1,43.0,Reformado/Nuevo,2,0,1,915.0
+VA-2649,Huerta del Rey,83.0,3,1,6,0,21.0,Buen estado,0,0,0,420.0
+VA-2650,Huerta del Rey,53.0,1,1,3,1,20.0,Reformado/Nuevo,1,0,0,749.0
+VA-2651,Parquesol,75.0,3,1,1,1,15.0,Buen estado,1,1,1,858.0
+VA-2652,Villa del Prado,123.0,4,3,3,1,16.0,Buen estado,2,1,1,1120.0
+VA-2653,Villa del Prado,88.0,3,1,1,1,6.0,Reformado/Nuevo,1,0,1,1059.0
+VA-2654,Centro,77.0,3,1,5,1,7.0,Reformado/Nuevo,0,0,1,1142.0
+VA-2655,Delicias,75.0,3,1,7,1,56.0,Reformado/Nuevo,0,0,1,788.0
+VA-2656,Villa del Prado,35.0,1,1,2,1,6.0,Reformado/Nuevo,0,0,0,760.0
+VA-2657,Rondilla,65.0,3,1,3,1,52.0,Reformado/Nuevo,0,0,1,605.0
+VA-2658,Rondilla,36.0,1,1,3,0,51.0,Reformado/Nuevo,0,1,1,420.0
+VA-2659,Parquesol,100.0,3,1,2,1,24.0,Reformado/Nuevo,1,0,1,1031.0
+VA-2660,Delicias,77.0,2,1,5,1,38.0,Buen estado,0,0,1,677.0
+VA-2661,Huerta del Rey,69.0,2,1,4,0,47.0,Buen estado,0,0,1,420.0
+VA-2662,Rondilla,95.0,3,1,0,1,42.0,Buen estado,0,0,0,565.0
+VA-2663,Parquesol,94.0,4,2,5,0,26.0,Buen estado,0,0,1,575.0
+VA-2664,Delicias,61.0,3,1,1,1,29.0,Buen estado,0,1,1,579.0
+VA-2665,Covaresa,115.0,4,2,8,1,16.0,Buen estado,1,1,1,1123.0
+VA-2666,Parquesol,149.0,5,3,2,1,15.0,Reformado/Nuevo,0,0,0,1124.0
+VA-2667,Centro,36.0,1,1,4,1,4.0,Buen estado,1,0,0,900.0
+VA-2668,Delicias,80.0,3,2,0,1,38.0,A reformar,0,0,1,553.0
+VA-2669,Delicias,66.0,3,1,2,0,58.0,Reformado/Nuevo,0,0,1,614.0
+VA-2670,Parquesol,105.0,3,2,5,1,29.0,Reformado/Nuevo,1,1,1,1259.0
+VA-2671,Delicias,102.0,3,2,3,0,53.0,A reformar,0,0,0,420.0
+VA-2672,Villa del Prado,121.0,5,2,6,1,15.0,A reformar,2,0,1,999.0
+VA-2673,Delicias,75.0,2,1,3,1,57.0,Reformado/Nuevo,0,0,1,704.0
+VA-2674,Parquesol,84.0,2,2,6,1,15.0,Reformado/Nuevo,1,0,1,1078.0
+VA-2675,Rondilla,99.0,3,2,8,0,64.0,A reformar,0,1,1,420.0
+VA-2676,Parquesol,99.0,3,2,3,1,13.0,,1,1,1,932.0
+VA-2677,Villa del Prado,116.0,4,3,3,1,12.0,A reformar,2,0,1,981.0
+VA-2678,Centro,71.0,3,1,5,0,77.0,Reformado/Nuevo,2,0,1,1204.0
+VA-2679,Centro,79.0,2,2,1,1,37.0,Buen estado,0,0,1,868.0
+VA-2680,Huerta del Rey,67.0,3,1,6,0,35.0,Reformado/Nuevo,0,0,1,440.0
+VA-2681,Parquesol,81.0,3,2,3,0,25.0,Reformado/Nuevo,1,0,1,747.0
+VA-2682,Rondilla,72.0,2,1,4,1,68.0,A reformar,0,0,0,456.0
+VA-2683,Centro,82.0,3,2,0,1,11.0,Reformado/Nuevo,0,0,1,1047.0
+VA-2684,Villa del Prado,161.0,5,3,5,1,17.0,Reformado/Nuevo,2,1,1,1396.0
+VA-2685,Villa del Prado,102.0,4,2,2,0,17.0,Buen estado,2,0,0,928.0
+VA-2686,Centro,49.0,2,1,5,1,67.0,Reformado/Nuevo,2,0,0,1351.0
+VA-2687,Centro,82.0,3,2,3,1,14.0,Reformado/Nuevo,0,0,1,1023.0
+VA-2688,Villa del Prado,114.0,4,2,2,1,2.0,Reformado/Nuevo,2,0,1,1344.0
+VA-2689,Huerta del Rey,87.0,3,2,7,1,46.0,Buen estado,1,1,0,900.0
+VA-2690,Villa del Prado,116.0,4,3,5,1,9.0,Reformado/Nuevo,1,1,1,1377.0
+VA-2691,Covaresa,76.0,3,1,8,1,22.0,A reformar,1,1,0,777.0
+VA-2692,Covaresa,84.0,2,1,2,1,7.0,Reformado/Nuevo,1,1,0,992.0
+VA-2693,Centro,97.0,3,2,4,1,5.0,Reformado/Nuevo,2,0,1,1486.0
+VA-2694,Huerta del Rey,63.0,3,1,4,1,45.0,Buen estado,0,0,1,658.0
+VA-2695,Pajarillos,104.0,3,1,4,0,48.0,A reformar,0,0,1,420.0
+VA-2696,Huerta del Rey,67.0,3,1,0,1,23.0,Buen estado,1,1,0,729.0
+VA-2697,Delicias,35.0,2,1,2,1,69.0,A reformar,1,0,0,420.0
+VA-2698,Parquesol,136.0,5,2,6,1,15.0,A reformar,2,1,1,1071.0
+VA-2699,Delicias,74.0,2,1,3,1,35.0,Buen estado,0,0,1,593.0
+VA-2700,Delicias,35.0,1,1,7,1,53.0,Buen estado,0,1,1,553.0
+VA-2701,Huerta del Rey,96.0,4,2,1,1,50.0,Buen estado,1,0,0,681.0
+VA-2702,Pajarillos,59.0,3,1,8,0,28.0,Reformado/Nuevo,0,1,0,420.0
+VA-2703,Centro,96.0,3,2,4,1,62.0,Reformado/Nuevo,2,0,1,1509.0
+VA-2704,Centro,96.0,3,1,5,1,26.0,Buen estado,1,0,1,1126.0
+VA-2705,Delicias,49.0,2,1,2,0,49.0,Buen estado,0,0,1,420.0
+VA-2706,Rondilla,53.0,2,1,6,1,72.0,Buen estado,0,1,0,700.0
+VA-2707,Centro,46.0,1,1,3,1,4.0,Reformado/Nuevo,0,1,1,1045.0
+VA-2708,Parquesol,105.0,4,3,4,1,17.0,Buen estado,1,0,0,924.0
+VA-2709,Centro,92.0,4,2,1,1,64.0,Reformado/Nuevo,1,0,1,1437.0
+VA-2710,Parquesol,64.0,1,1,4,1,7.0,Reformado/Nuevo,2,1,1,1033.0
+VA-2711,Delicias,55.0,2,1,6,1,28.0,Buen estado,1,1,1,763.0
+VA-2712,Huerta del Rey,94.0,4,3,1,1,32.0,A reformar,0,1,0,723.0
+VA-2713,Villa del Prado,98.0,3,2,4,1,17.0,Buen estado,0,1,1,968.0
+VA-2714,Villa del Prado,96.0,4,2,0,1,12.0,A reformar,1,1,1,837.0
+VA-2715,Centro,73.0,2,1,6,0,85.0,Buen estado,1,1,1,925.0
+VA-2716,Parquesol,64.0,2,1,8,1,9.0,Buen estado,1,0,0,815.0
+VA-2717,Delicias,50.0,2,1,2,0,35.0,,1,0,1,461.0
+VA-2718,Pajarillos,68.0,2,1,1,1,41.0,Buen estado,0,0,1,529.0
+VA-2719,Rondilla,60.0,2,1,4,0,63.0,Buen estado,0,0,1,420.0
+VA-2720,Centro,124.0,4,2,0,1,82.0,Buen estado,0,1,0,1173.0
+VA-2721,Rondilla,91.0,3,1,3,0,67.0,A reformar,0,0,0,420.0
+VA-2722,Delicias,59.0,2,1,2,1,42.0,Buen estado,0,0,1,530.0
+VA-2723,Delicias,94.0,3,2,3,1,33.0,Buen estado,1,0,0,692.0
+VA-2724,Huerta del Rey,88.0,3,1,0,0,47.0,Buen estado,0,0,1,677.0
+VA-2725,Villa del Prado,106.0,4,3,0,1,13.0,Buen estado,1,1,1,1051.0
+VA-2726,Parquesol,114.0,4,2,0,1,9.0,Reformado/Nuevo,1,0,0,1109.0
+VA-2727,Centro,107.0,4,3,4,1,14.0,Reformado/Nuevo,0,0,1,1218.0
+VA-2728,Parquesol,119.0,3,1,3,1,18.0,Reformado/Nuevo,1,1,0,1075.0
+VA-2729,Parquesol,95.0,2,2,1,0,35.0,Reformado/Nuevo,1,0,1,1040.0
+VA-2730,Huerta del Rey,77.0,2,1,4,1,17.0,Buen estado,1,0,1,795.0
+VA-2731,Delicias,60.0,2,1,6,1,44.0,A reformar,0,1,1,604.0
+VA-2732,Huerta del Rey,55.0,1,1,2,1,33.0,Buen estado,0,1,1,657.0
+VA-2733,Centro,123.0,4,3,5,1,15.0,Reformado/Nuevo,1,0,1,1471.0
+VA-2734,Pajarillos,76.0,3,1,4,1,66.0,,2,0,1,691.0
+VA-2735,Pajarillos,58.0,2,1,0,1,69.0,A reformar,0,0,1,481.0
+VA-2736,Delicias,46.0,2,1,2,0,63.0,Buen estado,0,0,0,420.0
+VA-2737,Pajarillos,49.0,2,1,3,0,65.0,A reformar,0,1,1,420.0
+VA-2738,Covaresa,104.0,3,1,4,1,21.0,Reformado/Nuevo,0,1,0,1028.0
+VA-2739,Pajarillos,61.0,2,1,2,1,64.0,Reformado/Nuevo,0,0,1,664.0
+VA-2740,Centro,134.0,5,2,8,1,64.0,A reformar,1,0,1,1171.0
+VA-2741,Villa del Prado,135.0,4,2,4,1,10.0,Reformado/Nuevo,1,0,1,1209.0
+VA-2742,Parquesol,102.0,2,2,2,1,13.0,Buen estado,1,0,1,944.0
+VA-2743,Parquesol,87.0,3,1,1,1,34.0,Buen estado,1,0,0,710.0
+VA-2744,Centro,36.0,2,1,1,0,64.0,Reformado/Nuevo,1,1,0,1124.0
+VA-2745,Covaresa,102.0,4,3,3,1,6.0,Reformado/Nuevo,0,1,1,1215.0
+VA-2746,Delicias,108.0,4,3,3,1,33.0,Buen estado,0,1,1,871.0
+VA-2747,Covaresa,92.0,2,1,5,1,11.0,Buen estado,1,0,1,964.0
+VA-2748,Centro,39.0,1,1,4,1,20.0,Buen estado,0,0,0,672.0
+VA-2749,Rondilla,,2,1,1,1,61.0,Reformado/Nuevo,0,1,0,639.0
+VA-2750,Covaresa,74.0,2,1,3,1,17.0,Buen estado,1,0,1,825.0
+VA-2751,Villa del Prado,115.0,4,3,0,1,7.0,Buen estado,0,0,1,1100.0
+VA-2752,Delicias,87.0,3,1,2,1,42.0,Reformado/Nuevo,0,0,1,670.0
+VA-2753,Parquesol,98.0,5,2,5,1,28.0,Reformado/Nuevo,1,1,0,1145.0
+VA-2754,Villa del Prado,103.0,2,2,2,1,2.0,Reformado/Nuevo,2,1,0,1288.0
+VA-2755,Pajarillos,102.0,4,2,5,1,29.0,Buen estado,0,0,0,716.0
+VA-2756,Parquesol,126.0,4,3,8,0,29.0,Buen estado,2,0,1,632.0
+VA-2757,Huerta del Rey,98.0,3,2,4,1,33.0,Reformado/Nuevo,0,0,1,934.0
+VA-2758,Rondilla,77.0,2,1,1,0,34.0,Buen estado,1,0,1,648.0
+VA-2759,Delicias,57.0,2,1,2,1,38.0,Reformado/Nuevo,0,1,1,636.0
+VA-2760,Centro,107.0,4,3,0,0,39.0,Reformado/Nuevo,0,1,1,1146.0
+VA-2761,Centro,103.0,4,2,4,1,24.0,Buen estado,1,0,0,1119.0
+VA-2762,Centro,78.0,3,1,5,1,10.0,Reformado/Nuevo,1,1,1,1311.0
+VA-2763,Covaresa,106.0,3,2,4,1,10.0,Reformado/Nuevo,2,0,1,1175.0
+VA-2764,Huerta del Rey,94.0,4,2,5,1,23.0,Reformado/Nuevo,1,0,0,1012.0
+VA-2765,Centro,101.0,4,2,5,1,19.0,Buen estado,0,0,0,1050.0
+VA-2766,Pajarillos,74.0,2,1,5,0,32.0,Buen estado,0,0,1,420.0
+VA-2767,Huerta del Rey,77.0,2,1,2,1,34.0,Buen estado,1,0,0,729.0
+VA-2768,Parquesol,117.0,4,3,6,1,32.0,Buen estado,1,0,0,1035.0
+VA-2769,Huerta del Rey,98.0,3,2,4,1,48.0,Reformado/Nuevo,1,0,1,961.0
+VA-2770,Delicias,52.0,1,1,2,1,35.0,Reformado/Nuevo,0,0,1,602.0
+VA-2771,Centro,85.0,2,1,8,0,66.0,A reformar,2,1,0,676.0
+VA-2772,Parquesol,95.0,3,2,7,1,34.0,Buen estado,1,0,0,900.0
+VA-2773,Rondilla,71.0,3,1,3,0,68.0,Buen estado,0,1,1,447.0
+VA-2774,Huerta del Rey,49.0,2,1,5,1,21.0,Buen estado,0,0,1,710.0
+VA-2775,Covaresa,111.0,4,2,2,1,8.0,Reformado/Nuevo,1,1,0,1171.0
+VA-2776,Huerta del Rey,85.0,3,1,2,1,18.0,Buen estado,1,0,0,788.0
+VA-2777,Centro,97.0,3,1,1,1,82.0,Buen estado,2,0,1,1318.0
+VA-2778,Centro,102.0,4,2,3,1,68.0,Reformado/Nuevo,0,0,1,1360.0
+VA-2779,Huerta del Rey,79.0,3,1,3,1,23.0,A reformar,1,0,0,604.0
+VA-2780,Parquesol,55.0,2,1,1,1,33.0,A reformar,1,1,1,582.0
+VA-2781,Centro,77.0,1,1,4,0,82.0,Reformado/Nuevo,2,1,1,1328.0
+VA-2782,Rondilla,92.0,3,1,1,0,42.0,A reformar,0,0,1,459.0
+VA-2783,Pajarillos,78.0,2,1,0,0,56.0,Buen estado,0,0,1,597.0
+VA-2784,Rondilla,62.0,2,1,2,0,40.0,Buen estado,0,0,1,444.0
+VA-2785,Rondilla,57.0,1,1,2,1,68.0,Reformado/Nuevo,0,1,1,698.0
+VA-2786,Parquesol,102.0,3,2,2,1,24.0,Buen estado,1,1,1,1000.0
+VA-2787,Pajarillos,64.0,2,1,2,0,31.0,Reformado/Nuevo,0,0,0,527.0
+VA-2788,Parquesol,103.0,3,2,2,1,32.0,Buen estado,1,0,1,905.0
+VA-2789,Pajarillos,41.0,2,1,1,0,70.0,Reformado/Nuevo,0,0,1,578.0
+VA-2790,Pajarillos,93.0,3,1,2,0,31.0,Buen estado,0,0,1,620.0
+VA-2791,Delicias,89.0,2,2,6,1,51.0,Buen estado,0,1,1,786.0
+VA-2792,Pajarillos,49.0,2,1,1,1,41.0,A reformar,1,0,1,420.0
+VA-2793,Covaresa,103.0,4,2,4,1,16.0,Reformado/Nuevo,1,1,0,1108.0
+VA-2794,Parquesol,119.0,4,3,1,1,10.0,Buen estado,1,0,1,1006.0
+VA-2795,Huerta del Rey,67.0,2,1,2,0,36.0,Buen estado,1,1,1,675.0
+VA-2796,Covaresa,75.0,3,1,2,1,34.0,Buen estado,0,1,0,697.0
+VA-2797,Centro,54.0,2,1,7,1,5.0,Reformado/Nuevo,1,0,1,1215.0
+VA-2798,Covaresa,95.0,2,1,3,1,15.0,Buen estado,0,1,1,856.0
+VA-2799,Pajarillos,64.0,2,1,4,0,66.0,Buen estado,0,0,0,420.0
+VA-2800,Parquesol,74.0,3,1,4,1,17.0,Buen estado,0,0,0,734.0
+VA-2801,Rondilla,58.0,3,1,1,1,36.0,Buen estado,0,1,0,534.0
+VA-2802,Pajarillos,91.0,3,1,7,1,36.0,A reformar,1,0,1,627.0
+VA-2803,Pajarillos,42.0,2,1,2,0,62.0,A reformar,2,0,0,420.0
+VA-2804,Pajarillos,58.0,3,1,0,1,40.0,Buen estado,0,0,0,424.0
+VA-2805,Huerta del Rey,98.0,4,2,2,1,43.0,Reformado/Nuevo,0,0,1,936.0
+VA-2806,Pajarillos,76.0,2,1,2,1,37.0,Buen estado,1,0,1,613.0
+VA-2807,Delicias,75.0,2,1,1,1,42.0,A reformar,1,0,1,460.0
+VA-2808,Centro,52.0,2,1,4,1,43.0,Reformado/Nuevo,1,0,1,974.0
+VA-2809,Huerta del Rey,76.0,4,3,2,1,23.0,A reformar,1,0,1,724.0
+VA-2810,Delicias,59.0,1,1,4,1,44.0,Reformado/Nuevo,0,0,1,648.0
+VA-2811,Parquesol,95.0,3,2,0,1,9.0,Buen estado,0,0,1,941.0
+VA-2812,Delicias,,1,1,8,1,50.0,A reformar,1,1,1,514.0
+VA-2813,Delicias,95.0,3,2,1,0,48.0,Buen estado,1,1,1,667.0
+VA-2814,Centro,66.0,2,1,4,1,82.0,Reformado/Nuevo,0,0,1,1272.0
+VA-2815,Covaresa,90.0,3,1,4,1,19.0,Buen estado,1,1,1,846.0
+VA-2816,Delicias,94.0,2,2,1,1,67.0,Buen estado,0,0,0,730.0
+VA-2817,Huerta del Rey,65.0,2,1,1,0,45.0,A reformar,1,1,1,632.0
+VA-2818,Centro,103.0,4,2,1,0,55.0,A reformar,1,0,1,924.0
+VA-2819,Centro,75.0,2,1,2,1,62.0,Buen estado,1,0,1,1017.0
+VA-2820,Villa del Prado,149.0,5,3,1,1,13.0,A reformar,1,0,0,900.0
+VA-2821,Pajarillos,75.0,2,1,4,1,40.0,Buen estado,0,0,1,587.0
+VA-2822,Parquesol,104.0,4,2,3,1,6.0,Buen estado,1,0,0,1004.0
+VA-2823,Covaresa,54.0,2,1,3,1,11.0,Buen estado,1,1,1,788.0
+VA-2824,Parquesol,107.0,4,3,0,1,29.0,A reformar,0,0,1,835.0
+VA-2825,Villa del Prado,75.0,3,1,6,1,17.0,Reformado/Nuevo,1,1,1,1106.0
+VA-2826,Rondilla,86.0,3,1,1,1,49.0,Buen estado,0,0,1,552.0
+VA-2827,Delicias,60.0,2,1,2,1,46.0,Buen estado,0,0,1,550.0
+VA-2828,Centro,103.0,4,2,0,0,84.0,Buen estado,0,1,0,1093.0
+VA-2829,Huerta del Rey,80.0,2,1,1,1,26.0,Buen estado,1,0,1,812.0
+VA-2830,Centro,109.0,3,1,4,1,18.0,Buen estado,1,1,1,1157.0
+VA-2831,Huerta del Rey,80.0,3,2,4,1,38.0,Buen estado,1,0,0,701.0
+VA-2832,Delicias,60.0,2,1,4,0,46.0,Buen estado,0,1,1,420.0
+VA-2833,Centro,102.0,3,2,3,1,,Reformado/Nuevo,0,1,1,1520.0
+VA-2834,Parquesol,44.0,1,1,7,1,22.0,Reformado/Nuevo,0,0,1,830.0
+VA-2835,Villa del Prado,107.0,3,2,3,1,13.0,Buen estado,1,0,1,1028.0
+VA-2836,Pajarillos,70.0,2,1,3,1,30.0,Reformado/Nuevo,1,0,1,719.0
+VA-2837,Pajarillos,105.0,4,2,2,0,46.0,Reformado/Nuevo,0,1,1,797.0
+VA-2838,Centro,82.0,2,2,1,1,32.0,Buen estado,0,0,1,888.0
+VA-2839,Delicias,104.0,3,1,3,1,42.0,Reformado/Nuevo,0,0,0,809.0
+VA-2840,Villa del Prado,130.0,4,2,2,1,3.0,Reformado/Nuevo,1,0,0,1244.0
+VA-2841,Villa del Prado,67.0,2,1,3,0,9.0,Buen estado,0,0,1,585.0
+VA-2842,Delicias,69.0,3,1,1,1,34.0,Buen estado,0,0,1,610.0
+VA-2843,Pajarillos,89.0,3,2,5,1,70.0,Buen estado,0,0,1,847.0
+VA-2844,Pajarillos,65.0,2,1,8,1,49.0,Buen estado,0,0,1,557.0
+VA-2845,Covaresa,80.0,2,2,2,1,14.0,A reformar,1,1,0,771.0
+VA-2846,Villa del Prado,82.0,2,2,5,1,16.0,Reformado/Nuevo,1,1,1,1172.0
+VA-2847,Delicias,57.0,2,1,6,1,50.0,Buen estado,1,1,0,619.0
+VA-2848,Parquesol,82.0,4,2,8,1,14.0,Buen estado,0,1,1,1025.0
+VA-2849,Covaresa,100.0,2,2,2,1,29.0,Buen estado,0,1,1,913.0
+VA-2850,Villa del Prado,59.0,2,1,5,1,17.0,A reformar,1,0,1,715.0
+VA-2851,Delicias,59.0,2,1,1,0,58.0,Buen estado,0,0,0,476.0
+VA-2852,Parquesol,64.0,2,1,4,1,5.0,Reformado/Nuevo,0,0,0,857.0
+VA-2853,Parquesol,88.0,3,1,4,1,22.0,Buen estado,1,0,1,813.0
+VA-2854,Pajarillos,53.0,1,1,4,1,62.0,A reformar,0,0,1,420.0
+VA-2855,Centro,76.0,3,1,1,1,11.0,Buen estado,1,0,0,1000.0
+VA-2856,Huerta del Rey,78.0,2,1,5,1,16.0,Buen estado,1,0,1,936.0
+VA-2857,Parquesol,144.0,5,2,3,1,27.0,Buen estado,1,0,1,969.0
+VA-2858,Centro,85.0,3,1,1,0,69.0,Reformado/Nuevo,2,1,1,1527.0
+VA-2859,Centro,35.0,1,1,3,0,80.0,Buen estado,1,0,1,754.0
+VA-2860,Centro,55.0,2,1,6,1,32.0,Reformado/Nuevo,0,0,1,909.0
+VA-2861,Rondilla,54.0,1,1,7,0,51.0,Reformado/Nuevo,0,1,1,420.0
+VA-2862,Parquesol,79.0,3,2,4,1,16.0,Buen estado,1,1,1,878.0
+VA-2863,Pajarillos,80.0,2,2,0,1,70.0,A reformar,0,0,1,623.0
+VA-2864,Covaresa,73.0,2,1,1,1,24.0,Buen estado,0,0,1,778.0
+VA-2865,Huerta del Rey,59.0,2,1,0,1,26.0,Buen estado,0,0,1,721.0
+VA-2866,Covaresa,83.0,2,2,1,1,8.0,Reformado/Nuevo,1,1,0,982.0
+VA-2867,Huerta del Rey,87.0,3,1,2,0,46.0,Buen estado,0,1,0,589.0
+VA-2868,Delicias,35.0,1,1,2,1,44.0,Buen estado,0,1,1,420.0
+VA-2869,Parquesol,109.0,3,2,1,1,24.0,Buen estado,1,0,1,975.0
+VA-2870,Villa del Prado,125.0,5,2,6,1,10.0,Reformado/Nuevo,2,0,1,1320.0
+VA-2871,Rondilla,83.0,3,1,4,1,37.0,Buen estado,0,0,1,659.0
+VA-2872,Pajarillos,84.0,3,1,5,0,54.0,Buen estado,0,0,0,420.0
+VA-2873,Rondilla,93.0,4,3,2,0,31.0,Buen estado,0,0,1,681.0
+VA-2874,Villa del Prado,85.0,3,2,2,1,9.0,Reformado/Nuevo,2,1,1,1101.0
+VA-2875,Delicias,86.0,4,2,2,1,52.0,Buen estado,0,1,1,690.0
+VA-2876,Huerta del Rey,85.0,3,1,3,1,31.0,Buen estado,1,1,1,855.0
+VA-2877,Huerta del Rey,82.0,2,2,4,1,43.0,A reformar,2,0,1,675.0
+VA-2878,Parquesol,89.0,4,3,3,1,30.0,Buen estado,2,1,0,910.0
+VA-2879,Covaresa,121.0,4,3,5,1,28.0,A reformar,2,0,0,880.0
+VA-2880,Parquesol,76.0,2,1,6,1,5.0,Reformado/Nuevo,2,1,1,1180.0
+VA-2881,Villa del Prado,82.0,3,2,3,1,5.0,Reformado/Nuevo,1,1,1,1106.0
+VA-2882,Rondilla,51.0,2,1,1,0,52.0,A reformar,0,0,1,420.0
+VA-2883,Parquesol,96.0,3,2,7,1,33.0,Buen estado,1,1,1,1025.0
+VA-2884,Centro,89.0,4,2,4,0,80.0,Reformado/Nuevo,0,0,1,1102.0
+VA-2885,Centro,67.0,3,1,4,1,68.0,A reformar,1,0,0,824.0
+VA-2886,Pajarillos,63.0,2,1,4,1,29.0,Reformado/Nuevo,0,1,1,667.0
+VA-2887,Huerta del Rey,69.0,2,1,0,1,50.0,Reformado/Nuevo,1,0,1,765.0
+VA-2888,Villa del Prado,102.0,3,2,0,1,6.0,Reformado/Nuevo,1,0,1,1178.0
+VA-2889,Rondilla,89.0,3,2,1,1,39.0,Buen estado,0,0,1,653.0
+VA-2890,Rondilla,64.0,2,1,1,1,32.0,Buen estado,0,1,0,568.0
+VA-2891,Villa del Prado,81.0,3,2,3,1,19.0,Reformado/Nuevo,2,0,1,1011.0
+VA-2892,Delicias,89.0,3,1,1,0,54.0,A reformar,1,1,0,527.0
+VA-2893,Delicias,81.0,3,2,5,1,57.0,A reformar,0,0,1,634.0
+VA-2894,Delicias,75.0,3,1,3,1,68.0,A reformar,1,1,1,642.0
+VA-2895,Centro,52.0,1,1,2,0,65.0,Buen estado,1,0,1,870.0
+VA-2896,Rondilla,93.0,4,2,0,0,36.0,Buen estado,1,0,1,727.0
+VA-2897,Covaresa,54.0,1,1,3,0,30.0,Reformado/Nuevo,1,0,1,568.0
+VA-2898,Parquesol,71.0,3,1,1,1,28.0,Buen estado,1,0,1,792.0
+VA-2899,Huerta del Rey,73.0,2,1,4,0,28.0,Buen estado,0,0,1,471.0
+VA-2900,Centro,97.0,4,3,5,1,,Reformado/Nuevo,2,0,1,1675.0
+VA-2901,Centro,103.0,4,2,3,1,62.0,A reformar,2,0,1,1057.0
+VA-2902,Delicias,61.0,2,1,1,0,63.0,Buen estado,1,0,0,549.0
+VA-2903,Centro,52.0,2,1,5,1,63.0,Buen estado,0,0,0,824.0
+VA-2904,Villa del Prado,61.0,2,1,2,1,17.0,Buen estado,1,0,1,793.0
+VA-2905,Huerta del Rey,88.0,3,2,1,1,24.0,Reformado/Nuevo,1,0,0,902.0
+VA-2906,Centro,42.0,2,1,3,1,17.0,Reformado/Nuevo,0,0,0,724.0
+VA-2907,Pajarillos,68.0,2,1,6,1,52.0,A reformar,0,1,1,552.0
+VA-2908,Parquesol,113.0,4,3,2,0,29.0,Reformado/Nuevo,1,0,1,1065.0
+VA-2909,Parquesol,111.0,4,2,6,1,34.0,Reformado/Nuevo,2,1,1,1205.0
+VA-2910,Parquesol,137.0,5,3,0,1,29.0,A reformar,1,1,1,913.0
+VA-2911,Parquesol,104.0,4,2,1,1,23.0,Reformado/Nuevo,2,0,1,1081.0
+VA-2912,Centro,124.0,4,3,4,1,3.0,Reformado/Nuevo,1,0,1,1492.0
+VA-2913,Delicias,78.0,3,2,1,0,45.0,A reformar,0,1,1,553.0
+VA-2914,Pajarillos,96.0,3,2,2,1,35.0,Buen estado,0,0,0,637.0
+VA-2915,Parquesol,80.0,3,1,1,1,25.0,Buen estado,2,0,1,845.0
+VA-2916,Delicias,76.0,2,1,2,0,41.0,A reformar,0,1,0,420.0
+VA-2917,Delicias,93.0,2,1,2,0,54.0,A reformar,0,0,0,420.0
+VA-2918,Rondilla,44.0,1,1,4,1,54.0,Buen estado,0,1,0,421.0
+VA-2919,Huerta del Rey,81.0,3,2,4,1,31.0,Buen estado,1,0,1,801.0
+VA-2920,Parquesol,124.0,4,3,7,1,30.0,Buen estado,1,1,1,1168.0
+VA-2921,Villa del Prado,86.0,4,2,4,1,6.0,Buen estado,1,0,1,966.0
+VA-2922,Delicias,63.0,2,1,4,1,48.0,A reformar,0,0,0,420.0
+VA-2923,Rondilla,57.0,2,1,4,0,52.0,A reformar,0,0,0,420.0
+VA-2924,Parquesol,78.0,2,1,6,1,25.0,Buen estado,1,0,1,892.0
+VA-2925,Villa del Prado,109.0,3,1,2,1,16.0,Buen estado,2,1,1,1034.0
+VA-2926,Pajarillos,87.0,4,2,2,0,45.0,Reformado/Nuevo,0,1,0,627.0
+VA-2927,Rondilla,63.0,2,1,4,0,56.0,Reformado/Nuevo,1,0,0,420.0
+VA-2928,Pajarillos,48.0,2,1,1,1,35.0,Buen estado,0,0,0,420.0
+VA-2929,Delicias,42.0,2,1,6,1,69.0,Reformado/Nuevo,0,0,1,734.0
+VA-2930,Villa del Prado,148.0,5,2,3,1,8.0,Reformado/Nuevo,1,1,1,1309.0
+VA-2931,Covaresa,94.0,3,2,2,1,27.0,Buen estado,1,1,1,892.0
+VA-2932,Delicias,66.0,2,1,5,0,29.0,Reformado/Nuevo,1,0,0,420.0
+VA-2933,Centro,91.0,4,3,2,1,22.0,A reformar,2,0,1,1096.0
+VA-2934,Covaresa,113.0,5,3,7,1,20.0,Reformado/Nuevo,2,1,1,1339.0
+VA-2935,Delicias,99.0,3,2,8,1,69.0,A reformar,0,0,1,753.0
+VA-2936,Centro,131.0,5,2,4,1,70.0,Buen estado,1,0,0,1219.0
+VA-2937,Delicias,51.0,2,1,1,0,63.0,Reformado/Nuevo,0,0,1,593.0
+VA-2938,Covaresa,96.0,3,2,2,1,12.0,Buen estado,0,0,1,868.0
+VA-2939,Pajarillos,59.0,3,1,3,1,68.0,A reformar,0,0,0,420.0
+VA-2940,Centro,79.0,2,1,5,1,82.0,Buen estado,1,1,1,1343.0
+VA-2941,Parquesol,107.0,3,1,1,1,25.0,Buen estado,1,0,1,919.0
+VA-2942,Covaresa,55.0,1,1,1,1,28.0,A reformar,1,0,0,478.0
+VA-2943,Parquesol,79.0,4,2,0,1,8.0,Reformado/Nuevo,1,1,1,1050.0
+VA-2944,Delicias,48.0,1,1,3,0,54.0,A reformar,0,1,0,420.0
+VA-2945,Delicias,76.0,2,1,6,1,30.0,Reformado/Nuevo,0,0,0,682.0
+VA-2946,Centro,87.0,2,2,0,1,70.0,Buen estado,1,1,1,1154.0
+VA-2947,Huerta del Rey,63.0,3,1,1,1,29.0,Reformado/Nuevo,1,1,0,752.0
+VA-2948,Huerta del Rey,75.0,2,1,4,1,31.0,Buen estado,0,1,1,754.0
+VA-2949,Villa del Prado,96.0,3,2,5,1,13.0,Reformado/Nuevo,1,1,0,1205.0
+VA-2950,Pajarillos,77.0,3,1,5,1,31.0,Buen estado,0,0,1,691.0
+VA-2951,Rondilla,84.0,2,2,5,0,50.0,Buen estado,0,0,1,420.0
+VA-2952,Delicias,51.0,2,1,1,1,36.0,Buen estado,1,1,0,530.0
+VA-2953,Delicias,71.0,3,1,2,1,53.0,Buen estado,0,0,0,508.0
+VA-2954,Huerta del Rey,35.0,1,1,8,1,39.0,Buen estado,1,1,1,734.0
+VA-2955,Pajarillos,76.0,3,1,8,1,52.0,Reformado/Nuevo,0,0,1,677.0
+VA-2956,Delicias,67.0,2,1,4,1,60.0,A reformar,0,0,1,460.0
+VA-2957,Delicias,54.0,2,1,4,1,43.0,Buen estado,0,0,0,426.0
+VA-2958,Rondilla,78.0,3,1,7,0,62.0,Reformado/Nuevo,0,1,1,441.0
+VA-2959,Parquesol,141.0,4,2,3,1,,Buen estado,1,0,1,974.0
+VA-2960,Rondilla,63.0,2,1,1,0,49.0,A reformar,0,1,0,420.0
+VA-2961,Parquesol,79.0,3,2,4,1,24.0,Reformado/Nuevo,1,0,0,848.0
+VA-2962,Villa del Prado,91.0,3,1,7,1,1.0,Reformado/Nuevo,1,1,1,1325.0
+VA-2963,Villa del Prado,131.0,5,2,4,1,13.0,Buen estado,2,0,0,1027.0
+VA-2964,Pajarillos,60.0,2,1,5,1,55.0,Buen estado,1,0,1,639.0
+VA-2965,Rondilla,94.0,3,2,3,0,42.0,Buen estado,0,0,1,472.0
+VA-2966,Delicias,73.0,3,1,1,0,32.0,A reformar,0,0,0,468.0
+VA-2967,Delicias,38.0,1,1,1,1,32.0,Reformado/Nuevo,0,0,0,487.0
+VA-2968,Covaresa,91.0,2,1,8,1,33.0,Buen estado,1,1,1,952.0
+VA-2969,Pajarillos,75.0,2,1,3,1,58.0,Buen estado,1,0,1,605.0
+VA-2970,Huerta del Rey,88.0,3,2,0,1,20.0,Reformado/Nuevo,0,1,0,912.0
+VA-2971,Villa del Prado,70.0,2,1,7,1,8.0,Reformado/Nuevo,2,0,1,1053.0
+VA-2972,Centro,83.0,3,1,3,1,73.0,Buen estado,1,0,1,1091.0
+VA-2973,Delicias,96.0,3,2,5,1,38.0,Reformado/Nuevo,0,0,1,933.0
+VA-2974,Delicias,106.0,3,1,3,1,67.0,Buen estado,0,0,1,772.0
+VA-2975,Villa del Prado,158.0,5,2,1,1,1.0,Buen estado,2,1,1,1287.0
+VA-2976,Centro,89.0,3,1,4,0,43.0,A reformar,2,0,1,658.0
+VA-2977,Rondilla,35.0,1,1,8,1,40.0,Buen estado,0,0,1,501.0
+VA-2978,Centro,56.0,2,1,0,1,57.0,Reformado/Nuevo,0,0,1,1035.0
+VA-2979,Delicias,62.0,2,1,5,1,67.0,Buen estado,0,1,1,760.0
+VA-2980,Pajarillos,55.0,2,1,1,0,46.0,Buen estado,0,0,0,420.0
+VA-2981,Huerta del Rey,67.0,2,1,2,1,42.0,A reformar,2,0,0,551.0
+VA-2982,Parquesol,78.0,3,2,2,0,32.0,A reformar,2,0,1,664.0
+VA-2983,Delicias,112.0,3,1,6,1,46.0,Buen estado,0,1,0,789.0
+VA-2984,Rondilla,74.0,2,1,3,1,36.0,Reformado/Nuevo,1,0,0,629.0
+VA-2985,Covaresa,101.0,4,2,3,1,20.0,A reformar,2,0,1,804.0
+VA-2986,Pajarillos,73.0,3,1,5,1,68.0,A reformar,0,0,1,624.0
+VA-2987,Centro,76.0,3,1,0,1,4.0,Reformado/Nuevo,0,0,1,1109.0
+VA-2988,Huerta del Rey,99.0,3,2,1,1,36.0,Buen estado,1,0,0,854.0
+VA-2989,Delicias,61.0,2,1,0,1,68.0,Buen estado,0,0,1,637.0
+VA-2990,Rondilla,100.0,4,3,4,0,33.0,A reformar,0,0,0,420.0
+VA-2991,Centro,92.0,3,1,3,1,71.0,Reformado/Nuevo,1,0,1,1392.0
+VA-2992,Rondilla,83.0,4,2,6,1,49.0,A reformar,0,1,0,598.0
+VA-2993,Covaresa,77.0,2,1,3,1,6.0,Reformado/Nuevo,0,1,1,999.0
+VA-2994,Villa del Prado,113.0,4,2,1,1,6.0,Buen estado,1,0,1,1086.0
+VA-2995,Centro,81.0,3,1,5,1,65.0,Buen estado,0,0,0,915.0
+VA-2996,Rondilla,57.0,3,1,2,0,48.0,Reformado/Nuevo,0,0,1,522.0
+VA-2997,Centro,147.0,4,2,7,1,75.0,Reformado/Nuevo,0,0,1,1567.0
+VA-2998,Parquesol,101.0,3,2,2,1,27.0,Buen estado,1,1,1,976.0
+VA-2999,Parquesol,88.0,4,2,1,1,31.0,Reformado/Nuevo,0,0,1,900.0
+VA-3000,Rondilla,92.0,4,2,3,0,56.0,Buen estado,0,0,1,449.0
+VA-0001,Villa del Prado,77.0,2,1,3,1,14.0,A reformar,1,0,1,773.0
+VA-0002,Pajarillos,105.0,4,2,6,1,63.0,Buen estado,0,1,1,919.0
+VA-0003,Delicias,99.0,3,2,3,1,39.0,Buen estado,0,0,0,660.0
+VA-0004,Covaresa,117.0,3,1,7,1,23.0,Buen estado,1,0,0,975.0
+VA-0005,Centro,128.0,4,3,1,1,38.0,Reformado/Nuevo,0,1,0,1174.0
+VA-0006,Centro,118.0,4,3,3,1,55.0,Buen estado,0,1,0,984.0
+VA-0007,Centro,55.0,2,1,2,0,71.0,Buen estado,1,0,1,926.0
+VA-0008,Rondilla,75.0,2,1,4,1,44.0,A reformar,0,0,0,420.0
+VA-0009,Covaresa,146.0,5,2,5,1,23.0,Reformado/Nuevo,1,0,1,1220.0
+VA-0010,Delicias,67.0,2,1,5,1,43.0,Buen estado,0,0,1,629.0
+VA-0011,Centro,,3,2,4,0,77.0,Buen estado,0,0,1,833.0
+VA-0012,Pajarillos,83.0,3,2,4,0,62.0,A reformar,0,0,1,420.0
+VA-0013,Rondilla,79.0,4,3,7,1,41.0,Buen estado,0,1,1,842.0
+VA-0014,Parquesol,83.0,3,1,2,1,17.0,A reformar,1,0,0,649.0
+VA-0015,Parquesol,35.0,1,1,5,1,25.0,A reformar,1,0,1,612.0
+VA-0016,Parquesol,129.0,4,2,6,1,14.0,Buen estado,1,1,0,1138.0
+VA-0017,Parquesol,114.0,4,3,3,1,6.0,Reformado/Nuevo,1,0,1,1281.0
+VA-0018,Huerta del Rey,85.0,4,3,4,1,29.0,Buen estado,0,0,1,821.0
+VA-0019,Huerta del Rey,93.0,4,2,2,1,50.0,A reformar,1,0,1,651.0
+VA-0020,Parquesol,134.0,4,2,1,0,24.0,Reformado/Nuevo,2,0,0,1087.0
