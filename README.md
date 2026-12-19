@@ -24,7 +24,7 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 ### UT1 — Entorno de trabajo y fundamentos de Python para datos
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **UT1S01** | Toma de contacto con Google Colab y repaso práctico de sintaxis básica de Python  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S01.ipynb) |
+| **UT1S01** | Toma de contacto con Google Colab y repaso práctico de sintaxis básica de Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S01.ipynb) |
 | **UT1S02** | Introducción a Pandas, carga de archivos, inspección y filtrado básico de datos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S02.ipynb) |
 | **UT1S03** | Visualización de datos. Creación de gráficos de barras y de dispersión con Matplotlib y Seaborn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S03.ipynb) |
 | **UT1S04** | —Addenda— Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
@@ -43,10 +43,21 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 | **UT3S09** | Evaluación avanzada (Matriz de Confusión, *Precision*, *Recall*, *F1*), Validación Cruzada y proyecto integral de *Churn* | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S09.ipynb) |
 
 ### UT4 — Aprendizaje Supervisado II: Regresión
-*Próximamente: Regresión lineal, modelos basados en árboles para regresión y métricas numéricas (MAE, RMSE, $R^2$).*
+| Sesión | Contenidos principales | Cuaderno |
+| :---: | :--- | :---: |
+| **UT4S10** | Regresión Lineal (Simple y Múltiple), selección por correlación y métricas de error (`MAE`, `RMSE` y $R^2$) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT4/UT4S10.ipynb) |
+| **UT4S11** | Práctica guiada de regresión (tasador inmobiliario), modelos no lineales (`DecisionTreeRegressor`, `RandomForestRegressor`) y exportación con `joblib` | ![Próximamente](https://img.shields.io/badge/Estado-Pr%C3%B3ximamente-lightgrey) |
 
-### UT5 y UT6 — Próximas unidades
-*Materiales en preparación.*
+### UT5 — Aprendizaje No Supervisado: *Clustering*
+| Sesión | Contenidos principales | Cuaderno |
+| :---: | :--- | :---: |
+| **UT5S12** | Descubrimiento de patrones sin etiquetas: algoritmo *K-Means*, Método del Codo (*Elbow Method*) y segmentación de perfiles (*Buyer Personas*) | ![Próximamente](https://img.shields.io/badge/Estado-Pr%C3%B3ximamente-lightgrey) |
+
+### UT6 — IA Generativa, LLMs y Proyecto Final
+| Sesión | Contenidos principales | Cuaderno |
+| :---: | :--- | :---: |
+| **UT6S13** | Ecosistema de IA Generativa para DAM: LLMs, ingeniería de *prompts*, consumo seguro de la API de Gemini en Python e integración con Pandas | ![Próximamente](https://img.shields.io/badge/Estado-Pr%C3%B3ximamente-lightgrey) |
+| **UT6S14** | Proyecto Final Integrador *End-to-End* (EDA, preprocesamiento, comparativa de modelos y publicación en portafolio GitHub) | ![Próximamente](https://img.shields.io/badge/Estado-Pr%C3%B3ximamente-lightgrey) |
 
 ---
 
