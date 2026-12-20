@@ -24,29 +24,29 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 ### UT1 — Entorno de trabajo y fundamentos de Python para datos
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **UT1S01** | Toma de contacto con Google Colab y repaso práctico de sintaxis básica de Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S01.ipynb) |
-| **UT1S02** | Introducción a Pandas, carga de archivos, inspección y filtrado básico de datos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S02.ipynb) |
-| **UT1S03** | Visualización de datos. Creación de gráficos de barras y de dispersión con Matplotlib y Seaborn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S03.ipynb) |
-| **UT1S04** | —Addenda— Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
+| **UT1S01** | Toma de contacto con Google Colab y repaso práctico de sintaxis básica de Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT1/UT1S01.ipynb) |
+| **UT1S02** | Introducción a Pandas, carga de archivos, inspección y filtrado básico de datos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT1/UT1S02.ipynb) |
+| **UT1S03** | Visualización de datos. Creación de gráficos de barras y de dispersión con Matplotlib y Seaborn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT1/UT1S03.ipynb) |
+| **UT1S04** | —Addenda— Guía de elección de gráficos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT1/UT1S04_addenda.ipynb) |
 
 ### UT2 — Introducción al *Machine Learning* y preparación de datos
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **UT2S05** | Ingeniería de características (preprocesamiento para IA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S05.ipynb) |
-| **UT2S06** | Fundamentos del Aprendizaje Automático, higiene avanzada del dato y particionado Train/Test con Scikit-Learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT2/UT2S06.ipynb) |
+| **UT2S05** | Ingeniería de características (preprocesamiento para IA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT2/UT2S05.ipynb) |
+| **UT2S06** | Fundamentos del Aprendizaje Automático, higiene avanzada del dato y particionado Train/Test con Scikit-Learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT2/UT2S06.ipynb) |
 
 ### UT3 — Aprendizaje Supervisado I: Clasificación
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **UT3S07** | Clasificación basada en reglas: Árboles de decisión (`DecisionTreeClassifier`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S07.ipynb) |
-| **UT3S08** | K-Vecinos Más Cercanos (`KNeighborsClassifier`), distancias y escalado con `StandardScaler` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S08.ipynb) |
-| **UT3S09** | Evaluación avanzada (Matriz de Confusión, *Precision*, *Recall*, *F1*), Validación Cruzada y proyecto integral de *Churn* | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT3/UT3S09.ipynb) |
+| **UT3S07** | Clasificación basada en reglas: Árboles de decisión (`DecisionTreeClassifier`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT3/UT3S07.ipynb) |
+| **UT3S08** | K-Vecinos Más Cercanos (`KNeighborsClassifier`), distancias y escalado con `StandardScaler` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT3/UT3S08.ipynb) |
+| **UT3S09** | Evaluación avanzada (Matriz de Confusión, *Precision*, *Recall*, *F1*), Validación Cruzada y proyecto integral de *Churn* | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT3/UT3S09.ipynb) |
 
 ### UT4 — Aprendizaje Supervisado II: Regresión
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
-| **UT4S10** | Regresión Lineal (Simple y Múltiple), selección por correlación y métricas de error (`MAE`, `RMSE` y $R^2$) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT4/UT4S10.ipynb) |
-| **UT4S11** | Práctica guiada de regresión (tasador inmobiliario), modelos no lineales (`DecisionTreeRegressor`, `RandomForestRegressor`) y exportación con `joblib` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT4/UT4S11.ipynb) |
+| **UT4S10** | Regresión Lineal (Simple y Múltiple), selección por correlación y métricas de error (`MAE`, `RMSE` y $R^2$) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT4/UT4S10.ipynb) |
+| **UT4S11** | Práctica guiada de regresión (tasador inmobiliario), modelos no lineales (`DecisionTreeRegressor`, `RandomForestRegressor`) y exportación con `joblib` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldp-educacyl/MLPython/blob/main/UT4/UT4S11.ipynb) |
 
 ### UT5 — Aprendizaje No Supervisado: *Clustering*
 | Sesión | Contenidos principales | Cuaderno |
@@ -132,10 +132,10 @@ Los conjuntos de datos procedentes de fuentes externas mantienen sus respectivas
 
 Si reutilizas o adaptas estos cuadernos o infografías en tus clases, apuntes o proyectos, utiliza la siguiente referencia:
 
-> **DOMÍNGUEZ PEQUEÑO, Ángel T.** (2026). *Aprendizaje Automático con Python — Materiales docentes de 2º DAM* [Repositorio de GitHub]. Disponible en: [https://github.com/angeldominguez-glitch/MLPython](https://github.com/angeldominguez-glitch/MLPython) (Licencia CC BY-SA 4.0).
+> **DOMÍNGUEZ PEQUEÑO, Ángel T.** (2026). *Aprendizaje Automático con Python — Materiales docentes de 2º DAM* [Repositorio de GitHub]. Disponible en: [https://github.com/angeldp-educacyl/MLPython](https://github.com/angeldp-educacyl/MLPython) (Licencia CC BY-SA 4.0).
 
 Si lo enlazas directamente desde otro cuaderno de Colab, web o repositorio en Markdown:
 
 ```markdown
-Material basado en [Aprendizaje Automático con Python — 2º DAM](https://github.com/angeldominguez-glitch/MLPython) de Ángel T. Domínguez, bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+Material basado en [Aprendizaje Automático con Python — 2º DAM](https://github.com/angeldp-educacyl/MLPython) de Ángel T. Domínguez, bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 ```
