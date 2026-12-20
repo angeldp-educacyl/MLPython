@@ -97,7 +97,7 @@ Todos los cuadernos utilizan las librerías estándar de ciencia de datos preins
 
 ## Transparencia y uso de Inteligencia Artificial
 
-En coherencia con la temática de este módulo y bajo principios de transparencia docente, la elaboración de los materiales de este repositorio ha contado con el apoyo de herramientas de Inteligencia Artificial generativa (principalmente **Claude**, **Google Gemini** y **NotebookLM**):
+En coherencia con la temática de este módulo y bajo principios de transparencia docente, la elaboración de los materiales de este repositorio ha contado con el apoyo de herramientas de Inteligencia Artificial generativa (principalmente **Claude**, **Google Gemini** y **Gemini Notebook**):
 
 * **Contenidos teóricos y retos:** asistencia en la redacción de explicaciones, estructuración de sesiones y planteamiento de escenarios prácticos.
 * **Código y datasets:** apoyo en la generación de conjuntos de datos sintéticos, plantillas de ejercicios en Python y *scripts* de visualización.
