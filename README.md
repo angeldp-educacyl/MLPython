@@ -46,7 +46,7 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 | Sesión | Contenidos principales | Cuaderno |
 | :---: | :--- | :---: |
 | **UT4S10** | Regresión Lineal (Simple y Múltiple), selección por correlación y métricas de error (`MAE`, `RMSE` y $R^2$) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT4/UT4S10.ipynb) |
-| **UT4S11** | Práctica guiada de regresión (tasador inmobiliario), modelos no lineales (`DecisionTreeRegressor`, `RandomForestRegressor`) y exportación con `joblib` | ![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT4/UT4S11.ipynb) |
+| **UT4S11** | Práctica guiada de regresión (tasador inmobiliario), modelos no lineales (`DecisionTreeRegressor`, `RandomForestRegressor`) y exportación con `joblib` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angeldominguez-glitch/MLPython/blob/main/UT4/UT4S11.ipynb) |
 
 ### UT5 — Aprendizaje No Supervisado: *Clustering*
 | Sesión | Contenidos principales | Cuaderno |
