@@ -65,16 +65,21 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 
 ```text
 .
-├── UT1_introduccion/
-│   ├── img/
-│   └── *.ipynb
-├── UT2_eda_preprocesamiento/
+├── UT1/
 │   ├── datasets/
 │   ├── img/
-│   └── *.ipynb
-├── UT3_clasificacion/
+│   └── UT1S01.ipynb … UT1S04_addenda.ipynb
+├── UT2/
 │   ├── img/
-│   └── *.ipynb
+│   └── UT2S05.ipynb … UT2S06.ipynb
+├── UT3/
+│   ├── datasets/
+│   ├── img/
+│   └── UT3S07.ipynb … UT3S09.ipynb
+├── UT4/
+│   ├── datasets/
+│   ├── img/
+│   └── UT4S10.ipynb … UT4S11.ipynb
 ├── LICENSE
 └── README.md
 ```
@@ -86,13 +91,13 @@ No necesitas instalar nada en tu equipo. Todos los cuadernos están preparados p
 Todos los cuadernos utilizan las librerías estándar de ciencia de datos preinstaladas en Google Colab:
 * **Manipulación numérica y tabular:** `NumPy`, `Pandas`
 * **Visualización:** `Matplotlib`, `Seaborn`
-* **Machine Learning:** `Scikit-Learn`
+* **Machine Learning y serialización:** `Scikit-Learn`, `Joblib`
 
 ---
 
 ## Transparencia y uso de Inteligencia Artificial
 
-En coherencia con la temática de este módulo y bajo principios de transparencia docente, la elaboración de los materiales de este repositorio ha contado con el apoyo de herramientas de Inteligencia Artificial generativa (principalmente **Claude**, **Google Gemini** y **Gemini Notebook**):
+En coherencia con la temática de este módulo y bajo principios de transparencia docente, la elaboración de los materiales de este repositorio ha contado con el apoyo de herramientas de Inteligencia Artificial generativa (principalmente **Claude**, **Google Gemini** y **NotebookLM**):
 
 * **Contenidos teóricos y retos:** asistencia en la redacción de explicaciones, estructuración de sesiones y planteamiento de escenarios prácticos.
 * **Código y datasets:** apoyo en la generación de conjuntos de datos sintéticos, plantillas de ejercicios en Python y *scripts* de visualización.
@@ -115,7 +120,7 @@ Los conjuntos de datos procedentes de fuentes externas mantienen sus respectivas
 
 ### Fuentes de datos y atribuciones
 
-- **Datos abiertos de la Junta de Castilla y León:** Algunos ejercicios emplean datos procedentes del [Portal de Datos Abiertos de la Junta de Castilla y León](https://datosabiertos.jcyl.es/) (como los registros de calidad del aire y los de alojamientos turísticos, consultados en noviembre de 2026). Origen de los datos: *Junta de Castilla y León*. Su reutilización se realiza con fines estrictamente educativos conforme a las condiciones generales de reutilización del portal, sin que exista vinculación, patrocinio ni respaldo institucional por parte de la Junta de Castilla y León.
+- **Datos abiertos de la Junta de Castilla y León:** Algunos ejercicios emplean datos procedentes del [Portal de Datos Abiertos de la Junta de Castilla y León](https://datosabiertos.jcyl.es/) (como los registros de ofertas de empleo del ECyL, alojamientos turísticos y calidad del aire, consultados entre septiembre y noviembre de 2026). Origen de los datos: *Junta de Castilla y León*. Su reutilización se realiza con fines estrictamente educativos conforme a las condiciones generales de reutilización del portal, sin que exista vinculación, patrocinio ni respaldo institucional por parte de la Junta de Castilla y León.
 - **Datasets externos de prácticas:**
   - **Especificaciones de smartphones (`smartphones2026.csv`):** versión filtrada y adaptada con fines didácticos (2.138 modelos de 2022–2026) a partir de [*Global Mobile Phone Specifications & Prices*](https://www.kaggle.com/datasets/utsh0dey/global-mobile-phone-specifications-and-prices) de [Utsho Dey](https://www.kaggle.com/utsh0dey) en Kaggle, publicado con [licencia MIT](https://opensource.org/license/mit).
   - **Catálogo de videojuegos de Steam:** procedente de [Kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset), mantenido por [FronkonGames](https://github.com/FronkonGames) y publicado con [licencia MIT](https://opensource.org/license/mit) *(no incluido en el repositorio por su tamaño)*.
