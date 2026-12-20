@@ -102,20 +102,36 @@ En coherencia con la temática de este módulo y bajo principios de transparenci
 
 ---
 
-## Licencia y cómo citar este material
+## Licencia, fuentes de datos y cómo citar este material
 
-[![Licencia CC BY-NC 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/deed.es)
+[![Licencia CC BY-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
-Todo el contenido de este repositorio (cuadernos interactivos, código y recursos gráficos) está publicado bajo una licencia **[Creative Commons Reconocimiento-NoComercial 4.0 Internacional (CC BY-NC 4.0)](LICENSE.md)**. Puedes usarlo, compartirlo y adaptarlo libremente con fines educativos o personales siempre que cites la fuente original y **no lo utilices con fines comerciales**.
+Todo el **material docente original** de este repositorio (cuadernos interactivos, código, explicaciones, recursos gráficos y conjuntos de datos sintéticos propios) está publicado bajo una licencia **[Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](LICENSE.md)**. Puedes usarlo, compartirlo y adaptarlo libremente con fines educativos o personales siempre que:
+
+* **Reconozcas la autoría original** (BY).
+* **Compartas cualquier obra derivada bajo esta misma licencia** (SA), garantizando que las mejoras y adaptaciones sigan abiertas a la comunidad educativa.
+
+Los conjuntos de datos procedentes de fuentes externas mantienen sus respectivas licencias y condiciones originales de reutilización.
+
+### Fuentes de datos y atribuciones
+
+* **Datos abiertos de la Junta de Castilla y León:** Algunos ejercicios emplean datos procedentes del [Portal de Datos Abiertos de la Junta de Castilla y León](https://datosabiertos.jcyl.es/) (como los registros de calidad del aire y los de alojamientos turísticos, consultados en noviembre de 2026). Origen de los datos: *Junta de Castilla y León*. Su reutilización se realiza con fines estrictamente educativos conforme a las condiciones generales de reutilización del portal, sin que exista vinculación, patrocinio ni respaldo institucional por parte de la Junta de Castilla y León.
+* **Datasets externos de prácticas:**
+  * **Especificaciones de smartphones (`smartphones2026.csv`):** versión filtrada y adaptada con fines didácticos (2.138 modelos de 2022–2026) a partir de [*Global Mobile Phone Specifications & Prices*](https://www.kaggle.com/datasets/utsh0dey/global-mobile-phone-specifications-and-prices) de [Utsho Dey](https://www.kaggle.com/utsh0dey) en Kaggle, publicado con [licencia del MIT](https://www.mit.edu/~amini/LICENSE.md).
+  * **Catálogo de videojuegos de Steam:** Procedente de [Kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset), mantenido por [FronkonGames](https://github.com/FronkonGames) y publicado con [licencia del MIT](https://www.mit.edu/~amini/LICENSE.md) (no incluido en el repositorio por su tamaño).
+  * **Muestra de ofertas de empleo (`ofertas_empleo_preparado.csv`):** adaptación didáctica (con columnas numéricas simuladas `annual_salary` y `company_employees`) basada en el archivo de muestra `ofertas_de_empleo_sample.csv` del repositorio [Data-Market/ofertas-de-empleo](https://github.com/Data-Market/ofertas-de-empleo) *(no alojado en este repositorio)*.
+  * **Datasets de demostración de librerías científicas:** Conjuntos integrados en `Seaborn` y `Scikit-Learn` (incluyendo *Palmer Penguins*, Horst AM, Hill AP, Gorman KB, 2020, bajo licencia CC0).
+
+* **Datasets sintéticos propios:** Archivos como `alquiler_viviendas_valladolid.csv` y los conjuntos generados mediante código en los cuadernos son **datos simulados artificialmente con fines pedagógicos**; no representan registros reales de personas, empresas ni estadísticas oficiales del mercado.
 
 ### Modelo de cita recomendado
 
-Si reutilizas estos cuadernos o infografías en tus clases, apuntes o proyectos, utiliza la siguiente referencia:
+Si reutilizas o adaptas estos cuadernos o infografías en tus clases, apuntes o proyectos, utiliza la siguiente referencia:
 
-> **DOMÍNGUEZ PEQUEÑO, Ángel T.** (2026). *Aprendizaje Automático con Python — Materiales docentes de 2º DAM* [Repositorio de GitHub]. Disponible en: [https://github.com/angeldominguez-glitch/MLPython](https://github.com/angeldominguez-glitch/MLPython) (Licencia CC BY-NC 4.0).
+> **DOMÍNGUEZ PEQUEÑO, Ángel T.** (2026). *Aprendizaje Automático con Python — Materiales docentes de 2º DAM* [Repositorio de GitHub]. Disponible en: [https://github.com/angeldominguez-glitch/MLPython](https://github.com/angeldominguez-glitch/MLPython) (Licencia CC BY-SA 4.0).
 
 Si lo enlazas directamente desde otro cuaderno de Colab, web o repositorio en Markdown:
 
 ```markdown
-Material basado en [Aprendizaje Automático con Python — 2º DAM](https://github.com/angeldominguez-glitch/MLPython) de Ángel T. Domínguez, bajo licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
+Material basado en [Aprendizaje Automático con Python — 2º DAM](https://github.com/angeldominguez-glitch/MLPython) de Ángel T. Domínguez, bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
 ```
